@@ -30,7 +30,7 @@ At first.
 During one of the first nights on the road, a lone goblin--of the Cragmaw
 clan--approaches the campfire. Famished and near exhaustion, the goblin is
 cautiously welcomed around the group's campfire, and he tells them that
-conditions are currently quite bad for the Cragmaw. King Grawl (?) is spending
+conditions are currently quite bad for the Cragmaw. King Grol is spending
 precious resources on his beloved direwolves while goblins go hungry. They're
 forced to increase their raids on travelers and caravans. Tough times. Gronk,
 the goblin, after eating and resting, steals away in the night while his new
