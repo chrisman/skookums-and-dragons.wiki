@@ -1,8 +1,8 @@
 <details>
   <summary>Recaps</summary>
 
-  * [Episode 1](../wiki/01-beginnings)
-  * [Episode 2](../02-interrogation)
+  * [Episode 1](01-beginnings)
+  * [Episode 2](02-interrogation)
 
 </details>
 
