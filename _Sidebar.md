@@ -1,15 +1,9 @@
-<details>
-  <summary>Recaps</summary>
+Recaps
 
-  * [Episode 1](01-beginnings)
-  * [Episode 2](02-interrogation)
+  * [[Episode 1|01-beginnings]]
+  * [[Episode 2|02-interrogation]]
 
-</details>
-
-<details>
-  <summary>Characters</summary>
+Characters
   
   * [[Player Characters|player-characters]]
   * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
-
-</details>
