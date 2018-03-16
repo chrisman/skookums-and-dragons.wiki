@@ -1,1 +1,1 @@
-[[contribute]]
+[[contribute]] | [[resources]] | [[rules]]
