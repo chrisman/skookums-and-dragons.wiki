@@ -1,0 +1,49 @@
+**Race:** Human (variant)<br>
+**Class:** Paladin<br>
+**Deity:** The Silver Flame (Does not exist inside of the Forgotten Realms. Who does he really serve?)<br>
+**AC:** 19<br>
+
+**Weapons:** 
+- Morningstar 
+- Shield
+- Dagger
+
+**Magic Items:**
+- Pipes of the sewers (summon all rats within a half mile)
+- Candle of the deep (Never burns down, can burn under water, looks like shit)
+
+**Unique Features:**
+- Can not be surprised while conscious <br>
+- Other creatures don’t gain advantage on attack rolls against you as a result of being unseen by you.<br>
+
+**Background:** <br>
+Born to farmers and raised to till a field, Tumutch Dijon was always more interested in mysticism and the unknown than the ground beneath his feet. During his sheltered childhood, the only magic that he ever witnessed were healing spells that were not so cheaply purchased from traveling clerics. His desire to learn their craft halted before it even got started as there were no functioning perishes near their farm for him to learn. This led him to develop his own morality system based wholly on the idea that there is nothing but good and evil. This naturally led him to the Church of the Silver Flame as he entered adulthood. 
+
+After pledging his life to the Flame, he joined the ranks of the Church’s priesthood. He quickly found himself excelling at all things Silver Flame related and was quickly promoted out of the program and given a church outpost in a previously unreached area outside of {insert area here}.
+
+He quickly gathered a small following that he quickly turned militant (as per church directive). They soon began looking for ways to purge the surrounding areas of all things vile.
+
+Tutmutch soon found that his small flock could be used for some non-traditional church activity. He used the church members as a mercenary troop in a series of territory skirmishes between feuding orc villages. This resulted in a few thing: monetary gain for his parish, Tumutch learning to speak orcish, and a bit of confusion surrounding the message of the Church of the Silver Flame.
+
+Tumutch began trying to convert from within the underworld of mercinaries, warlords, and arms dealers. This was a nuisance to most in this trade, as the thought of eternal consequence (or even what might be expected within a lifetime) was generally disregarded as either fanciful or overly terrifying. 
+
+He was only able to add one individual from this effort to the ranks of the Church of the Silver Flame. She was an unlikely convert, a young half-orc named Teildril Ashmark, daughter of Airlinor Ashmark (a prominent Orc warlord).
+
+Airlinor was less than thrilled about his daughter’s new obsession with vanquishing all evil around her as it was causing her a great deal of stress (being half orc and all). Airlinor attempted to redirect Teildril’s aggression toward enemy clans, but that resulted in her turning against him and “his evil Orc ways”. She attacked him in his hut by throwing a flaming three legged stool as him. Airlinor was able to dodge this attack, but a bookcase behind him was not so lucky. Lighting, as if full of leather bound collections of paper, the bookcase quickly became engulfed in flame. Within seconds, much of the room was full of acrid smoke. Airlinor was forced to run from his house and watch it burn to the ground.
+
+In the chaos, Airlinor lost sight of Teildril, and she was feared to have perished in the fire.
+
+Furious and looking for someone to blame, Airlinor rallied his troops and marched to the gates of Tumutch’s church. Without a sound, a dozen archers notched their bows, their seconds lit the arrows, and an unanswered series of volleys were fired on the church. The thatched roofs of the buildings quickly caught fire and spread to the rest of the wooden structure. The mercenaries surrounding the church stood guard to prevent the chaotic flow of church staff from escaping the fire. 
+
+When the church burned to the ground with all parishioners inside, Airlinor turned to his men and released them from their bonds. Only his two closest officers refused to leave. The word is, Airlinor and his followers still wander the land burning churches and killing holy men. As far as he was concerned, he had ended the man that had set in motion the death of his daughter. 
+
+This was not the case. 
+
+Teildril was indeed killed in a fire, but not the one she started. She had escaped that fire and ran to Tumutch’s church for sanctuary. The very church her father burned to the ground. (Teildril + church fire = dead Teildril)
+
+As for Tumutch, earlier on the day of the fire, he had traveled to the regional Church of the Silver Flame headquarters to tell them about his new money making strategy and how the church could use this as a source of income. Unfortunately, the church frowned upon openly supporting the expansion of evil orc scum’s territories, and forced Tumutch to go through the entire priestly training process again as he clearly did not completely grasp the idea of eradicating all evil, or at the very least, keeping his corruption on the down low. As he clearly had a predilection for war, the church chose to also train him in the battle arts of the templars.
+
+A dozen years later Tumutch Dijon found himself released, fully refreshed in the doctrine of the Church of the Silver Flame, not to shabby on the bagpipes, and looking for a group to travel with to aid in his quest to rid the world of evil.
+
+
+
