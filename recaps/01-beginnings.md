@@ -20,7 +20,7 @@ Gundren Rockseeker hired Steel Reserve to escort a cart of goods from
 Neverwinter to Phandalin. Gundren and his pal Sildar go on ahead on horseback
 and will meet them there.
 
-Our scene opens on the High Road. Ducky is at the reins of the wagon. Things
+Our scene opens on the High Road. [[Ducky]] is at the reins of the wagon. Things
 proceed uneventfully.
 
 At first.
