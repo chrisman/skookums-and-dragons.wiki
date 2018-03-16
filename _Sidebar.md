@@ -1,8 +1,8 @@
 <details>
   <summary>Recaps</summary>
 
-  * [Episode 1](../recaps/01_beginnings.md)
-  * [Episode 2](../recaps/02_interrogation.md)
+  * [Episode 1](https://github.com/chrisman/skookums-and-dragons/wiki/recaps/01-beginnings)
+  * [Episode 2](https://github.com/chrisman/skookums-and-dragons/wiki/recaps/02-interrogation)
 
 </details>
 
