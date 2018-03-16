@@ -1,0 +1,71 @@
+# Minor Characters and NPCs
+
+## Thatso
+
+* Player: Chris Brown
+* Race: Fey, form of an owl
+* Class: Familiar
+
+Notes
+
+* Ducky's familiar. Started out as a Raven. Currently an Owl.
+* `Flyby` + help = potentially way overpowered.
+
+## An unnamed band of merry thieves
+
+Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve shared a night of
+revelry and drink. Claimed to be fleeing Phandalin, and more specifically the
+suddenly dark, scary, and homicidal Redbrand.
+
+Unofficial code name: Bluebrand Gang
+
+Members:
+
+(Can't remember their actual names. Calling them all Carl.)
+
+* Gang Leader Carl
+* Three Fingered Carl
+* Old Carl
+
+## Redbrand Gang
+
+Bunch of rogues/brigands currently experiencing unusual levels of evil while
+under the leadership of Mysterious New Leader of the Brigands
+
+## Cragmaw
+
+Bunch of goblins currently experiencing unusual levels of evil while under the
+leadership of the tyranical King Grol.
+
+## King Grol
+
+Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
+
+## Commander Klarg
+
+Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
+Grol at Cragmaw Castle.
+
+## Gronk
+
+Cragmaw defector befriended by the party in Episode 1.
+
+## Gundren Rockseeker
+
+Dwarf who hired us to haul his cart full of things to Phandalin.
+
+Current status: Held captive at Cragmaw Castle at Grol's orders. His dead
+horse, along with Sildar's, used as a road block in order to ambush Steel
+Reserve. Well, probably not them specifically. Any unlucky passersby really.
+
+## Sildar Hallwinter
+
+Human buddy of Gundren. Maybe his bodyguard?
+
+Current status: presumably held in the Eatin' Cave by the Cragmaw. Being
+fattened up for eatin'
+
+## Lone Goblin
+
+Poor, doomed lone goblin. psycologically and physically tortured, and
+ultimately killed by the group in Episode 2. Never learned his name :(
