@@ -1,3 +1,5 @@
+![steel reserves | badge](https://img.shields.io/badge/steel%20reserves-1-brightgreen.svg)
+
 **Race:** Human (variant)<br>
 **Class:** Paladin<br>
 **Deity:** The Silver Flame (Does not exist inside of the Forgotten Realms. Who does he really serve?)<br>
