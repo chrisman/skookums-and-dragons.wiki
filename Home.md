@@ -32,7 +32,7 @@ So says the Dungeon Master:
 * Some in-session rulings will be made on the fly and we'll look up the actual
   rule later. In-session rulings do not set a precedent.
 * Feedback is most welcome and appreciated. If you don't want to do that
-  in-person, feel encouraged to fill out the anonymous Steel Reserve Survey as
+  in-person, feel encouraged to fill out the [anonymous Steel Reserve Survey](https://docs.google.com/forms/d/e/1FAIpQLSdho2jRtqyUdnPTuW4w6PeSwouWJ6FCIcPjPID8kvuJpLVXQw/viewform) as
   often as you like.
 * Be prepared for your next turn in combat.
 * Some metagaming is totally fine, but remember:  the DM can metagame harder.
