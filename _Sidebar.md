@@ -9,7 +9,7 @@
 <details>
   <summary>Characters</summary>
   
-  * Player Characters
+  * [[Player Characters|player-characters]]
   * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
 
 </details>
