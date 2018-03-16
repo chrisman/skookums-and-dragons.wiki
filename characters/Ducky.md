@@ -20,7 +20,7 @@ collarbone. The huge snake is a [symbol of
 healing](https://en.wikipedia.org/wiki/Rod_of_Asclepius) that she got early on
 during her days as a student at The Hospital.
 
-The back of her left hand is covered in a collection of interlocking cogs,
+The back of her right hand is covered in a collection of interlocking cogs,
 wheels, and sprockets, depicting the heritage of a proud Gnomish tinkerer. The
 rest of the gearset is hidden from view, but continues up her forearm,
 terminating at the elbow
