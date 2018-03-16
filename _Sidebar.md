@@ -10,6 +10,6 @@
   <summary>Characters</summary>
   
   * Player Characters
-  * Minor/Non-Player Characters
+  * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
 
 </details>
