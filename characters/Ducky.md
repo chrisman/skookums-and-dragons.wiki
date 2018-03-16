@@ -2,6 +2,8 @@
 
 <https://www.dndbeyond.com/profile/actualcannibalchrisbrown/characters/1769708>
 
+[[character sheet|/files/ducky.pdf]]
+
 ## Appearance
 
 Ducky is small, standing around three and a half feet tall. Huge nose. Dark
