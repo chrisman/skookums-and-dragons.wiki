@@ -8,6 +8,10 @@ Characters
   * [[Player Characters|player-characters]]
   * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
 
+Tactics
+
+  * [[Shield Vault|team-tactic-shield-vault]]
+
 Prologues
 
   * [[Episode 0-A|00-A-carnies-and-candles]]
