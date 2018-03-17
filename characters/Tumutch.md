@@ -8,12 +8,12 @@
 
 ## Weapons: 
 - Morningstar (which he occasionally refers to as a "Day Breaker")
-- Shield
+- Shield (with a single metallic flame emblazoned on the face. The _Holy Symbol_ of his faith)
 - Dagger
 
 ## Magic Items:
-- Pipes of the sewers (summon all rats within a half mile)
-- Candle of the deep (Never burns down, can burn under water, looks and kind of smells like shit)
+- Pipes of the Sewers (summon all rats within a half mile)
+- Candle of the Deep (Never burns down, can burn under water, looks and kind of smells like shit)
 
 ## Unique Features:
 - Can not be surprised while conscious <br>
