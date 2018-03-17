@@ -6,20 +6,20 @@
 **AC:** 19<br>
 **Brief Description:** Male, slightly receding brown hair with a hint of gray appearing around the temples, early to mid 40's. His well worn boots, dented shield, and general look of distrust lead one to wonder if it was travel, battle, or just the passage of time that produced the man standing in front of you. Best assume a mix of the three.
 
-**Weapons:** 
-- Morningstar 
+## Weapons: 
+- Morningstar (which he occasionally refers to as a "Day Breaker")
 - Shield
 - Dagger
 
-**Magic Items:**
+## Magic Items:
 - Pipes of the sewers (summon all rats within a half mile)
 - Candle of the deep (Never burns down, can burn under water, looks and kind of smells like shit)
 
-**Unique Features:**
+## Unique Features:
 - Can not be surprised while conscious <br>
 - Other creatures don’t gain advantage on attack rolls against you as a result of being unseen by you.<br>
 
-**Background:** <br>
+## Background:
 Born to farmers and raised to till a field, Tumutch Dijon was always more interested in mysticism and the unknown than the ground beneath his feet. During his sheltered childhood, the only magic that he ever witnessed was the occasional healing spells that were not so cheaply purchased from traveling clerics. His desire to learn their craft halted before it even got started as there were no functioning perishes near his family farm. This led Tumutch to develop his own simplistic morality system based wholly on the idea that there is nothing but good and evil. Up and Down. Left and Right. Light and Darkness. This binary thinking led to actions that were noticed by two Ministers of the Silver Flame. They eagerly brought him into the fold.
 
 After pledging his life to the Flame, he joined the ranks of the Church’s priesthood. He found himself effortlessly excelling at all things Silver Flame and was fast tracked out of the program and given a church outpost in a previously unreached area outside of {insert area here}.
@@ -50,3 +50,14 @@ A dozen years later Tumutch Dijon found himself released, fully refreshed in the
 
 ## Other character traits
 
+* **Iron Stomach:** His time among the orc and in mercenary camps built up his tolerance for less than desirable food. A trait he has found useful on the road.
+* **Gambler:** One does not befriend orcs if they are not fearlessly willing to put even their life on the line for a piece of gold.
+* **Tone-deaf Bagpipe Player:** He thinks he can play his bagpipes with the best of them. In fact, they are his most prized possessions. Drunk Orcs always seem to love it when he plays. **Ask DM**_(Generally performance check with disadvantage, unless orcs are the intended audience. In which case performance check with advantage)_
+* **Sceptical:** Of everything but his religion.
+
+## Alignment
+Lawful Neutral
+
+# ##Lawful:## Tumutch believes in order and a hierarchy and the enforcement of those principles. While others may see his mercenary work as chaotic, he is careful to only pick a side he can agree with, or at at least doesn't disagree with. The money is just a bonus.
+
+# ##Neutral:## Evil is on the rise and he knows that he alone can not stop it. He believes that many paladins are diluted and think the world's existence rests on their shoulders. They spend waste so much energy smiting non-consequential evil. But, if something stands in the church's way, whether it calls itself good or evil, it will experience a quick end thanks to his handy _Day Breaker_.
