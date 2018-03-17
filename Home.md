@@ -22,7 +22,7 @@
     * [[Buldrick]]
     * [[Ducky]]
     * [[Dug]]
-    * [[Firsty]]
+    * [[Fisty]]
     * [[Hiro]]
     * [[Mayonez]]
     * [[Tumutch]]
