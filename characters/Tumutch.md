@@ -16,7 +16,7 @@
 - Candle of the Deep (Never burns down, can burn under water, looks and kind of smells like shit)
 
 ## Unique Features:
-- Can not be surprised while conscious <br>
+- Can not be surprised **while conscious** <br>
 - Other creatures don’t gain advantage on attack rolls against you as a result of being unseen by you.<br>
 
 ## Background:
