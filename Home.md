@@ -13,7 +13,7 @@
 
 ## Recaps
 
-* [[Prologue A|00-A-candles-and-carnies]]
+* [[Prologue A|00-A-carnies-and-candles]]
 * [[Prologue B|00-B-forests-and-fires]]
 * [[Episode 1|01-beginnings]]
 * [[Episode 2|02-interrogation]]
