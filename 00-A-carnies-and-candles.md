@@ -1,4 +1,4 @@
-# 00-A: Carnies and Candles
+# Episode Zero-A: Carnies and Candles
 
 ## Metadata
 
