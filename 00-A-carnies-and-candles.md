@@ -10,6 +10,7 @@
 
 * First session for the group
 * Initial Group:  Human Fighter, Human Paladin, Tiefling Rogue, Dragonborn Fighter
+* Adventure: No Foolish Matter (DDEX3-6)
 
 ## Recap
 
