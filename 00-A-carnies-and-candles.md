@@ -16,13 +16,13 @@
 
 ### Outline
 
-1. Arrival in Hillsfar
+1. Arrival in Hillpicket
 2. The Carnival
 3. The Aftermath
 
-### Arrival in Hillsfar
+### Arrival in Hillpicket
 
-The party met along the road to Hillsfar and decided to travel together. Upon arriving in town, they headed to the local inn/tavern and settled in for some drinks and attempted to gather some information from the locals. They met a somewhat crazy halfling candlemaker with an affinity for geese - and a much greater affinity for killing them and rendering their fat, who attempted to sell them a very poorly made candle. After some drinking and Buldrick harassing some locals, everyone exits the Inn to see what a great commotion outside was. The party is left in an empty inn for a bit, wondering what to do. Goodwoman Aelia, a local healer and conspiracy theorist, approaches the group, asking them to help her investigate the carnival.
+The party met along the road to Hillpicket and decided to travel together. Upon arriving in town, they headed to the local inn/tavern and settled in for some drinks and attempted to gather some information from the locals. They met a somewhat crazy halfling candlemaker with an affinity for geese - and a much greater affinity for killing them and rendering their fat, who attempted to sell them a very poorly made candle. After some drinking and Akuma harassing some locals, everyone exits the Inn to see what a great commotion outside was. The party is left in an empty inn for a bit, wondering what to do. Goodwoman Aelia, a local healer and conspiracy theorist, approaches the group, asking them to help her investigate the carnival.
 
 ### The Carnival
 
@@ -32,7 +32,7 @@ Tumutch plays the bagpipes poorly and has his fortune told by a seedy Drow woman
 
 The gang buys Underdark Moonshine off the fortune teller, Madame Darkness and notices that she has candles eerily similar to the poorly made one the halfling showed them. The candles appear to burn without losing any wax.
 
-Buldrick gets far too drunk.
+Akuma gets far too drunk.
 
 A group of weird mimes attempts to steal from the party and later assaults them by throwing a live rat.
 
