@@ -8,7 +8,7 @@ Characters
   * [[Player Characters|player-characters]]
   * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
 
-Prologue
+Prologues
 
   * [[Episode 0-A|00-A-carnies-and-candles]]
   * [[Episode 0-B|00-B-forests-and-fires]]
