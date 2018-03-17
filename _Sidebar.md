@@ -10,5 +10,5 @@ Characters
 
 Prologue
 
-  * [[Episode 00-A|00-A-carnies-and-candles]]
-  * [[Episode 00-B|00-B-forests-and-fires]]
+  * [[Episode 0-A|00-A-carnies-and-candles]]
+  * [[Episode 0-B|00-B-forests-and-fires]]
