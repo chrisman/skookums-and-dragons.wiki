@@ -9,6 +9,7 @@
 ## Preface
 
 * Dug joins the party
+* Akuma becomes Buldrick the Eladrin Rogue
 * Party:  Human Fighter, Human Paladin, Eladrin Rogue, Dragonborn Fighter, Human Cleric
 * Adventure: Tales Trees Tell (DDEX1-8)
 
