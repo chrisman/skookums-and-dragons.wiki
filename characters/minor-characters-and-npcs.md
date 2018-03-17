@@ -9,7 +9,7 @@
 Notes
 
 * Ducky's familiar. Started out as a Raven. Currently an Owl.
-* `Flyby` + help = potentially way overpowered.
+* `Flyby` + Help = potentially way overpowered.
 
 ## An unnamed band of merry thieves
 
@@ -23,9 +23,11 @@ Members:
 
 (Can't remember their actual names. Calling them all Carl.)
 
-* Gang Leader Carl
+* Gang Leader ~Carl~ Ethan
 * Three Fingered Carl
 * Old Carl
+
+*DM's Note*: There were six of them, but you only learned the leader's name because he offered it up freely.
 
 ## Redbrand Gang
 
@@ -46,7 +48,7 @@ Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
 Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
 Grol at Cragmaw Castle.
 
-## Gronk
+## Grunk
 
 Cragmaw defector befriended by the party in Episode 1.
 
@@ -69,3 +71,5 @@ fattened up for eatin'
 
 Poor, doomed lone goblin. psycologically and physically tortured, and
 ultimately killed by the group in Episode 2. Never learned his name :(
+
+*DM's Note*: His name was Klob, you monsters. He had a name - and a family.
