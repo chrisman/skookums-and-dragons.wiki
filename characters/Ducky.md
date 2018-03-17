@@ -10,7 +10,8 @@ Ducky is small, standing around three and a half feet tall. Huge nose. Dark
 brown skin and fizzy, frizzy straw-colored hair that sticks out in all
 directions. She wears a long, white lab coat over blue surgical scrubs sporting
 a pattern of yellow rubber duckies. She grips a wand in one hand and in the
-other clutches a patient file.
+other clutches a patient file. Somewhere between 200 and 300 years old, about
+middle-aged for a gnome.
 
 Two tattoos peak out from under both sleeves of her coat.
 
