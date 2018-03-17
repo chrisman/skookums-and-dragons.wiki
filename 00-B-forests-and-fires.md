@@ -1,4 +1,4 @@
-# 00-A: Forests and Fires
+# Episode Zero-B: Forests and Fires
 
 ## Metadata
 
