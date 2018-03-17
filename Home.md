@@ -29,3 +29,9 @@
     * [[Mayonez]]
     * [[Tumutch]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
+
+## Team Tactics
+
+[[Team Tactics|team-tactics]] are a combat variant rule that we've implemented to reward player creativity and increase party engagement.
+
+* [[Shield Vault|team-tactic-shield-vault]]
