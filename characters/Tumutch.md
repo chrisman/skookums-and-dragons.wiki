@@ -58,6 +58,6 @@ A dozen years later Tumutch Dijon found himself released, fully refreshed in the
 ## Alignment
 Lawful Neutral
 
-# **Lawful:** Tumutch believes in order and a hierarchy and the enforcement of those principles. While others may see his mercenary work as chaotic, he is careful to only pick a side he can agree with, or at at least doesn't disagree with. The money is just a bonus.
+* **Lawful:** Tumutch believes in order and a hierarchy and the enforcement of those principles. While others may see his mercenary work as chaotic, he is careful to only pick a side he can agree with, or at at least doesn't disagree with. The money is just a bonus.
 
-# **Neutral:** Evil is on the rise and he knows that he alone can not stop it. He believes that many paladins are diluted and think the world's existence rests on their shoulders. They spend waste so much energy smiting non-consequential evil. But, if something stands in the church's way, whether it calls itself good or evil, it will experience a quick end thanks to his handy _Day Breaker_.
+* **Neutral:** Evil is on the rise and he knows that he alone can not stop it. He believes that many paladins are diluted and think the world's existence rests on their shoulders. They spend waste so much energy smiting non-consequential evil. But, if something stands in the church's way, whether it calls itself good or evil, it will experience a quick end thanks to his handy _Day Breaker_.
