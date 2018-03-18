@@ -73,3 +73,5 @@ Poor, doomed lone goblin. psycologically and physically tortured, and
 ultimately killed by the group in Episode 2. Never learned his name :(
 
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
+
+> *His name is Klobert Klobson. His name is Klobert Klobson.*
