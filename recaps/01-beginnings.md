@@ -60,6 +60,8 @@ Bits of Revelry:
    thanks to some _guidance_ from Dug and her own nimble fingers.
 2. Buldrick (?) challenged one of the brigands to an arm wrestling match.
 
+***Item Get:*** Gang Leader Carl sells a forgery kit to the party.
+
 The Bluebrand Gang packs up and leaves early in the morning before our party
 wakes, leaving them on their own.
 
