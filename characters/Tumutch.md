@@ -52,7 +52,7 @@ A dozen years later Tumutch Dijon found himself released, fully refreshed in the
 
 * **Iron Stomach:** His time among the orc and in mercenary camps built up his tolerance for less than desirable food. A trait he has found useful on the road.
 * **Gambler:** One does not befriend orcs if they are not fearlessly willing to put even their life on the line for a piece of gold.
-* **Tone-deaf Bagpipe Player:** He thinks he can play his bagpipes with the best of them. In fact, they are his most prized possession. Drunk Orcs always seem to love it when he plays. **Ask DM**_(Generally performance check with disadvantage, unless orcs are the intended audience. In which case performance check with advantage)_
+* **Tone-deaf Bagpipe Player:** He thinks he can play his bagpipes with the best of them. In fact, they are his most prized possession. Drunk Orcs always seem to love it when he plays. (Generally performance check with disadvantage, unless orcs are the intended audience. In which case performance check with advantage)_
 * **Sceptical:** Of everything but his religion.
 
 ## Alignment
