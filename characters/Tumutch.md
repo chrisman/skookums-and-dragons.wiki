@@ -46,7 +46,7 @@ Teildril was indeed killed in a fire, but not the one she started. She had escap
 
 As for Tumutch, earlier on the day of the fire, he had traveled to the new regional Church of the Silver Flame headquarters to tell them about his new war based money making strategy and how the church could use this as a source of income. Unfortunately, the church frowned upon openly supporting the expansion of evil orc scum’s territories, and forced Tumutch to go through the entire priestly training process again as he clearly did not completely grasp the idea of eradicating all evil, or at the very least, keeping his corruption on the down low. As he clearly had a predilection for war, the church chose to also train him in the battle arts of the templars.
 
-A dozen years later Tumutch Dijon found himself released, fully refreshed in the doctrine of the Church of the Silver Flame, not to shabby on the bagpipes, and looking for a group to travel with to aid in his quest to rid the world of evil.
+A dozen years later Tumutch Dijon found himself released, fully refreshed in the doctrine of the Church of the Silver Flame, not to shabby on the bagpipes, and looking for a group to travel with to aid in his quest to rid the world of evil. Hopefully this go-around doesn't result in the death of all of his allies.
 
 ## Other character traits
 
