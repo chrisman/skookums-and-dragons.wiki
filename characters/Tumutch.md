@@ -26,23 +26,23 @@ After pledging his life to the Flame, he joined the ranks of the Church’s prie
 
 He quickly hand built a church compound and gathered a small following that he then turned militant (as per church directive). They soon began looking for ways to purge the surrounding areas of all things vile.
 
-Tutmutch found that his small yet very violent flock could be used for some non-traditional church activity. The church group was then converted into a mercenary troop that was used in a series of territory skirmishes between feuding orc villages. This resulted in a few things: monetary gain for his parish, Tumutch learning to speak orcish, and a bit of confusion surrounding the message of the Church of the Silver Flame.
+Tutmutch found that his small yet very violent flock could be used for some non-traditional church activity. He decided to convert his followers into a mercenary troop that was then used in a series of territory skirmishes between feuding orc villages. This resulted in a few things: monetary gain for his parish, Tumutch learning to speak orcish, and a bit of confusion surrounding the message of the Church of the Silver Flame.
 
 While he knew he should hate the orcs, Tumutch still believed the Silver Flame could purify all, regardless of race. He began trying to convert from within the underworld of mercenaries, warlords, and arms dealers. This was a nuisance to most in this trade, as the thought of eternal consequence (or even what might be expected within a lifetime) was generally disregarded as either fanciful or overly terrifying. 
 
 He was only able to add one individual from this effort. She was an unlikely convert, a young half-orc named Teildril Ashmark, daughter of Airlinor Ashmark (a prominent Orc warlord).
 
-Airlinor was less than thrilled about his daughter’s new obsession with vanquishing all evil around her as it was causing her a great deal of stress (being half orc and all). Airlinor attempted to redirect Teildril’s aggression toward enemy clans, but that resulted in her turning against him and “his evil Orc ways”. She attacked him in his hut by throwing a flaming three legged stool as him. Airlinor was able to dodge this attack, but a bookcase behind him was not so lucky. Lighting, as if full of leather bound collections of paper, the bookcase quickly became engulfed in flame. Within seconds, much of the room was full of acrid smoke. Airlinor was forced to run from his house and watch it burn to the ground.
+Airlinor was less than thrilled about his daughter’s new obsession with vanquishing all evil around her as it was causing her a great deal of stress (being half orc and all). Airlinor attempted to redirect Teildril’s aggression toward enemy clans, but that resulted in her turning against him and “his evil Orc ways”. She attacked him in his hut by throwing a flaming three legged stool at him. Airlinor was able to dodge this attack, but a bookcase behind him was not so lucky. Lighting, as if full of leather bound collections of paper, the bookcase quickly became engulfed in flame. Within seconds, much of the room was full of acrid smoke. Airlinor was forced to run from his house and watch it burn to the ground.
 
 In the chaos, Airlinor lost sight of Teildril, and she was feared to have perished in the fire.
 
-Furious and looking for someone to blame, Airlinor rallied his troops and marched to the gates of Tumutch’s church. Without a sound, a dozen archers notched their bows, their seconds lit the arrows, and an unanswered series of volleys were fired on the church. The thatched roofs of the buildings quickly caught fire and spread to the rest of the wooden structure. The mercenaries surrounding the church stood guard to prevent the chaotic flow of church staff from escaping the fire. 
+Furious and looking for someone to blame, Airlinor rallied his troops and marched to the gates of Tumutch’s church. Without a sound, a dozen archers notched their bows, their seconds lit the arrows, and an unanswered series of volleys were fired on the church. The thatched roofs of the buildings quickly caught fire and spread to the rest of the wooden structure. The mercenaries surrounding the church stood guard to prevent the chaotic flow of church goers and staff from escaping the fire. 
 
-When the church burned to the ground with all parishioners inside, Airlinor turned to his men and released them from their bonds. Only his two closest officers refused to leave. The word is, Airlinor and his followers still wander the land burning churches and killing holy men. As far as he was concerned, he had ended the man that had set in motion the death of his daughter. 
+When the church burned to the ground with all parishioners inside, Airlinor turned to his men and, in an act of hopelessness, released them from their bonds. Only his two closest officers refused to leave. The word is, Airlinor and his followers still wander the land burning churches and killing holy men. As far as he was concerned, he had ended the man that had set in motion the death of his daughter. 
 
 This was not the case. 
 
-Teildril was indeed killed in a fire, but not the one she started. She had escaped that fire and ran to Tumutch’s church for sanctuary. The very church her father burned to the ground. (Teildril + church fire = dead Teildril)
+Teildril was indeed killed in a fire, but not the one she started. She had escaped that fire and ran to Tumutch’s church to begin planning for an attack on her Father's tribe. The very church her father burned to the ground. (Teildril + church fire = dead Teildril)
 
 As for Tumutch, earlier on the day of the fire, he had traveled to the new regional Church of the Silver Flame headquarters to tell them about his new war based money making strategy and how the church could use this as a source of income. Unfortunately, the church frowned upon openly supporting the expansion of evil orc scum’s territories, and forced Tumutch to go through the entire priestly training process again as he clearly did not completely grasp the idea of eradicating all evil, or at the very least, keeping his corruption on the down low. As he clearly had a predilection for war, the church chose to also train him in the battle arts of the templars.
 
@@ -52,7 +52,7 @@ A dozen years later Tumutch Dijon found himself released, fully refreshed in the
 
 * **Iron Stomach:** His time among the orc and in mercenary camps built up his tolerance for less than desirable food. A trait he has found useful on the road.
 * **Gambler:** One does not befriend orcs if they are not fearlessly willing to put even their life on the line for a piece of gold.
-* **Tone-deaf Bagpipe Player:** He thinks he can play his bagpipes with the best of them. In fact, they are his most prized possessions. Drunk Orcs always seem to love it when he plays. **Ask DM**_(Generally performance check with disadvantage, unless orcs are the intended audience. In which case performance check with advantage)_
+* **Tone-deaf Bagpipe Player:** He thinks he can play his bagpipes with the best of them. In fact, they are his most prized possession. Drunk Orcs always seem to love it when he plays. **Ask DM**_(Generally performance check with disadvantage, unless orcs are the intended audience. In which case performance check with advantage)_
 * **Sceptical:** Of everything but his religion.
 
 ## Alignment
