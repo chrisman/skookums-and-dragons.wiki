@@ -7,7 +7,12 @@
 
 ---
 
+<details>
+<summary>featured artwork ...</summary>
+
 [[/images/dolan.gif|image of dolan]]
+
+</details>
 
 ---
 
