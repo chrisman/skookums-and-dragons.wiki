@@ -107,7 +107,7 @@ The gang walked away awkwardly, not looking back, pretending to be cool. They th
 
 ### Homewreckers
 
-Later that night, they make their way to the Ranger's house. As they approach, they observed an unarmed man digging in his front yard among various yard decorations, including a weird looking scarecrow. Not noticing any obvious danger, they make themselves known. They are then greeted by the Ranger and welcomed inside.
+Later that night, they make their way to the Ranger's house. As they approach, they observed an unarmed man digging in his front yard among various yard decorations, including a weird looking scarecrow. Not noticing any obvious danger, they make themselves known. They are greeted by the Ranger and welcomed inside.
 
 They are offered ale and begin trying to convince the ranger to direct them to the Elvish city to discuss so they might infiltrate said city, search out, and save the Kabelanese emissaries. The Half-Elf doesn't seem very interested. He also told them of an old hag that lived in the forest.
 
