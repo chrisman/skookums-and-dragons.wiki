@@ -20,7 +20,7 @@
 1. Arrival in Kabel's Hill
 2. If A House Burns Down With No One Around, Did It Really Happen?
 3. Homewreckers
-4. Almost everyone Everybody Dies
+4. Almost Everyone Everybody Dies
 5. Victory is Subjective
 
 ### Arrival in Kabel's Hill
@@ -46,6 +46,14 @@ We learn that there are two people that know the forest well enough to act as gu
 During this conversation, Dug disappears with a bit of metal and returns with a grin on his face and a war hammer in his hands.
 
 [Various members of the party start talking about where they will sleep. Nothing is really determined or accomplished, but everyone sleeps I think?]
+
+### If A House Burns Down With No One Around, Did It Really Happen?
+
+### Homewreckers
+
+### Almost Everyone Everybody Dies
+
+### Victory is Subjective
 
 ## Notes
 
