@@ -70,7 +70,8 @@ guides:
 
 1. A hermit that lives on a farm outside of town,
 
-2. A half-elf ranger that occasionally trades with the town and the elves of the Quivering Forest. 
+2. A half-elf ranger that occasionally trades with the town and the elves of
+the Quivering Forest. 
 
 During this conversation, Dug disappears with a bit of metal and returns with a
 grin on his face and a war hammer in his hands.
@@ -80,46 +81,86 @@ Nothing is really determined or accomplished, but everyone sleeps I think?]
 
 ### If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 
-The Gang finds it's way to the remote homestead of the local hermit and scopes out the property. After Tumutch determined that the house was not inherently good or evil, the party entered the domicile. 
+The Gang finds it's way to the remote homestead of the local hermit and scopes
+out the property. After Tumutch determined that the house was not inherently
+good or evil, the party entered the domicile. 
 
-Most of the contents of the house were covered by a thick layer of dusk. The only indication of recent use was a path, created by the shuffling of feet, that went from the front door to the kitchen. 
+Most of the contents of the house were covered by a thick layer of dusk. The
+only indication of recent use was a path, created by the shuffling of feet,
+that went from the front door to the kitchen. 
 
-Hiro followed this path and search the kitchen for clues. He was able to discover a hidden compartment that contained an ornate box emblazoned with the image of a dragon. Inside, he found some treasure as well as a map of the Quivering Forest that showed one the way to an unnamed location that was marked with an X. Hiro then joined the rest of the group outside.
+Hiro followed this path and search the kitchen for clues. He was able to
+discover a hidden compartment that contained an ornate box emblazoned with the
+image of a dragon. Inside, he found some treasure as well as a map of the
+Quivering Forest that showed one the way to an unnamed location that was marked
+with an X. Hiro then joined the rest of the group outside.
 
-They then moved to explore the open barn that sat near to the home they had just broken into and looted.
+They then moved to explore the open barn that sat near to the home they had
+just broken into and looted.
 
-Inside they encountered a sleeping imp. Some magic was attempted that woke the creature, but surprisingly he was not surprised or the least bit hostile. Instead he seemed only interested in the bucket of rotting cow meat that sat beside him. 
+Inside they encountered a sleeping imp. Some magic was attempted that woke the
+creature, but surprisingly he was not surprised or the least bit hostile.
+Instead he seemed only interested in the bucket of rotting cow meat that sat
+beside him. 
 
-The gang was able to strike up a conversation with the imp that gathered the following info:
+The gang was able to strike up a conversation with the imp that gathered the
+following info:
 - The imp belonged to the hermit
 - The imp was told by his master to stay in the barn
 - The hermit went into the forest several days earlier
 
-Buldrick, not won over by the forthcoming fiend, convinced the group that the only rational next step was to destroy the imp in mortal combat.
+Buldrick, not won over by the forthcoming fiend, convinced the group that the
+only rational next step was to destroy the imp in mortal combat.
 
-The party readied itself for battle, but as soon as they began their attack the imp disappeared.
+The party readied itself for battle, but as soon as they began their attack the
+imp disappeared.
 
-This frustrated the gang, as their bloodlust was very high at the moment. For a few minutes they stood around and discussed potential next steps. Eventually, they decided to go meet the ranger that they had been told about.
+This frustrated the gang, as their bloodlust was very high at the moment. For a
+few minutes they stood around and discussed potential next steps. Eventually,
+they decided to go meet the ranger that they had been told about.
 
-In a last act of frustration at not being able to vanquish the evil fiend that resided in the barn, Tumutch used a fire starting implement on some of the hay that was strewn about one of the stables. This resulted in the entire barn catching fire. Followed by the surrounding trees. Followed the Farm house. Followed by every other piece of organic material in the vicinity. 
+In a last act of frustration at not being able to vanquish the evil fiend that
+resided in the barn, Tumutch used a fire starting implement on some of the hay
+that was strewn about one of the stables. This resulted in the entire barn
+catching fire. Followed by the surrounding trees. Followed the Farm house.
+Followed by every other piece of organic material in the vicinity. 
 
-The gang walked away awkwardly, not looking back, pretending to be cool. They then promised each other to not speak of this until they were far and away from the town of Kabel's Hill.
+The gang walked away awkwardly, not looking back, pretending to be cool. They
+then promised each other to not speak of this until they were far and away from
+the town of Kabel's Hill.
 
 ### Homewreckers
 
-Later that night, they make their way to the Ranger's house. As they approach, they observed an unarmed man digging in his front yard among various yard decorations, including a weird looking scarecrow. Not noticing any obvious danger, they make themselves known. They are greeted by the Ranger and welcomed inside.
+Later that night, they make their way to the Ranger's house. As they approach,
+they observed an unarmed man digging in his front yard among various yard
+decorations, including a weird looking scarecrow. Not noticing any obvious
+danger, they make themselves known. They are greeted by the Ranger and welcomed
+inside.
 
-They are offered ale and begin trying to convince the ranger to direct them to the Elvish city so they might infiltrate said city, search out, and save the Kabelanese emissaries. The Half-Elf doesn't seem very interested. He also told them of an old hag that lived in the forest.
+They are offered ale and begin trying to convince the ranger to direct them to
+the Elvish city so they might infiltrate said city, search out, and save the
+Kabelanese emissaries. The Half-Elf doesn't seem very interested. He also told
+them of an old hag that lived in the forest.
 
-Just as things start to go nowhere, and the group is about to bail on his unhelpful ass, creatures (including the scarecrow from out front) burst through every opening of the house. 
+Just as things start to go nowhere, and the group is about to bail on his
+unhelpful ass, creatures (including the scarecrow from out front) burst through
+every opening of the house. 
 
-The group _just_ manages to slice their way through most of the enemies while deftly destroying the entire interior of the house in the process. In glorious fashion, Hiro and Buldrick light the scarecrow on fire and then somehow take like 5 turns to vanquish the panicked and flailing straw man.
+The group _just_ manages to slice their way through most of the enemies while
+deftly destroying the entire interior of the house in the process. In glorious
+fashion, Hiro and Buldrick light the scarecrow on fire and then somehow take
+like 5 turns to vanquish the panicked and flailing straw man.
 
-Predictably, the Ranger was less than thrilled with the rapid annihilation of his furniture, demanded that the party leave immediately. Tumutch quickly worked out a bargain with the half-elf to allow them to spend the night if he assisted the ranger in repairing his belongings. 
+Predictably, the Ranger was less than thrilled with the rapid annihilation of
+his furniture, demanded that the party leave immediately. Tumutch quickly
+worked out a bargain with the half-elf to allow them to spend the night if he
+assisted the ranger in repairing his belongings. 
 
 The party slept. Except for Tumutch.
 
-When day broke, the house looked like new and Tumutch openly resented everyone. They were then able to convince the ranger to show them the way to the *X* marked on the hermit map.
+When day broke, the house looked like new and Tumutch openly resented everyone.
+They were then able to convince the ranger to show them the way to the *X*
+marked on the hermit map.
 
 The group collected their things, and...
 
