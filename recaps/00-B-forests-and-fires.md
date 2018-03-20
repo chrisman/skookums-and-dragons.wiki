@@ -23,7 +23,7 @@
 ### Outline
 
 1. Arrival in Kabel's Hill
-2. If A House Burns Down With No One Around, Did It Really Happen?
+2. If A House Burns Down and *No One* Talks About It, Did It Really Happen?
 3. Homewreckers
 4. Everybody Dies
 5. Victory is Subjective
@@ -78,7 +78,7 @@ grin on his face and a war hammer in his hands.
 [Various members of the party start talking about where they will sleep.
 Nothing is really determined or accomplished, but everyone sleeps I think?]
 
-### If A House Burns Down With No One Around, Did It Really Happen?
+### If A House Burns Down and *No One* Talks About It, Did It Really Happen?
 
 ### Homewreckers
 
