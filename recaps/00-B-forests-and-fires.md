@@ -127,6 +127,8 @@ The group collected their things, and...
 
 ### Victory is Subjective
 
+Limping forward after a thorough beating, the gang finally
+
 ## Notes
 
 * First appearance of Dug!
