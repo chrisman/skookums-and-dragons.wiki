@@ -121,7 +121,7 @@ The party slept. Except for Tumutch.
 
 When day broke, the house looked like new and Tumutch openly resented everyone. They were then able to convince the ranger to show them the way to the *X* marked on the hermit map.
 
-The group collected their thing and...
+The group collected their things, and...
 
 ### Everybody Died
 
