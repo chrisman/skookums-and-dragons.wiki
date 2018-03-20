@@ -22,9 +22,9 @@
 
 ### Arrival in Kabel's Hill
 
-As the party walks down the [name of the road we were on] towards the town of Plan, they meet Dug, a human forge cleric. He joins the group as he has nothing better to do.
+As the party walks down a road in the land of Plan towards the town of Kabel's Hill, they meet Dug, a human forge cleric. He joins the group as he has nothing better to do.
 
-The band of travelers finally make it to Phlan and immediately seek out and enter the inn/tavern. Buldrick asks the barkeep where to find a wench and is met with disgust and off-put confusion as there were no women in the bar other than the owner of the tavern. The rest of the group kind of stands around not knowing what to do with their hands, let alone the rest of their bodies. 
+The band of travelers finally make it to Kabel's Hill and immediately seek out and enter the inn/tavern. Buldrick asks the barkeep where to find a wench and is met with disgust and off-put confusion as there were no women in the bar other than the owner of the tavern. The rest of the group kind of stands around not knowing what to do with their hands, let alone the rest of their bodies. 
 
 Somehow they discover that there was a group of travelers that disappeared into the Quivering Forest _despite being told not to go_ and this action could potentially break the pact between the town and the elves residing in the forest. It had been [3?] tendays since the party went in and the party is asked to go find them.
 
@@ -34,7 +34,7 @@ Hanging from [the town’s sign??] is the body of a [man?] with what appears to 
 
 Someone notices that the victim is still alive, and the group begrudgingly stabilizes him.
 
-When the note is read, it is discovered that the 3 travelers that went into the woods had notes with them from Phlan. These _please don’t kill us_ hall passes do not seem to have worked.
+When the note is read, it is discovered that the 3 travelers that went into the woods had notes with them from Kabel's Hill. These _please don’t kill us_ hall passes do not seem to have worked.
 
 The [mayor?] then tells us that the 3 travelers were sent in by the town to [totally forgot why]. 
 
