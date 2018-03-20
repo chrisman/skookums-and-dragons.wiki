@@ -84,7 +84,7 @@ The Gang finds it's way to the remote homestead of the local hermit and scopes o
 
 Most of the contents of the house were covered by a thick layer of dusk. The only indication of recent use was a path, created by the shuffling of feet, that went from the front door to the kitchen. 
 
-Hiro followed this path and search the kitchen for clues. He was able to discover a hidden compartment that contained a ornate box emblazoned with the image of a dragon. Inside, he found some treasure as well as a map of the Quivering Forest that showed one the way to an unnamed location that was marked with an X. Hiro then joined the rest of the group outside.
+Hiro followed this path and search the kitchen for clues. He was able to discover a hidden compartment that contained an ornate box emblazoned with the image of a dragon. Inside, he found some treasure as well as a map of the Quivering Forest that showed one the way to an unnamed location that was marked with an X. Hiro then joined the rest of the group outside.
 
 They then moved to explore the open barn that sat near to the home they had just broken into and looted.
 
