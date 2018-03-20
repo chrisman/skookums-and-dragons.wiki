@@ -38,7 +38,7 @@ When the note is read, it is discovered that the 3 travelers that went into the 
 
 The [mayor?] then tells us that the 3 travelers were sent in by the town to [totally forgot why]. 
 
-We learn that there are 2 people that know the forest well enough to act as guides. 1) a hermit that lives on a farm outside of town 2) a half elf ranger that occasionally trades with the town and the elves. 
+We learn that there are two people that know the forest well enough to act as guides. 1) a hermit that lives on a farm outside of town 2) a half elf ranger that occasionally trades with the town and the elves. 
 
 During this conversation, Dug disappears with a bit of metal and returns with a grin on his face and a war hammer in his hands.
 
