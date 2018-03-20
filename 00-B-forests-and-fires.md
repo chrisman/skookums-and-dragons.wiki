@@ -51,7 +51,7 @@ During this conversation, Dug disappears with a bit of metal and returns with a 
 
 ### Homewreckers
 
-### Almost Everyone Everybody Dies
+### Everybody Dies
 
 ### Victory is Subjective
 
