@@ -110,10 +110,10 @@ following info:
 - The hermit went into the forest several days earlier
 
 Buldrick, not won over by the forthcoming fiend, convinced the group that the
-only rational next step was to destroy the imp in mortal combat.
+only rational next step was to destroy the imp in mortal combat. This was done within earshot of the imp, and no effort was made to hide this murderous plan.
 
 The party readied itself for battle, but as soon as they began their attack the
-imp disappeared.
+imp (predictably) disappeared in a cloud of smoke.
 
 This frustrated the gang, as their bloodlust was very high at the moment. For a
 few minutes they stood around and discussed potential next steps. Eventually,
