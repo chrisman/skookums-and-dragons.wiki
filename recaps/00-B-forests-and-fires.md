@@ -68,9 +68,9 @@ The [mayor?] then tells us that the 3 travelers were sent in by the town to
 We learn that there are two people that know the forest well enough to act as
 guides:
 
-1. a hermit that lives on a farm outside of town,
+1. A hermit that lives on a farm outside of town,
 
-2. a half elf ranger that occasionally trades with the town and the elves. 
+2. A half-elf ranger that occasionally trades with the town and the elves of the Quivering Forest. 
 
 During this conversation, Dug disappears with a bit of metal and returns with a
 grin on his face and a war hammer in his hands.
@@ -80,7 +80,34 @@ Nothing is really determined or accomplished, but everyone sleeps I think?]
 
 ### If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 
+The Gang finds it's way to the remote homestead of the local hermit and scopes out the property. After Tumutch determined that the house was not inherently good or evil, the party entered the domicile. 
+
+Most of the contents of the house were covered by a thick layer of dusk. The only indication of recent use was a path, created by the shuffling of feet, that went from the front door to the kitchen. 
+
+Hiro followed this path and search the kitchen for clues. He was able to discover and hidden compartment that contained a ornate box emblazoned with the image of a dragon. Inside, he found some treasure as well as a map of the Quivering Forest that showed one the way to an unnamed location that was marked with an X. Hiro then joined the rest of the group outside.
+
+They then moved to explore the open barn that sat near to the home they had just broken into and looted.
+
+Inside they encountered a sleeping imp. Some magic was attempted that woke the creature, but surprisingly he was not surprised or the least bit hostile. Instead he seemed only interested in the bucket of rotting cow meat that sat beside him. 
+
+The gang was able to strike up a conversation with the imp that gathered the following info:
+- The imp belonged to the hermit
+- The imp was told by his master to stay in the barn
+- The hermit went into the forest several days earlier
+
+Buldrick, not won over by the forthcoming fiend, convinced the group that the only rational next step was to destroy the imp in mortal combat.
+
+The party readied itself for battle, but as soon as they began their attack the imp disappeared.
+
+This frustrated the gang, as their bloodlust was very high at the moment. For a few minutes they stood around and discussed potential next steps. Eventually, they decided to go meet the ranger that they had been told about.
+
+In a last act of frustration at not being able to vanquish the evil fiend that resided in the barn, Tumutch used a fire starting implement on some of the hay that was strewn about one of the stables. This resulted in the entire barn catching fire. Followed by the surrounding trees. Followed the Farm house. Followed by every other piece of organic material in the vicinity. 
+
+The gang walked away awkwardly, not looking back, pretending to be cool. They then promised each other to not speak of this until they were far and away from the town of Kabel's Hill.
+
 ### Homewreckers
+
+
 
 ### Everybody Dies
 
