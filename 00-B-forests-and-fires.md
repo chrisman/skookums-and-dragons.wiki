@@ -20,7 +20,7 @@
 1. Arrival in Kabel's Hill
 2. If A House Burns Down With No One Around, Did It Really Happen?
 3. Homewreckers
-4. Everybody Dies
+4. Almost everyone Everybody Dies
 5. Victory is Subjective
 
 ### Arrival in Kabel's Hill
