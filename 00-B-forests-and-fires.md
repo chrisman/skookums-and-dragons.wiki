@@ -22,7 +22,27 @@
 
 ### Arrival in Kabel's Hill
 
-[*details to come*]
+As the party walks down the [name of the road we were on] towards the town of Plan, they meet Dug, a human forge cleric. He joins the group as he has nothing better to do.
+
+The band of travelers finally make it to Plan and immediately seek out and enter the inn/tavern. Buldrick asks the barkeep where to find a wench and is met with disgust and off-put confusion as there were no women in the bar other than the owner of the tavern. The rest of the group kind of stands around not knowing what to do with their hands, let alone the rest of their bodies. 
+
+Somehow they discover that there was a group of travelers that disappeared into the Quivering Forest _despite being told not to go_ and this action could potentially break the pact between the town and the elves residing in the forest. It had been [3?] tendays since the party went in and the party is asked to go find them.
+
+The sound of screams draws the tavern’s patrons outside, while the party still stands around wondering what to do with their time. Eventually, they make it outside and follow the crowd. 
+
+Hanging from [the town’s sign??] is the body of a [man?] with what appears to be a bone sticking out of his chest. When the body is roughly dropped to the ground, the group discovers that the bone is actually a fancy hair pin that was driven through a note and into the person’s chest.
+
+Someone notices that the victim is still alive, and the group begrudgingly stabilizes him.
+
+When the note is read, it is discovered that the 3 travelers that went into the woods had notes with them from Plan. These _please don’t kill us_ hall passes do not seem to have worked.
+
+The [mayor?] then tells us that the 3 travelers were sent in by the town to [totally forgot why]. 
+
+We learn that there are 2 people that know the forest well enough to act as guides. 1) a hermit that lives on a farm outside of town 2) a half elf ranger that occasionally trades with the town and the elves. 
+
+During this conversation, Dug disappears with a bit of metal and returns with a grin on his face and a war hammer in his hands.
+
+[Various members of the party start talking about where they will sleep. Nothing is really determined or accomplished, but everyone sleeps I think?]
 
 ## Notes
 
