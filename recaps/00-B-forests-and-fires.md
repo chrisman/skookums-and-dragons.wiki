@@ -107,9 +107,23 @@ The gang walked away awkwardly, not looking back, pretending to be cool. They th
 
 ### Homewreckers
 
+Later that night, they make their way to the Ranger's house. As they approach, they observed an unarmed man digging in his front yard among various yard decorations, including a weird looking scarecrow. Not noticing any obvious danger, they make themselves known. They are then greeted by the Ranger and welcomed inside.
 
+They are offered ale and begin trying to convince the ranger to direct them to the Elvish city to discuss so they might infiltrate said city, search out, and save the Kabelanese emissaries. The Half-Elf doesn't seem very interested. He also told them of an old hag that lived in the forest.
 
-### Everybody Dies
+Just as things start to go nowhere, and the group is about to bail on his unhelpful ass, creatures (including the scarecrow from out front) burst through every opening of the house. 
+
+The group just manages to slice their way through most of the enemies while pretty much destroying the entire interior of the house. In glorious fashion, Hiro and Buldrick light the scarecrow on fire and then somehow take like 5 turns to vanquish the panicked and flailing straw man.
+
+Predictably, the Ranger was less than thrilled with the rapid annihilation of his furniture, demanded that the party leave immediately. Tumutch quickly worked out a bargain with the half-elf to allow them to spend the night at the house if he assisted the ranger in repairing his belongings. 
+
+The party slept. Except for Tumutch.
+
+When day broke, the house looked like new and Tumutch openly resented everyone. They were then able to convince the ranger to show them the way to the *X* marked on the hermit map.
+
+The group collected their thing and...
+
+### Everybody Died
 
 ### Victory is Subjective
 
