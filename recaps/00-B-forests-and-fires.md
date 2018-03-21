@@ -168,7 +168,7 @@ The group collected their things, and...
 
 Making their way through the forest, the gang came across a corpse in the middle of a small clearing.
 
-_The author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion)_
+_The current author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion)_
 
 ### _Everybody_ Lives
 
@@ -200,7 +200,7 @@ Surprising everyone in the group, she interrupted Tumutch to tell them that they
 
 The gang hardly blinked, and accepted these terms.
 
-As they walk back through the forest to Kabel's Hill, they repeatedly reminded the rescued prisoner that he was the _*only*_ person that they found alive. _"Everyone else was dead before we got there **RIGHT?!?**"_, they asked with a knife to his throat.
+As they walk back through the forest to Kabel's Hill, they repeatedly reminded the rescued prisoner that he was the _**only**_ person that they found alive. _"Everyone else was dead before we got there **RIGHT?!?**"_, they asked with a knife to his throat.
 
 They collected their payment and got the fuck out of Dodge (aka Kabel's Hill)
 
