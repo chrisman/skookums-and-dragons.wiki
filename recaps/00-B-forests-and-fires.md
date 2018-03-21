@@ -25,7 +25,7 @@
 1. Arrival in Kabel's Hill
 2. If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 3. Homewreckers
-4. Everybody Died
+4. Everybody Dies
 5. _Everybody_ Lives
 
 ### Arrival in Kabel's Hill
@@ -164,7 +164,7 @@ marked on the hermit map.
 
 The group collected their things, and...
 
-### Everybody Died
+### Everybody Dies
 
 Making their way through the forest, the gang came across a corpse in the middle of a small clearing.
 
