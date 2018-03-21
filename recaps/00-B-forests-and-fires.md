@@ -22,13 +22,13 @@
 
 ### Outline
 
-1. Arrival in Kabel's Hill (a.k.a. Kindly, Don't Call The Barkeep A Wench)
+1. Arrival in Kabel's Hill (Kindly, Don't Call The Barkeep A Wench)
 2. If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 3. Homewreckers
 4. Everybody Dies
 5. _Everybody_ Lives
 
-### Arrival in Kabel's Hill
+### Arrival in Kabel's Hill (Kindly, Don't Call The Barkeep A Wench)
 
 As the party walks down a road in the land of Plan towards the town of Kabel's
 Hill, they meet Dug, a human forge cleric. He joins the group as he has nothing
