@@ -25,7 +25,7 @@
 1. Arrival in Kabel's Hill
 2. If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 3. Homewreckers
-4. Everybody Dies
+4. Everybody Died
 5. Victory is Subjective
 
 ### Arrival in Kabel's Hill
@@ -63,7 +63,7 @@ woods had notes with them from Kabel's Hill. These _please don’t kill us_ hall
 passes do not seem to have worked.
 
 The [mayor?] then tells us that the 3 travelers were sent in by the town to
-[totally forgot why]. 
+[totally forgot why]. The group demands half the payment up front. The Mayor begrudgingly agrees. 
 
 We learn that there are two people that know the forest well enough to act as
 guides:
@@ -149,7 +149,7 @@ every opening of the house.
 The group _just_ manages to slice their way through most of the enemies while
 deftly destroying the entire interior of the house in the process. In glorious
 fashion, Hiro and Buldrick light the scarecrow on fire and then somehow take
-like 5 turns to vanquish the panicked and flailing straw man.
+like 5 turns to vanquish the panicked and flailing straw man. _Is this where Buldrick and Hiro perfected the shield vault?_
 
 Predictably, the Ranger was less than thrilled with the rapid annihilation of
 his furniture, demanded that the party leave immediately. Tumutch quickly
@@ -159,16 +159,41 @@ assisted the ranger in repairing his belongings.
 The party slept. Except for Tumutch.
 
 When day broke, the house looked like new and Tumutch openly resented everyone.
-They were then able to convince the ranger to show them the way to the *X*
+They were then able to convince the ranger to show them the way to the *X*,
 marked on the hermit map.
 
 The group collected their things, and...
 
 ### Everybody Died
 
+Making their way through the forest, the gang came across a corpse in the middle of a small clearing.
+
+_The author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion)_
+
 ### Victory is Subjective
 
-Limping forward after a thorough beating, the gang finally
+Limping forward after a thorough beating, the gang finally made it to the *X* on their stolen map. 
+
+Before them, stood a rickety old house, and in front of the house sat a cauldron and 2 cages, each containing a man. The men spot the party in the forest and motion for them to presumably rescue their captive asses. Buldrick "stealths" in to unlock the cage, but is greeted by and old Hag as she exits the house.
+
+The rest of the group joins Buldrick and begins discussing (quite loudly) how they should handle the situation. The Hag exercises immense patience and overlooks this for the most part, clearing her throat and alerting the self absorbed group that she was standing mere feet from them as they talked of possibly killing her.
+
+The group takes the high road and attempts to bargain for the captive's lives. 
+
+The party then learned that the Hag had found the travelers wandering in *Her* woods and that she believed the afore mentioned pact had been made between the villagers, elves and her. As punishment and for her own enjoyment, she was planning on eating the captive infiltrators. It was also inferred that the same fate would be had by the group of warriors she was talked to now. 
+
+The gang also learns that she had been the one to pin the note to one of the invader's chest with a bone hairpin. She then asked for it back. The group was split on this non-issue. Buldrick seems ready to kill in order to keep completely average, not at all valuable, easily made hair pin.
+
+When the idea of being cooked and eaten finally seemed to find hold in the party's collective mind, they began to try to come up with reason's why the witch shouldn't have them for dinner. Fisty started negotiations off good with something like, "I've got nothing". Buldrick and Hiro made threats that failed to intimidate. Dug made some thoughtfully reasoned points, but the witch may have been off-put by the less than civil behavior by the rogue and fighter. Tumutch then began to talk about meat quality, bordered on being racist against Tieflings and the Aasimar, as well as various other things. As he wove a web of poorly thought out, circular reasoning the Hag grew annoyed or bored and decided that we were not worth the trouble of killing, preparing, and then potentially having to deal with revealing her existence to the people of Kabel's Hill. 
+
+Surprising everyone in the group, she interrupted Tumutch to tell them that they could live if they left immediately. Tumutch and Fisty pushed their luck and asked if the captives could come too. The Hag, as a final F@$k you, only allowed one of the caged men to go free. 
+
+The gang hardly blinked, and accepted these terms.
+
+As they walk back through the forest to town, they remind the rescued prisoner that he was the *only* person that they found alive. "Everyone else was dead before we got there _*RIGHT?!?*_", they ask (knife to his throat)
+
+They collect their payment and get the fuck out of Dodge (aka Kabel's Hill)
+
 
 ## Notes
 
