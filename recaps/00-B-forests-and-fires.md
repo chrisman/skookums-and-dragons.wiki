@@ -168,7 +168,7 @@ The group collected their things, and...
 
 Making their way through the forest, the gang came across a corpse in the middle of a small clearing.
 
-_The current author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion). The Ranger refuses to take us any farther_
+_The current author struggles to remember what happens next. Maybe the body had an elvish arrow in it? Fisty obliterates some berries with magic because he doesn't trust berries. I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion). The Ranger refuses to take us any farther_
 
 ### _Everybody_ Lives
 
