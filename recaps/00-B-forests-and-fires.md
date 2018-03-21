@@ -22,7 +22,7 @@
 
 ### Outline
 
-1. Arrival in Kabel's Hill
+1. Arrival in Kabel's Hill (a.k.a. Kindly, Don't Call The Barkeep A Wench)
 2. If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 3. Homewreckers
 4. Everybody Dies
