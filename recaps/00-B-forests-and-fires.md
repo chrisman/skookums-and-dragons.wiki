@@ -43,7 +43,7 @@ not knowing what to do with their hands, let alone the rest of their bodies.
 Somehow they discover that there was a group of travelers that disappeared into
 the Quivering Forest _despite being told not to go_ and this action could
 potentially break the pact between the town and the elves residing in the
-forest. It had been [3?] tendays since the party went in and the party is asked
+forest. It had been [3?] tendays since they went in and the party is asked
 to go find them.
 
 The sound of screams draws the tavern’s patrons outside, while the party still
