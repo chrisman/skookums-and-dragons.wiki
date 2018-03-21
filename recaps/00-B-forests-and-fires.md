@@ -192,15 +192,15 @@ Buldrick and Hiro made threats that failed to intimidate.
 
 Dug made some thoughtfully reasoned points, but the witch may have been off-put by the less than civil behavior by the rogue and fighter. 
 
-Tumutch then began to talk about meat quality, bordered on being racist against Tieflings and the Aasimar, as well as various other things. As he wove a web of poorly thought out, circular reasoning the Hag grew annoyed or bored and decided that we were not worth the trouble of killing, preparing, and then potentially having to deal with an even bigger diplomatic nightmare. 
+Tumutch then began to talk about meat quality, bordered on being racist against Tieflings and the Aasimar, as well as close to 5 mins of rambling that could be reduced to the word: "Whoopsie!". As he wove a web of poorly thought out, circular reasoning the Hag grew annoyed or bored and decided that we were not worth the trouble of killing, preparing, and then potentially having to deal with an even bigger diplomatic nightmare. 
 
-Surprising everyone in the group, she interrupted Tumutch to tell them that they could go if they left immediately. Tumutch and Fisty pushed their luck and asked if the captives could come too. The Hag, as a final F@$k you, only allowed one of the caged men to go free. 
+Surprising everyone in the group, she interrupted Tumutch to tell them that they could go if they left immediately. Tumutch and Fisty pushed their luck and asked if the captives could come too. The Hag, as a final F@$k you, only allowed one of the caged men to go free. "A Hag's gotta eat."
 
 The gang hardly blinked, and accepted these terms.
 
-As they walk back through the forest to Kabel's Hill, they remind the rescued prisoner that he was the _*only*_ person that they found alive. _"Everyone else was dead before we got there *RIGHT?!?*"_, they ask (knife to his throat)
+As they walk back through the forest to Kabel's Hill, they repeatedly reminded the rescued prisoner that he was the _*only*_ person that they found alive. _"Everyone else was dead before we got there *RIGHT?!?*"_, they asked with a knife to his throat.
 
-They collect their payment and get the fuck out of Dodge (aka Kabel's Hill)
+They collected their payment and got the fuck out of Dodge (aka Kabel's Hill)
 
 
 ## Notes
