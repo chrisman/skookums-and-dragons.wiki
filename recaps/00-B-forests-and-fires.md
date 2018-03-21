@@ -62,10 +62,10 @@ When the note is read, it is discovered that the 3 travelers that went into the
 woods had notes with them from Kabel's Hill. These _please don’t kill us_ hall
 passes do not seem to have worked.
 
-The [mayor?] then tells us that the 3 travelers were sent in by the town to
+The [mayor?] then tells the gang that the 3 travelers were sent in by the town to
 [totally forgot why]. The group demands half the payment up front. The Mayor begrudgingly agrees. 
 
-We learn that there are two people that know the forest well enough to act as
+It is learned that there are two people that know the forest well enough to act as
 guides:
 
 1. A hermit that lives on a farm outside of town,
