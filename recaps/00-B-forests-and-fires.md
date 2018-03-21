@@ -26,7 +26,7 @@
 2. If A House Burns Down And *No One* Talks About It, Did It Really Happen?
 3. Homewreckers
 4. Everybody Died
-5. _Everyone_ Lives
+5. _Everybody_ Lives
 
 ### Arrival in Kabel's Hill
 
@@ -170,7 +170,7 @@ Making their way through the forest, the gang came across a corpse in the middle
 
 _The author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion)_
 
-### _Everyone_ Lives
+### _Everybody_ Lives
 
 Limping forward after a thorough beating, the gang finally made it to the *X* on their stolen map. 
 
