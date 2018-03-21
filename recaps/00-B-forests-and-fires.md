@@ -168,11 +168,11 @@ The group collected their things, and...
 
 Making their way through the forest, the gang came across a corpse in the middle of a small clearing.
 
-_The current author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion)_
+_The current author struggles to remember what happens next. Maybe the body had an elvish arrow in it? I know they fought some displacer beasts and Buldrick and Dug were knocked unconscious (Dug in spectacular fashion). The Ranger refuses to take us any farther_
 
 ### _Everybody_ Lives
 
-Limping forward after a thorough beating, the gang finally made it to the *X* on their stolen map. 
+Limping onward after a thorough beating, the gang finally made it to the *X* on their stolen map. 
 
 Before them, stood a rickety old house, and in front of the house sat a cauldron and 2 cages, each containing a man. The men spot the party in the forest and motion for them to presumably rescue their captive asses. Buldrick "stealths" in to unlock the cage, but is greeted by and old Hag as she exits the house.
 
