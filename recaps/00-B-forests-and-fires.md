@@ -180,17 +180,25 @@ The rest of the group joins Buldrick and begins discussing (quite loudly) how th
 
 The group takes the high road and attempts to bargain for the captive's lives. 
 
-The party then learned that the Hag had found the travelers wandering in *Her* woods and that she believed the afore mentioned pact had been made between the villagers, elves and her. As punishment and for her own enjoyment, she was planning on eating the captive infiltrators. It was also inferred that the same fate would be had by the group of warriors she was talked to now. 
+The party then learned that the Hag had found the travelers wandering in *Her* woods and that she believed the afore mentioned pact had been made between the villagers, elves and her. As punishment and for her own enjoyment, she was planning on eating the captive infiltrators. It was also inferred that the same fate would be had by the group of warriors she now talking to. 
 
-The gang also learns that she had been the one to pin the note to one of the invader's chest with a bone hairpin. She then asked for it back. The group was split on this non-issue. Buldrick seems ready to kill in order to keep completely average, not at all valuable, easily made hair pin.
+The gang also learns that she had been the one to pin the note to one of the invader's chest with a bone hairpin. She then asked for it back. The group was split on this non-issue. Buldrick seemed ready to kill in order to keep the completely average, not at all valuable, easy to reproduce hair pin.
 
-When the idea of being cooked and eaten finally seemed to find hold in the party's collective mind, they began to try to come up with reason's why the witch shouldn't have them for dinner. Fisty started negotiations off good with something like, "I've got nothing". Buldrick and Hiro made threats that failed to intimidate. Dug made some thoughtfully reasoned points, but the witch may have been off-put by the less than civil behavior by the rogue and fighter. Tumutch then began to talk about meat quality, bordered on being racist against Tieflings and the Aasimar, as well as various other things. As he wove a web of poorly thought out, circular reasoning the Hag grew annoyed or bored and decided that we were not worth the trouble of killing, preparing, and then potentially having to deal with revealing her existence to the people of Kabel's Hill. 
+When the idea of being cooked and eaten finally found a hold in the party's collective mind, they began to try to come up with reason's why the witch shouldn't have them for dinner. 
 
-Surprising everyone in the group, she interrupted Tumutch to tell them that they could live if they left immediately. Tumutch and Fisty pushed their luck and asked if the captives could come too. The Hag, as a final F@$k you, only allowed one of the caged men to go free. 
+Fisty started negotiations off good with something like, "I've got nothing". 
+
+Buldrick and Hiro made threats that failed to intimidate. 
+
+Dug made some thoughtfully reasoned points, but the witch may have been off-put by the less than civil behavior by the rogue and fighter. 
+
+Tumutch then began to talk about meat quality, bordered on being racist against Tieflings and the Aasimar, as well as various other things. As he wove a web of poorly thought out, circular reasoning the Hag grew annoyed or bored and decided that we were not worth the trouble of killing, preparing, and then potentially having to deal with an even bigger diplomatic nightmare. 
+
+Surprising everyone in the group, she interrupted Tumutch to tell them that they could go if they left immediately. Tumutch and Fisty pushed their luck and asked if the captives could come too. The Hag, as a final F@$k you, only allowed one of the caged men to go free. 
 
 The gang hardly blinked, and accepted these terms.
 
-As they walk back through the forest to town, they remind the rescued prisoner that he was the *only* person that they found alive. "Everyone else was dead before we got there _*RIGHT?!?*_", they ask (knife to his throat)
+As they walk back through the forest to Kabel's Hill, they remind the rescued prisoner that he was the _*only*_ person that they found alive. _"Everyone else was dead before we got there *RIGHT?!?*"_, they ask (knife to his throat)
 
 They collect their payment and get the fuck out of Dodge (aka Kabel's Hill)
 
