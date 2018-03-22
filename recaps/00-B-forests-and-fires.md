@@ -148,8 +148,8 @@ every opening of the house.
 
 The group _just_ manages to slice their way through most of the enemies while
 deftly destroying the entire interior of the house in the process. In glorious
-fashion, Hiro and Buldrick light the scarecrow on fire and then somehow take
-like 5 turns to vanquish the panicked and flailing straw man. _Is this where Buldrick and Hiro perfected the shield vault?_
+fashion, Hiro and Buldrick worked together in a completely unexpected bit of teamwork and, via shield fault, propeled the spinning Elf through the air towards the enemy landing a devastating blow. Hiro managed to light the scarecrow on fire and then the group somehow took
+like 5 turns to vanquish the panicked and flailing straw man.
 
 Predictably, the Ranger was less than thrilled with the rapid annihilation of
 his furniture, demanded that the party leave immediately. Tumutch quickly
@@ -172,9 +172,9 @@ _The current author struggles to remember what happens next. Maybe the body had 
 
 ### _Everybody_ Lives
 
-Limping onward after a thorough beating, the gang finally made it to the *X* on their stolen map. 
+Despite losing their guide and taking a sound beating, the gang limped onward towards the *X* on their stolen map. 
 
-Before them, stood a rickety old house, and in front of the house sat a cauldron and 2 cages, each containing a man. The men spot the party in the forest and motion for them to presumably rescue their captive asses. Buldrick "stealths" in to unlock the cage, but is greeted by and old Hag as she exits the house.
+At one point the forest opened up before them revealing a rickety old house. In front of the house sat a cauldron and 2 cages, each containing a man. The men spot the party in the forest and motion for them to presumably rescue their captive asses. Buldrick "stealths" in to unlock the cage, but is greeted by and old Hag as she exits the house.
 
 The rest of the group joins Buldrick and begins discussing (quite loudly) how they should handle the situation. The Hag exercises immense patience and overlooks this for the most part, clearing her throat and alerting the self absorbed group that she was standing mere feet from them as they talked of possibly killing her.
 
@@ -207,7 +207,7 @@ They collected their payment and got the fuck out of Dodge (aka Kabel's Hill)
 
 ## Notes
 
-* First appearance of Dug!
+* First appearance of Dug! (Doo Da Doo Da Doo Da Doo Da Doo Da Doo....)
 * First instance of arson
 * First attempt to murder NPC while talking about murdering them in front of
   said NPC
