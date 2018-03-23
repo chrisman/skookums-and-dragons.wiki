@@ -1,8 +1,7 @@
 # Waywocket "Ducky" Timbers
 
-<https://www.dndbeyond.com/profile/actualcannibalchrisbrown/characters/1769708>
-
-[[character sheet|/files/ducky.pdf]]
+* <https://www.dndbeyond.com/profile/actualcannibalchrisbrown/characters/1769708>
+* [[character sheet|/files/ducky.pdf]]
 
 ## Appearance
 
