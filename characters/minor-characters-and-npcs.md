@@ -1,5 +1,9 @@
 # Minor Characters and NPCs
 
+## Fab Four
+
+John, Paul, George, and Ringo. Four [dire wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
+
 ## Thatso
 
 * Player: Chris Brown
@@ -29,6 +33,8 @@ Members:
 
 *DM's Note*: There were six of them, but you only learned the leader's name because he offered it up freely.
 
+*CB's Note:* We're not very good at asking for names 🤷‍♀️
+
 ## Redbrand Gang
 
 Bunch of rogues/brigands currently experiencing unusual levels of evil while
@@ -37,7 +43,11 @@ under the leadership of Mysterious New Leader of the Brigands
 ## Cragmaw
 
 Bunch of goblins currently experiencing unusual levels of evil while under the
-leadership of the tyranical King Grol.
+leadership of the tyrannical King Grol.
+
+Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a multi-racial clan comprising all three groups?
+
+They have a thing for dire wolves.
 
 ## King Grol
 
@@ -50,7 +60,7 @@ Grol at Cragmaw Castle.
 
 ## Grunk
 
-Cragmaw defector befriended by the party in Episode 1.
+Cragmaw defector briefly befriended by the party in [[Episode 1|01-beginnings]].
 
 ## Gundren Rockseeker
 
@@ -62,7 +72,7 @@ Reserve. Well, probably not them specifically. Any unlucky passersby really.
 
 ## Sildar Hallwinter
 
-Human buddy of Gundren. Maybe his bodyguard?
+Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
 
 Current status: presumably held in the Eatin' Cave by the Cragmaw. Being
 fattened up for eatin'
@@ -70,7 +80,7 @@ fattened up for eatin'
 ## Lone Goblin
 
 Poor, doomed lone goblin. psycologically and physically tortured, and
-ultimately killed by the group in Episode 2. Never learned his name :(
+ultimately killed by the group in [[Episode 2|02-interrogation]]. Never learned his name :(
 
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
 
