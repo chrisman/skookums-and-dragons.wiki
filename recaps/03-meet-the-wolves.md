@@ -90,13 +90,6 @@ whole time because she rolled a 1 for initiative.
 
 When it's finally her turn, Ducky pushes he way to the front of the group.
 
-<details>
-  <summary>Ducky pushing her way to the front of the group..</summary>
-
-  ![Trump shoving a Prime Minister out of the way](https://media.giphy.com/media/l0IyeMK6G2Gr1Gm3e/giphy.gif)
-
-</details>
-
 She targets an area right in the middle of the wolves and prestidigitates up a
 calming, soothing scent for the wolves, an aroma of wolf mother pheromones to
 put the wolves into a docile and comforted state. It's super effective!
