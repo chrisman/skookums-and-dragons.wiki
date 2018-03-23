@@ -161,7 +161,7 @@ him to halt his advance.
 Embarrassed of his own fear, the bugbear leader starts attacking his own for
 cowering just because he was covered in flaming rats. As javelins fly through
 the air at the scorched, rat-covered goblin, a boomerang loosed from the hand
-of the Lizardfolk finds it mark in the back of the big bugbear's dumb head and
+of the Lizardfolk finds its mark on the back of the big bugbear's dumb head and
 then continues on it's flight. Like it's no big deal, Mayonez catches the his
 boomerang without even looking.
 
