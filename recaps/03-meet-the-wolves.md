@@ -171,8 +171,11 @@ Fisty, loving the idea of torturing another small creature, swoops in and collec
 Tumutch steps off his shield and looks for a stick to push it off the fire.
 <details>
   <summary>Shield removal process</summary>
-![Peter Frog](https://media.giphy.com/media/VHzggnzXN0FLa/giphy.gif)
+
+  ![Peter Frog](https://media.giphy.com/media/VHzggnzXN0FLa/giphy.gif)
+
 </details>
+
 
 The group closes in and gathers around their new hostage.
 
