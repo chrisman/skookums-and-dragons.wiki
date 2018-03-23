@@ -116,7 +116,7 @@ The group spends an inordinate amount of time discussing wolves, cracks,
 strength, ale, and boomerangs.
 
 Not feeling like contributing to the conversation, Tumutch approaches the wall
-fissure the in the back of the kennel and starts to climb. He is followed by
+fissure in the back of the kennel and starts to climb. He is followed by
 Fisty (who obviously should have gone first as he can fly and had rope).
 Climbing up and bravely hiding behind a crate, they discover that at the top of
 the chute there is a vast hall full of dire wolves, bugbears, and goblins.
