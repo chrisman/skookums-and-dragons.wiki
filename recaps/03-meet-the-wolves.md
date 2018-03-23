@@ -138,9 +138,9 @@ Embarrassed of his own fear, the bugbear leader starts attacking his own for cow
 
 The group now focuses their attack: Ducky conjours 3 magic missles that plant themselves right in the core of the bug bear beast & Fisty flies forward and blast's him with a beam of dark energy. 
 
-With his final javelin, the bugbear attempts to knock Fisty out of the air. (un)Fortunately, the javelin his Fisty in the leg, A body part not used to fly. Bending his pain and blood loss into power, Fisty is visually overcome with peace, smiles menacingly at the bugbear, and simply points at his head.
+With his final javelin, the bugbear attempts to knock Fisty out of the air. (un)Fortunately, the javelin his Fisty in the leg (a body part not used by Teiflings in flight). Bending his pain and blood loss into power, Fisty is visually overcome with peace, smiles menacingly at the bugbear, and simply points at the ememy's head.
 
-From out of nowhere, the bugbear ignites into black and red flame. As it's fur burns away and his body melts, Fisty grabs onto the javelin and jiggles it around muttering, "yeah... mmm.. you like that bitch?"
+From out of nowhere, the bugbear ignites into black and red flame. As the flame curls around him, burning away his fur and melting his body, Fisty grabs onto the javelin and jiggles it around muttering, "mmm... yeah... you like that bitch?!?"
 
 Suddenly Ducky's wolves start to howl. In harmony. It's beautiful.
 
