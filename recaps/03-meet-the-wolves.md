@@ -107,7 +107,7 @@ put the wolves into a docile and comforted state. It's super effective! The wolv
 She names the wolves John, Paul, George, and Ringo.
 
 **Player's Note:** I thought to do this because Lindsay Berry's dog, Finn, has
-super anxiety, and the only that makes him calm down is a mama dog pheromone
+super anxiety, and the only thing that makes him calm down is a mama dog pheromone
 collar that he has to wear all the time.
 
 ### Helter Skelter
