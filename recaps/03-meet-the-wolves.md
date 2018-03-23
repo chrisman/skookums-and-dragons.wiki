@@ -75,12 +75,13 @@ The group decides to go visit the wolves!
 </details>
 
 Everyone cramming all at once into the small entrance of an alcove, the group
-sees four large dire wolves, each chained to a stalagmite, each doing things
+sees a kennel containing four large dire wolves, each chained to a stalagmite, each doing things
 with their teeth and making mouth noises. Buldrick looks vindicated and rolls
 some ball bearings around in the palm of his hand.
 
-Ducky exclaims excitedly, "Hey, 'uys, I have a 'reat idea---" and then Tumutch
-starts to clobber a wolf.
+Noticing piles the amount of trash in the room, Fisty vocalizes this observation. His remarks, specifically the ones about the fruit cores and skins, make the rest of the group wonder if he knows what fruit is. Some wonder if the probable lack of vitamin C has contributed to his (occasional) edge-lord behavior.
+
+Ducky starts to exclaim excitedly, "Hey, 'uys, I have a 'reat idea---", but is interrupted by Tumutch stepping too close to a wolf, unintentionally drawing it's attack. He returns in kind, clobbering the wolf a little bit.
 
 "Wait, wait! What if we--" and Hiro clobbers another wolf.
 
@@ -101,17 +102,17 @@ that he has to wear all the time.
 
 ### Helter Skelter
 
-In the back of the kennel there is a fissure in the wall. Climbing up and
-peeking over the top, we discover that at the top of the chute there is a vast
+The group spends an inordinate amount of time discussing wolves, cracks, strength, ale, and boomerangs.
+
+Not feeling like contributing to the conversation, Tumutch approaches the wall fissure the in the back of the kennel and starts to climb. He is followed by Fisty (who obviously should have gone first as he can fly and had rope). Climbing up and bravely hiding behind a crate, they discover that at the top of the chute there is a vast
 hall full of dire wolves, bugbears, and goblins.
 
-A few party members remain in hiding at the top of the fissure, and Ducky
+While a few more party members make their way to the top of the fissure, Ducky
 figures "What's the point of having a pack of tamed dire wolves if you're not
 gonna use em!" and starts the slow, arduous task of levitating them one by one
 up the chute.
 
-The team is *mostly* collected, gathered, and ready to attack when Tumutch
-starts to "stealthily" start playing his *Pipes of the Sewers*.
+The team is *mostly* collected, gathered, and ready to attack when Tumutch, jealous of Ducky's control of wild beasts starts to "stealthily" play his *Pipes of the Sewers*.
 
 The bugbears take notice and curiously approach.
 
@@ -127,13 +128,42 @@ rats swarm over the bugbears, biting and burning.
 
 The bugbears take notice.
 
-About this time, the Fab Four is assembled and the DM is pushed beyond the limits of how many characters/turns he can keep track of. Ducky unleashes the wolves on the
-enemies. They crumble under the assault of dire wolves and fire rats.
+About this time, the Fab Four is assembled and the DM is pushed beyond the limits of how many characters/turns he can keep track of. 
 
-Mayonez proves himself to be *quite* effective--and *quite* hungry--in combat,
-bludgeoning goblins with his boomerang, biting chunks out of them, and at one
-point he looks them dead in the eye, says *these are MY eatin' caves, mate* and
-straight up *eats* the guy while Hiro looks on in bewildered disbelief.
+Running on the high of taming 4 dire wolves, Ducky attempts to to bringing the two new enemy wolves into her band of wolves. It's not very effective. Not dissuaded, Ducky unleashes the wolves on the enemies. 
+
+Seeing that the battle has begun, Tumutch vaults from his _tactical_ hiding spot and, by the name of the Silver Flame, challenges the largest Bugbear in the room. This surprisingly strikes fear into his very soul, causing him to halt his advance.
+
+Embarrassed of his own fear, the bugbear leader starts attacking his own for cowering just because he was covered in flaming rats. As javelins fly through the air at the rat covered goblin, a boomerang finds it mark in the back of the big bugbear's dumb head and then continues on it's flight. Like it's no big deal, Mayonez catches the his boomerang without even looking. 
+
+The group now focuses their attack: Ducky conjours 3 magic missles that plant themselves right in the core of the bug bear beast & Fisty flies forward and blast's him with a beam of dark energy. 
+
+With his final javelin, the bugbear attempts to knock Fisty out of the air. (un)Fortunately, the javelin his Fisty in the leg, A body part not used to fly. Bending his pain and blood loss into power, Fisty is visually overcome with peace, smiles menacingly at the bugbear, and simply points at his head.
+
+From out of nowhere, the bugbear ignites into black and red flame. As it's fur burns away and his body melts, Fisty grabs onto the javelin and jiggles it around muttering, "yeah... mmm.. you like that bitch?"
+
+Suddenly Ducky's wolves start to howl. In harmony. It's beautiful.
+
+Buldrick, seeing an opportunity to do the most epic bit of acrobatics to date, yells at Fisty to ready himself. Running forward, Buldrick leaps into the air and grabs one of Fisty's legs and the javelin that was sticking through the other. Taking full advantage of all the available momentum, Fisty swings the backflipping Buldrick forward towards the bugbear. He manages to solidly bury one of his daggers into the heavily injured creature.
+
+Not to be outdone, Ducky closes her eyes and waves her wand. From out of nowhere, a giant spectral bell appears above the bugbear. It then begins to swing back and forth ringing off of the beast's head in a Looney Tunes inspired fashion. After denoting midnight, the bell evaporates.
+
+Hoping to take advantage of the staggered enemy, Tumutch runs toward the fire and attempts to barrel-roll over the fire to close the distance. Unfortunately, his footing is less than ideal and he lands, shield down on top of the fire. He quickly stands on his shield and attempts to be as intimidating as possible, acting like this was on purpose.
+
+As Tumutch is trying to salvage his pride, Mayonez sprints toward the bugbear with a look of hunger in his eyes and says *these are MY eatin' caves, mate*. He Leaps high into the air, rotates until he is heals over head, and then falls straight down, jaw unhinged, towards the bugbear. Biting down 3 times, the bugbear *disappears* down Mayonez's throat. No one understands where all that matter went, as Mayo is not any larger now than he was before. 
+
+Hiro looks on in bewildered disbelief.
+
+Still *quite* hungry for battle but not knowing when to stop eating Mayonez, attacks a wolf and it promptly knocks him unconscious.
+
+Hiro steps toward the wolf and two handedly swings his katana towards it's head. Despite barely making contact with the animal, the wolf explodes into a fine mist. _Very anime_
+
+Fisty, loving the idea of torturing another small creature, swoops in and collects the one surviving goblin between his thighs. 
+
+Tumutch steps off his shield and looks for a stick to push it off the fire.
+![Peter Frog](https://media.giphy.com/media/VHzggnzXN0FLa/giphy.gif)
+
+
 
 <details>
   <summary>Graphic content</summary>
