@@ -60,8 +60,7 @@ It's determined that Buldrick heard a variety of sounds but didn't actually see
 anything, so the group sends Thatso Raven the Owl in to peek around and see
 what's in the cave.
 
-Seeing through the familiar's eyes, Ducky tells the group about a small kennel
-of four dire wolves just past the cave entrance, and, further down, a high
+Seeing through the familiar's eyes, Ducky tells the group about a four dire wolves chained to several stalagmites just past the cave entrance, and, further down, a high
 suspended bridge over a river guarded by two bugbear sentries.
 
 The group decides to go visit the wolves!
