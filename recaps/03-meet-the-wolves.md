@@ -75,8 +75,8 @@ The group decides to go visit the wolves!
 </details>
 
 Everyone cramming all at once into the small entrance of an alcove, the group
-sees a kennel containing four large dire wolves, each chained to a stalagmite, each doing things
-with their teeth and making mouth noises. Buldrick looks vindicated and rolls
+sees a kennel containing four large dire wolves, each chained to a stalagmite and doing things
+with their teeth/making mouth noises. Buldrick looks vindicated and rolls
 some ball bearings around in the palm of his hand.
 
 Noticing piles the amount of trash in the room, Fisty vocalizes this observation. His remarks, specifically the ones about the fruit cores and skins, make the rest of the group wonder if he knows what fruit is. Some wonder if the probable lack of vitamin C has contributed to his (occasional) edge-lord behavior.
