@@ -22,7 +22,7 @@
 * [[Prologue B|00-B-forests-and-fires]]
 * [[Episode 1|01-beginnings]]
 * [[Episode 2|02-interrogation]]
-* [[Episode 2|03-meet-the-wolves]]
+* [[Episode 3|03-meet-the-wolves]]
 
 ## Characters
 
