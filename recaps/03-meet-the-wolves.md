@@ -128,7 +128,7 @@ rats swarm over the bugbears, biting and burning.
 
 The bugbears take notice.
 
-About this time, the Fab Four is assembled and Ducky unleashes them on the
+About this time, the Fab Four is assembled and the DM is pushed beyond the limits of how many characters/turns he can keep track of. Ducky unleashes the wolves on the
 enemies. They crumble under the assault of dire wolves and fire rats.
 
 Mayonez proves himself to be *quite* effective--and *quite* hungry--in combat,
