@@ -148,7 +148,7 @@ Buldrick, seeing an opportunity to do the most epic bit of acrobatics to date, y
 
 Not to be outdone, Ducky closes her eyes and waves her wand. From out of nowhere, a giant spectral bell appears above the bugbear. It then begins to swing back and forth ringing off of the beast's head in classic Looney Tunes fashion. After denoting midnight, the bell evaporates.
 
-Hoping to take advantage of the staggered enemy, Tumutch runs toward the fire and attempts to barrel-roll over the fire to close the distance. Unfortunately, his footing is less than ideal and he lands, shield down on top of the fire. He quickly stands on his shield and attempts to be as intimidating as possible, acting like this was on purpose.
+Hoping to take advantage of the staggered enemy, Tumutch runs toward the fire and attempts to barrel-roll over the flames to quickly close the distance. Unfortunately, his footing is less than ideal and he lands, shield down on top of the fire. He quickly stands on his shield and attempts to be as intimidating as possible, acting like this was on purpose.
 
 As Tumutch is trying to salvage his pride, Mayonez sprints toward the bugbear with a look of hunger in his eyes and says *these are MY eatin' caves, mate*. He Leaps high into the air, rotates until he is heals over head, and then falls straight down, jaw unhinged, towards the bugbear. Biting down 3 times, the bugbear *disappears* down Mayonez's throat. No one understands where all that matter went, as Mayo is not any larger now than he was before. 
 <details>
