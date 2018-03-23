@@ -102,7 +102,7 @@ When it's finally her turn, Ducky pushes he way to the front of the group.
 
 She targets an area right in the middle of the wolves and prestidigitates up a
 calming, soothing scent for the wolves, an aroma of wolf mother pheromones to
-put the wolves into a docile and comforted state. It's super effective!
+put the wolves into a docile and comforted state. It's super effective! The wolves are tamed.
 
 She names the wolves John, Paul, George, and Ringo.
 
