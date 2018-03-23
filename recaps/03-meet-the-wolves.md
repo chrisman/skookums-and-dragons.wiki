@@ -79,7 +79,7 @@ sees a kennel containing four large dire wolves, each chained to a stalagmite an
 with their teeth/making mouth noises. Buldrick looks vindicated and rolls
 some ball bearings around in the palm of his hand.
 
-Noticing the piles of trash in the room, Fisty vocalizes his take on the scene. His remarks, specifically the ones about the weirdness of the fruit cores and skins, make the rest of the group wonder if he knows what fruit is. Some wonder if the probable lack of vitamin C has contributed to his (occasional) edge-lord behavior.
+Noticing the piles of trash in the room, Fisty vocalizes his take on the scene. His remarks, specifically the ones about the weirdness of the fruit cores and skins, make the rest of the group wonder if he knows what fruit is. Some wonder if the probable lack of vitamin C has contributed to his (occasional) edge-lord behavior. It definitely explains why he attacked a pile of berries a few weeks before.
 
 Ducky starts to exclaim excitedly, "Hey, 'uys, I have a 'reat idea---", but is interrupted by Tumutch stepping too close to a wolf, unintentionally drawing it's attack. He returns in kind, clobbering the wolf a little bit.
 
