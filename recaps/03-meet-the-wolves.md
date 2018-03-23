@@ -146,7 +146,7 @@ Suddenly Ducky's wolves start to howl. In harmony. It's beautiful.
 
 Buldrick, seeing an opportunity to do the most epic bit of acrobatics to date, yells at Fisty to ready himself. Running forward, Buldrick leaps into the air and grabs one of Fisty's legs and the javelin that was sticking through the other. Taking full advantage of all the available momentum, Fisty swings the backflipping Buldrick forward towards the bugbear. He manages to solidly bury one of his daggers into the heavily injured creature.
 
-Not to be outdone, Ducky closes her eyes and waves her wand. From out of nowhere, a giant spectral bell appears above the bugbear. It then begins to swing back and forth ringing off of the beast's head in a Looney Tunes inspired fashion. After denoting midnight, the bell evaporates.
+Not to be outdone, Ducky closes her eyes and waves her wand. From out of nowhere, a giant spectral bell appears above the bugbear. It then begins to swing back and forth ringing off of the beast's head in classic Looney Tunes fashion. After denoting midnight, the bell evaporates.
 
 Hoping to take advantage of the staggered enemy, Tumutch runs toward the fire and attempts to barrel-roll over the fire to close the distance. Unfortunately, his footing is less than ideal and he lands, shield down on top of the fire. He quickly stands on his shield and attempts to be as intimidating as possible, acting like this was on purpose.
 
