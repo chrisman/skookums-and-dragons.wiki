@@ -19,7 +19,7 @@
     * Mayonez the Lizardfolk Drunken Master
     * Hiro the Dragonborn Samurai
     * Ducky the Gnome Wizard
-    * Tumutch the Human Paladin
+    * Tumutch the Human Paladin of the Silver Flame
     * Dug the Dwarf Forge Cleric.
 
 ## Preface
