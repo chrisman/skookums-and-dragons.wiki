@@ -60,7 +60,7 @@ It's determined that Buldrick heard a variety of sounds but didn't actually see
 anything, so the group sends Thatso Raven the Owl in to peek around and see
 what's in the cave.
 
-Seeing through the familiar's eyes, Ducky tells the group about a four dire wolves chained to several stalagmites just past the cave entrance, and, further down, a high
+Seeing through the familiar's eyes, Ducky tells the group about four dire wolves chained to several stalagmites just past the cave entrance, and, further down, a high
 suspended bridge over a river guarded by two bugbear sentries.
 
 The group decides to go visit the wolves!
@@ -79,7 +79,9 @@ sees a kennel containing four large dire wolves, each chained to a stalagmite an
 with their teeth/making mouth noises. Buldrick looks vindicated and rolls
 some ball bearings around in the palm of his hand.
 
-Noticing the piles of trash in the room, Fisty vocalizes his take on the scene. His remarks, specifically the ones about the weirdness of the fruit cores and skins, make the rest of the group wonder if he knows what fruit is. Some wonder if the probable lack of vitamin C has contributed to his (occasional) edge-lord behavior. It definitely explains why he attacked a pile of berries a few weeks before.
+Noticing the piles of trash in the room, Fisty vocalizes his take on the scene. His remarks, specifically the ones about the weirdness of what are obviously totally ordinary, unremarkable fruit cores and skins, make the rest of the group wonder if he knows what fruit is. Some wonder if the probable lack of vitamin C has contributed to his (occasional) edge-lord behavior. It definitely explains why he attacked a pile of berries a few weeks before.
+
+**Fan theory:** Fisty is fruitophobic.
 
 Ducky starts to exclaim excitedly, "Hey, 'uys, I have a 'reat idea---", but is interrupted by Tumutch stepping too close to a wolf, unintentionally drawing it's attack. He returns in kind, clobbering the wolf a little bit.
 
@@ -112,12 +114,12 @@ figures "What's the point of having a pack of tamed dire wolves if you're not
 gonna use em!" and starts the slow, arduous task of levitating them one by one
 up the chute.
 
-The team is *mostly* collected, gathered, and ready to attack when Tumutch, jealous of Ducky's control of wild beasts starts to "stealthily" play his *Pipes of the Sewers*.
+The team is *mostly* collected, gathered, and ready to attack when Tumutch, jealous of Ducky's control of wild beasts starts to "stealthily" play his *Pipes of the Sewers* and conjure up his own beasts to control.
 
-The bugbears take notice and curiously approach.
+The bugbears take notice of the music and curiously approach the source of the sound.
 
 Responding to the call of the pipes, a teeming swarm of rats materializes as
-they pour out of nooks, crannies, corners, and cracks every where.
+they pour--first a trickle but then a flood--out of nooks, crannies, corners, and cracks every where.
 
 The bugbears take notice and start to mildly freak out a little bit.
 
@@ -126,31 +128,33 @@ chute to fetch the last wolf. As she does, the rats collectively erupt into
 flames. Half under the direction of Tumutch, half driven mad by the flames, the
 rats swarm over the bugbears, biting and burning.
 
-The bugbears take notice.
+The bugbears definitely take notice.
 
-About this time, the Fab Four is assembled and the DM is pushed beyond the limits of how many characters/turns he can keep track of. 
+About this time, the Fab Four is assembled at the top of the chute, and the DM is pushed beyond the limits of how many characters/turns he can keep track of. 
 
-Running on the high of taming 4 dire wolves, Ducky attempts to to bringing the two new enemy wolves into her band of wolves. It's not very effective. Not dissuaded, Ducky unleashes the wolves on the enemies. 
+Running on the high of taming four dire wolves, Ducky attempts to bring the two new enemy wolves into her pack of wolves. It's not very effective. Not dissuaded, Ducky unleashes the wolves on the enemies. 
 
-Seeing that the battle has begun, Tumutch vaults from his _tactical_ hiding spot and, by the name of the Silver Flame, challenges the largest Bugbear in the room. This surprisingly strikes fear into his very soul, causing him to halt his advance.
+Seeing that the battle has begun in earnest, Tumutch vaults from his _tactical_ hiding spot and, by the name of the Silver Flame, challenges the largest bugbear in the room. This surprisingly strikes fear into his very soul, causing him to halt his advance.
 
-Embarrassed of his own fear, the bugbear leader starts attacking his own for cowering just because he was covered in flaming rats. As javelins fly through the air at the rat covered goblin, a boomerang finds it mark in the back of the big bugbear's dumb head and then continues on it's flight. Like it's no big deal, Mayonez catches the his boomerang without even looking. 
+Embarrassed of his own fear, the bugbear leader starts attacking his own for cowering just because he was covered in flaming rats. As javelins fly through the air at the scorched, rat-covered goblin, a boomerang loosed from the hand of the Lizardfolk finds it mark in the back of the big bugbear's dumb head and then continues on it's flight. Like it's no big deal, Mayonez catches the his boomerang without even looking.
 
-The group now focuses their attack: Ducky conjours 3 magic missles that plant themselves right in the core of the bug bear beast & Fisty flies forward and blast's him with a beam of dark energy. 
+The group now focuses their attack: Ducky lets fly 3 magic missiles that bury themselves right in the core of the bugbear beast. Fisty flies forward and blasts him with a beam of dark, coursing energy. 
 
-With his final javelin, the bugbear attempts to knock Fisty out of the air. (un)Fortunately, the javelin hits Fisty in the leg (a body part not used by Teiflings in flight). Bending his pain and blood loss into power, Fisty is visually overcome with peace, smiles menacingly at the bugbear, and simply points at the enemy's head.
+With his final javelin, the bugbear attempts to knock Fisty out of the air. (un)Fortunately, the javelin impales Fisty in the leg--a body part not used by Teiflings in flight, so he remains airborne. Bending his pain and blood loss into power, Fisty is visually overcome with peace, smiles menacingly at the bugbear, and simply points at the enemy's head.
 
-From out of nowhere, the bugbear ignites into black and red flame. As the flame curls around him, burning away his fur and melting his body, Fisty grabs onto the javelin and jiggles it around muttering, "mmm... yeah... you like that bitch?!?"
+From out of nowhere, the bugbear ignites into black and red flame. He could not be any more on fire at this point. The flame curls around him, burning away his fur and melting his body, but still he stands.
 
-Suddenly Ducky's wolves start to howl. In harmony. It's beautiful.
+Fisty grabs onto the javelin and jiggles it around muttering, "mmm... yeah... you like that bitch?!?"
 
-Buldrick, seeing an opportunity to do the most epic bit of acrobatics to date, yells at Fisty to ready himself. Running forward, Buldrick leaps into the air and grabs one of Fisty's legs and the javelin that was sticking through the other. Taking full advantage of all the available momentum, Fisty swings the backflipping Buldrick forward towards the bugbear. He manages to solidly bury one of his daggers into the heavily injured creature.
+Ducky's wolves start to howl. In harmony. It's beautiful.
 
-Not to be outdone, Ducky closes her eyes and waves her wand. From out of nowhere, a giant spectral bell appears above the bugbear. It then begins to swing back and forth ringing off of the beast's head in classic Looney Tunes fashion. After denoting midnight, the bell evaporates.
+Buldrick, seeing an opportunity to do the most epic bit of acrobatics to date, yells at Fisty to ready himself. Running forward, Buldrick leaps into the air and grabs hold of Fisty's good leg with one hand, and in the other hand, the javelin that is still protruding through Fisty's lame leg. Taking full advantage of all the available momentum, Fisty hurls the back-flipping Buldrick through the air towards the bugbear. He manages to solidly bury one of his daggers up to the hilt into the heavily injured, incredible on fire creature.
 
-Hoping to take advantage of the staggered enemy, Tumutch runs toward the fire and attempts to barrel-roll over the flames to quickly close the distance. Unfortunately, his footing is less than ideal and he lands, shield down on top of the fire. He quickly stands on his shield and attempts to be as intimidating as possible, acting like this was on purpose.
+Not to be outdone, Ducky closes her eyes and waves her wand. From out of nowhere, a giant spectral bell appears above the bugbear. It then begins to swing back and forth ringing off of the beast's head in classic Looney Tunes fashion. After tolling midnight, the bell evaporates.
 
-As Tumutch is trying to salvage his pride, Mayonez sprints toward the bugbear with a look of hunger in his eyes and says, "*these are MY eatin' caves, mate*". He Leaps high into the air, rotates until he is heals over head, and then falls straight down, jaw unhinged, towards the bugbear. Biting down 3 times, the bugbear *disappears* down Mayonez's throat. No one understands where all that matter went, as Mayo is not any larger now than he was before. 
+Hoping to take advantage of the staggered and reeling enemy, Tumutch runs toward the fire and attempts to barrel-roll over the flames to quickly close the distance. Unfortunately, his footing is less than ideal and he lands, shield down, on top of the fire. He quickly stands on his shield and attempts to be as intimidating as possible, acting like this was on purpose.
+
+As Tumutch is trying to salvage his pride, Mayonez sprints toward the bugbear with a look of hunger in his eyes and says, "*these are MY eatin' caves, mate*". He Leaps high into the air, rotates until he is heals over head, and then falls straight down, jaw unhinged, towards the bugbear. Biting down 3 times, the bugbear *disappears* down Mayonez's throat. No one understands where all that matter went, as Mayo is not any larger now than he was before.  The DM is totally okay with the mad monk breaking the first law of thermodynamics.
 <details>
   <summary>Graphic content</summary>
 
@@ -175,7 +179,6 @@ Tumutch steps off his shield and looks for a stick to push it off the fire.
   ![Peter Frog](https://media.giphy.com/media/VHzggnzXN0FLa/giphy.gif)
 
 </details>
-
 
 The group closes in and gathers around their new hostage.
 
