@@ -14,7 +14,7 @@
   looking for a way back to sea after some serious land-based revelry. Four
   Hobgoblin lookouts spotted the party and were quickly dispatched.
 * Party
-    * Buldrick the Elf Swashbuckler
+    * Buldrick the Eladrin Swashbuckler
     * Fisty the Tiefling Warlock
     * Mayonez the Lizardfolk Drunken Master
     * Hiro the Dragonborn Samurai
