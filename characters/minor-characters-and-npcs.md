@@ -1,21 +1,8 @@
 # Minor Characters and NPCs
 
-## Fab Four
+Folks we encounter along the way. Sorted alphabetically.
 
-John, Paul, George, and Ringo. Four [dire wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
-
-## Thatso
-
-* Player: Chris Brown
-* Race: Fey, form of an owl
-* Class: Familiar
-
-Notes
-
-* Ducky's familiar. Started out as a Raven. Currently an Owl.
-* `Flyby` + Help = potentially way overpowered.
-
-## An unnamed band of merry thieves
+## Bluebrang Gang/An unnamed band of merry thieves
 
 Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve shared a night of
 revelry and drink. Claimed to be fleeing Phandalin, and more specifically the
@@ -33,12 +20,7 @@ Members:
 
 *DM's Note*: There were six of them, but you only learned the leader's name because he offered it up freely.
 
-*CB's Note:* We're not very good at asking for names 🤷‍♀️
-
-## Redbrand Gang
-
-Bunch of rogues/brigands currently experiencing unusual levels of evil while
-under the leadership of Mysterious New Leader of the Brigands
+*CB's Note:* We're not very good at asking for names 🤷
 
 ## Cragmaw
 
@@ -49,14 +31,13 @@ Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a multi-racial
 
 They have a thing for dire wolves.
 
+## Fab Four
+
+John, Paul, George, and Ringo. Four [dire wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
+
 ## King Grol
 
 Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
-
-## Commander Klarg
-
-Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
-Grol at Cragmaw Castle.
 
 ## Grunk
 
@@ -70,14 +51,14 @@ Current status: Held captive at Cragmaw Castle at Grol's orders. His dead
 horse, along with Sildar's, used as a road block in order to ambush Steel
 Reserve. Well, probably not them specifically. Any unlucky passersby really.
 
-## Sildar Hallwinter
+## Commander Klarg
 
-Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
+Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
+Grol at Cragmaw Castle.
 
-Current status: presumably held in the Eatin' Cave by the Cragmaw. Being
-fattened up for eatin'
+## Klob
 
-## Lone Goblin
+*previously known as "Unknown Goblin"*
 
 Poor, doomed lone goblin. psycologically and physically tortured, and
 ultimately killed by the group in [[Episode 2|02-interrogation]]. Never learned his name :(
@@ -85,3 +66,27 @@ ultimately killed by the group in [[Episode 2|02-interrogation]]. Never learned 
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
 
 > *His name is Klobert Klobson. His name is Klobert Klobson.*
+
+## Redbrand Gang
+
+Bunch of rogues/brigands currently experiencing unusual levels of evil while
+under the leadership of Mysterious New Leader of the Brigands
+
+## Sildar Hallwinter
+
+Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
+
+Current status: presumably held in the Eatin' Cave by the Cragmaw. Being
+fattened up for eatin'
+
+## Thatso
+
+* Player: Chris Brown
+* Race: Fey, form of an owl
+* Class: Familiar
+
+Notes
+
+* Ducky's familiar. Started out as a Raven. Currently an Owl.
+* `Flyby` + Help = potentially way overpowered.
+
