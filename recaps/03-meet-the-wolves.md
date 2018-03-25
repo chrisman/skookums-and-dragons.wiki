@@ -44,7 +44,7 @@ dexterity of their spell-casting fingers.
 
 Ducky rushes up to Mayonez, the newcomer, and introduces herself and the rest
 of the group, and she invites him to join them as they venture into the cave to
-rescue their employer, Sildar. Because it's the right and heroic thing to do,
+rescue their employer, [[Sildar|minor-characters-and-npcs#sildar-hallwinter]]. Because it's the right and heroic thing to do,
 and definitely not just because they won't get paid if he gets eaten.
 
 Hiro sends a handful of his retainers to watch the cart and oxen, and to stand
@@ -106,7 +106,7 @@ put the wolves into a docile and comforted state. It's super effective! The wolv
 
 She names the wolves John, Paul, George, and Ringo.
 
-**Player's Note:** I thought to do this because Lindsay Berry's dog, Finn, has
+**CB's Note:** I thought to do this because Lindsay Berry's dog, Finn, has
 super anxiety, and the only thing that makes him calm down is a mama dog pheromone
 collar that he has to wear all the time.
 
