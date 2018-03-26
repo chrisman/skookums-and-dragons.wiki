@@ -79,7 +79,7 @@ Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
 Current status: presumably held in the Eatin' Cave by the Cragmaw. Being
 fattened up for eatin'
 
-## Thatso
+## Thatso Raven the Owl
 
 * Player: Chris Brown
 * Race: Fey, form of an owl
