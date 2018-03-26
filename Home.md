@@ -2,6 +2,7 @@
 
 * Current group: [[Steel Reserve|player-characters]]
 * Current campaign: [Lost Mine of Phandelver][campaign]
+* [Theme Song](https://youtu.be/p71c6Yu1Fg0)
 
 [campaign]: https://ddb.ac/campaigns/join/874313579322916
 
@@ -13,10 +14,6 @@
 [[/images/dolan.gif|image of dolan]]
 
 </details>
-
----
-
-[Theme Song](https://youtu.be/p71c6Yu1Fg0)
 
 ---
 
