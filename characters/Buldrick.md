@@ -7,3 +7,4 @@ Notable gear:
 
 * twin katanas
 * ball bearings
+* string
