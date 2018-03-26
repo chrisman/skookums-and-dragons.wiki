@@ -17,6 +17,9 @@ Members:
 * Gang Leader ~Carl~ Ethan
 * Three Fingered Carl
 * Old Carl
+* Carl
+* Carl
+* Carl
 
 *DM's Note*: There were six of them, but you only learned the leader's name because he offered it up freely.
 
