@@ -1,8 +1,8 @@
 # Welcome to the skookums-and-dragons wiki!
 
-* Current group: [[Steel Reserve|player-characters]]
+* Current group: [[The Steel Reserve|player-characters]]
 * Current campaign: [Lost Mine of Phandelver][campaign]
-* [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
+* Party [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
 
 [campaign]: https://ddb.ac/campaigns/join/874313579322916
 
