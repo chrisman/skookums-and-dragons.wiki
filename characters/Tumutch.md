@@ -4,7 +4,7 @@
 **Class:** Paladin<br>
 **Deity:** The Silver Flame (Does not exist inside of the Forgotten Realms. Who does he really serve?)<br>
 **AC:** 19<br>
-**Brief Description:** Male, slightly receding brown hair with a hint of gray appearing around the temples, early to mid 40's. His well worn boots, dented shield, and general look of distrust lead one to wonder if it was travel, battle, or just the passage of time that produced the man standing in front of you. Best assume a mix of the three.
+**Brief Description:** Male, darkly tanned, slightly receding brown hair with a hint of gray appearing around the temples, early to mid 40's. His well worn boots, dented shield, and general look of distrust lead one to wonder if it was travel, battle, or just the passage of time that produced the man standing in front of you. Best assume a mix of the three.
 
 ## Weapons: 
 - Morningstar (which he occasionally refers to as a "Day Breaker")
