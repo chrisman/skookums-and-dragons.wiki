@@ -1,4 +1,4 @@
-# Dug
+# Dug Hammerheft
 
 <https://www.dndbeyond.com/profile/CDugD/characters/1812147>
 
@@ -13,11 +13,11 @@ him.
 Since a young age, Dug's had a knack for building things and has always focused
 on refining his skills. He quickly became proficient at smithing, masonry, and
 tinkering. Constantly experimenting and trying new approaches, he soon
-surpassed every one of his teachers. Still looking for more guidance in his
-craft, he turned to the Gods of the Forge for new ways to enhance his
+surpassed every one of his guild's masters. Still looking for more guidance in his
+craft, he turned to the gods of the forge for new ways to enhance his
 abilities.
 
-What the Gods began to reveal was that there is a complex system tying
+What the gods began to reveal was that there is a complex system tying
 everything together. Laws of creation that could be leveraged, manipulated, and
 utilized in incredible ways. Even with just a very basic understanding of these
 mechanics, he had found a powerful new tool. He could break metal items down to
