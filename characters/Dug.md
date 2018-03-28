@@ -1,4 +1,4 @@
-# Dug Hammerheft
+# Dug Hammerhound
 
 <https://www.dndbeyond.com/profile/CDugD/characters/1812147>
 
