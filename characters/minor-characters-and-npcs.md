@@ -28,7 +28,7 @@ Members:
 ## Cragmaw
 
 Bunch of goblins currently experiencing unusual levels of evil while under the
-leadership of the tyrannical King Grol.
+leadership of the tyrannical King Dave Grohl.
 
 Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a multi-racial clan comprising all three groups?
 
@@ -38,7 +38,7 @@ They have a thing for dire wolves.
 
 John, Paul, George, and Ringo. Four [dire wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
 
-## King Grol
+## King Dave Grohl
 
 Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
 
@@ -50,14 +50,14 @@ Cragmaw defector briefly befriended by the party in [[Episode 1|01-beginnings]].
 
 Dwarf who hired us to haul his cart full of things to Phandalin.
 
-Current status: Held captive at Cragmaw Castle at Grol's orders. His dead
+Current status: Held captive at Cragmaw Castle at Dave Grohl's orders. His dead
 horse, along with Sildar's, used as a road block in order to ambush Steel
 Reserve. Well, probably not them specifically. Any unlucky passersby really.
 
 ## Commander Klarg
 
 Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
-Grol at Cragmaw Castle.
+Dave Grohl at Cragmaw Castle.
 
 ## Klob
 
