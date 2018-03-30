@@ -35,9 +35,10 @@
 
 ### Interrogation
 
-Here we are again with the gang pressing in on all sides around a lone goblin after massacring
-its entire party. Fisty manacles the goblin and starts to give him the shacke
-down while Ducky tends to the fallen and barely breathing Mayo.
+Here we are once again, with the gang pressing in on all sides around a lone
+goblin after massacring its entire party. Fisty manacles the goblin and starts
+to give him the shacke down while Ducky tends to the fallen and barely
+breathing Mayo.
 
 Mayo is stabilized, has a health potion poured down his throat, and is somewhat
 revived. Hiro lowers the weak monk carefully down the trash chute and carries
@@ -61,8 +62,11 @@ The interrogation is quite effective!
 They learn the following:
 
 * The goblin's name is Glom.
+
 * Who we *thought* was King *Grol* is revealed to actually be Foo Fighter *Dave Grohl*.
+
 * The hulking bugbear the gang just killed was indeed [[Commander Klarg|minor-characters-and-npcs#commander-klarg]]
+
 * Klarg has a second-in-command named Kleeniq who is guarding Sildar back in
   the Eatin' Cave.
 
@@ -81,7 +85,7 @@ They decide to spring the water trap on the goblins.
 
 Fisty magically disguises himself as Klarg. He and Thatso go back down the
 trash chute and approach the bugbear sentries on the bridge. Fisty delivers an
-outstanding performance as Klarg, orders the bugbears to gather everybody in
+outstanding performance as Klarg and orders the bugbears to gather everybody in
 the here in the mouth of the cave.
 
 The bugbears are supremely weirded out by Klarg's unusual behavior:
@@ -96,8 +100,8 @@ the eyes and ears of the familiar--orders the charge. The team rushes forward
 to the pools and starts attacking the two dams.
 
 Fisty stalls while they chip away at the dams. He flies up into the air ("That
-is definitely NOT Klarg!") and taunts the goblinoids and turns the water blood
-red as it finally starts to surge and swell. And then a torrent of water floods
+is definitely NOT Klarg!") and taunts the goblinoids and turns the water blood-red
+as it finally starts to surge and swell. And then a torrent of water floods
 the cave. Fisty just barely stays aloft over the water as the goblinoids are
 swept away and flushed out of the cave and washed up onto the shores of the
 stream outside. Several of them just give up and die right then and right
@@ -112,7 +116,7 @@ the cave. One of them attempts a direct approach and is sniped off by Fisty and
 Ducky, who is now standing on the bridge covering Fisty. The second bugbear
 turns off into the wolf kennel.
 
-The team rushes forward, loudly and clumsily. (Fisty attempts to push his was
+The team rushes forward, loudly and clumsily. (Fisty attempts to push his way
 through what looks like a small passage into the cavern ahead but is swept down
 by the passing water and falls down.) At the other end of the bridge is a
 narrow hall opening up into a broad cavern.
@@ -182,7 +186,8 @@ The group collectively nods and accepts this.
 
 Fisty, still in the form of Klarg, attempts to approach the mouth of the cave,
 crawling carefully through the ball bearings, sweeping them to the side and
-calling out, "It's me! It's Klarg! I'm covered in blood! *My god! There's blood everywhere!*"
+calling out, "It's me! It's Klarg! I'm covered in blood! *My god! There's blood
+everywhere!*"
 
 But the goblins aren't having any of that nonsense and they fire on him as he
 enters the entryway. Fisty bravely crawls away.
@@ -195,14 +200,16 @@ Multiple goblin archers lie below them, and a mad goblin dressed up like a
 court jester is entertaining himself and giggling to himself in the corner.
 
 Kleeniq calls out to the group and offers a deal in exchange for the Klarg's
-life. Somebody yells back, "Klarg? We killed that guy way back in
-episode three!" and Kleeniq's like, "Oh, cool. Okay, nice, I was gonna double cross
+life. Somebody yells back, "Klarg? We killed that guy way back in episode
+three!" and Kleeniq's like, "Oh, cool. Okay, nice, I was gonna double cross
 you anyway. Kill these fools!"
 
 Combat continues.
 
 The weird little jester is sniping at the team with its bow and arrow between
-inept attempts to cast some kind of magic with a little stick that he's brandishing as though it's a wand, making sounds _exactly_ like the sound of Eric making squealing goblin gibberish noises.
+inept attempts to cast some kind of magic with a little stick that he's
+brandishing as though it's a wand, making sounds _exactly_ like the sound of
+Eric making squealing goblin gibberish noises.
 
 Buldrick lands what should be a lethal attack on the creature, but his daggers
 pass harmlessly through. Ducky sees this and assumes physical immunity, assumes
@@ -232,8 +239,9 @@ Meanwhile, Dug, Fisty, and Buldrick are occupied in the back of the room,
 wailing on Kleeniq. When he falls, the remaining goblins lower their weapons in
 surrender.
 
-Sildar is freed ([this closes #1](https://github.com/chrisman/skookums-and-dragons/issues/1)) and is decidedly _unappreciative_, but he just had his arm cut
-off and roasted in front of him, so the group cuts him some slack.
+Sildar is freed ([this closes #1](https://github.com/chrisman/skookums-and-dragons/issues/1))
+and is decidedly _unappreciative_, but he just had his arm cut off and roasted
+in front of him, so the group cuts him some slack.
 
 Buldrick assassinates one of the surrendered, groveling goblins because, Buldrick.
 
