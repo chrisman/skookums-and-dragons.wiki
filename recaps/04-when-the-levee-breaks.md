@@ -196,7 +196,7 @@ court jester is entertaining himself and giggling to himself in the corner.
 
 Kleeniq calls out to the group and offers a deal in exchange for the Klarg's
 life. Somebody yells back, "Klarg? We killed that guy way back in
-episode three!" and Klenniq's like, "Oh, cool. Okay, nice, I was gonna double cross
+episode three!" and Kleeniq's like, "Oh, cool. Okay, nice, I was gonna double cross
 you anyway. Kill these fools!"
 
 Combat continues.
