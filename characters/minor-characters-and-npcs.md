@@ -59,6 +59,13 @@ Reserve. Well, probably not them specifically. Any unlucky passersby really.
 Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
 Dave Grohl at Cragmaw Castle.
 
+Secretly a sensitive guy and an artist who likes making little sculptures and
+figurines. Ducky is currently in possession of both his wolf skull helm and his
+jade frog statue.
+
+Current status: either dead, or being digested by Mayonez, or banished to the
+pocket dimension inside Mayo's belly.
+
 ## Klob
 
 *previously known as "Unknown Goblin"*
