@@ -54,8 +54,7 @@ Ducky finds a treasure chest full of coins, healing potions, and a little jade
 frog statue.
 
 Meanwhile Fisty and Buldrick are playing Bad Cop/Sleazy Cop. Undeterred by the
-language barrier, the rogue gleefully shows a [[palm full of ball
-bearings|cliches#ball-bearings]] to the confused goblin.
+language barrier, the rogue gleefully shows a [[palm full of ball bearings|cliches#ball-bearings]] to the confused goblin.
 
 The interrogation is quite effective!
 
@@ -63,8 +62,7 @@ They learn the following:
 
 * The goblin's name is Glom.
 * Who we *thought* was King *Grol* is revealed to actually be Foo Fighter *Dave Grohl*.
-* The hulking bugbear the gang just killed was indeed [[Commander
-  Klarg|minor-characters-and-npcs#commander-klarg]]
+* The hulking bugbear the gang just killed was indeed [[Commander Klarg|minor-characters-and-npcs#commander-klarg]]
 * Klarg has a second-in-command named Kleeniq who is guarding Sildar back in
   the Eatin' Cave.
 
