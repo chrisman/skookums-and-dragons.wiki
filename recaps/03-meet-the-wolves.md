@@ -14,13 +14,13 @@
   looking for a way back to sea after some serious land-based revelry. Four
   Hobgoblin lookouts spotted the party and were quickly dispatched.
 * Party
-    * Buldrick the Eladrin Swashbuckler
-    * Fisty the Tiefling Warlock
-    * Mayonez the Lizardfolk Drunken Master
-    * Hiro the Dragonborn Samurai
-    * Ducky the Gnome Wizard
-    * Tumutch the Human Paladin of the Silver Flame
-    * Dug the Dwarf Forge Cleric.
+    * Buldrick, Eladrin Swashbuckler
+    * Fisty, Tiefling Tome Pact Warlock
+    * Mayonez, Lizardfolk Drunken Master
+    * Hiro, Dragonborn Samurai
+    * Ducky, Gnome Wizard
+    * Tumutch, Human Paladin of the Silver Flame
+    * Dug, Dwarf Forge Cleric.
 
 ## Preface
 
