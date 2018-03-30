@@ -232,7 +232,7 @@ Meanwhile, Dug, Fisty, and Buldrick are occupied in the back of the room,
 wailing on Kleeniq. When he falls, the remaining goblins lower their weapons in
 surrender.
 
-Sildar is freed and is decidedly _unappreciative_, but he just had his arm cut
+Sildar is freed ([this closes #1](https://github.com/chrisman/skookums-and-dragons/issues/1)) and is decidedly _unappreciative_, but he just had his arm cut
 off and roasted in front of him, so the group cuts him some slack.
 
 Buldrick assassinates one of the surrendered, groveling goblins because, Buldrick.
