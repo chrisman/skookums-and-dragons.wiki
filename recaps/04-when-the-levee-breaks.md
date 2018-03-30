@@ -35,7 +35,7 @@
 
 ### Interrogation
 
-Here we are again with the gang pressing in on all sides around lone goblin after massacring
+Here we are again with the gang pressing in on all sides around a lone goblin after massacring
 its entire party. Fisty manacles the goblin and starts to give him the shacke
 down while Ducky tends to the fallen and barely breathing Mayo.
 
