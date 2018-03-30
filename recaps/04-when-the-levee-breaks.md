@@ -62,6 +62,7 @@ The interrogation is quite effective!
 They learn the following:
 
 * The goblin's name is Glom.
+* Who we *thought* was King *Grol* is revealed to actually be Foo Fighter *Dave Grohl*.
 * The hulking bugbear the gang just killed was indeed [[Commander
   Klarg|minor-characters-and-npcs#commander-klarg]]
 * Klarg has a second-in-command named Kleeniq who is guarding Sildar back in
