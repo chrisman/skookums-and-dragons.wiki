@@ -204,6 +204,8 @@ life. Somebody yells back, "Klarg? We killed that guy way back in episode
 three!" and Kleeniq's like, "Oh, cool. Okay, nice, I was gonna double cross
 you anyway. Kill these fools!"
 
+And then he hurls Sildar over the ledge behind him. Sildar tumbles down toward the roasting spit and Klenniq enters the fray himself.
+
 Combat continues.
 
 The weird little jester is sniping at the team with its bow and arrow between
@@ -236,7 +238,7 @@ into the air and dissipates. The goblin, now free, experiences a brief moment
 of lucidity before swaying on its feet and falling down dead.
 
 Meanwhile, Dug, Fisty, and Buldrick are occupied in the back of the room,
-wailing on Kleeniq. When he falls, the remaining goblins lower their weapons in
+wailing on Kleeniq. When he falls at Dug's hands, the remaining goblins lower their weapons in
 surrender.
 
 Sildar is freed ([this closes #1](https://github.com/chrisman/skookums-and-dragons/issues/1))
