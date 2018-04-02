@@ -238,7 +238,13 @@ into the air and dissipates. The goblin, now free, experiences a brief moment
 of lucidity before swaying on its feet and falling down dead.
 
 Meanwhile, Dug, Fisty, and Buldrick are occupied in the back of the room,
-wailing on Kleeniq. When he falls at Dug's hands, the remaining goblins lower their weapons in
+wailing on Kleeniq. 
+
+Buldrick crouches down into position and yells, "[[Shield!|team-tactic-shield-vault]]" and everybody looks around expecting Hiro to appear to complete the maneuver, but he doesn't because he's still back at the cart tending to Mayonez.
+
+Combat continues.
+
+Kleeniq finally falls at Dug's hands, and the remaining goblins lower their weapons in
 surrender.
 
 Sildar is freed ([this closes #1](https://github.com/chrisman/skookums-and-dragons/issues/1))
