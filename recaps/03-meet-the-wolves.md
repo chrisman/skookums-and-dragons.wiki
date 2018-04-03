@@ -4,7 +4,7 @@
 
 * 2018.03.22
 * Present: Eric, Drey, Ryan, James, Chris O., Chris B., Alex, Corey
-* Summary:  After "questioning" the charmed Goblin, the party learned about the
+* Previously:  After "questioning" the charmed Goblin, the party learned about the
   Goblin, Bugbear, and Hobgoblin host holed up in a nearby cave. He pointed you
   towards the Cragmaw Hideout and you set off, dispatching your informant with
   blade and bolt. After hiding the cart and carefully navigating some traps
@@ -14,13 +14,13 @@
   looking for a way back to sea after some serious land-based revelry. Four
   Hobgoblin lookouts spotted the party and were quickly dispatched.
 * Party
-    * Buldrick, Eladrin Swashbuckler
-    * Fisty, Tiefling Tome Pact Warlock
-    * Mayonez, Lizardfolk Drunken Master
-    * Hiro, Dragonborn Samurai
-    * Ducky, Gnome Wizard
-    * Tumutch, Human Paladin of the Silver Flame
-    * Dug, Dwarf Forge Cleric.
+    * 🤹‍♂️ Buldrick, Eladrin Swashbuckler
+    * 😈 Fisty, Tiefling Tome Pact Warlock
+    * 🦎 Mayonez, Lizardfolk Drunken Master
+    * 🐲 Hiro, Dragonborn Samurai
+    * 🦆 Ducky, Gnome Wizard
+    * 🛡 Tumutch, Human Paladin of the Silver Flame
+    * 🛠 Dug, Dwarf Forge Cleric.
 
 ## Preface
 
