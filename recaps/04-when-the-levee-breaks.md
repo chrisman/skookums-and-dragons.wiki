@@ -61,7 +61,7 @@ The interrogation is quite effective!
 
 They learn the following:
 
-* The goblin's name is Glom.
+* The goblin's name is [[Glom|minor-characters-and-npcs#glom]].
 
 * Who we *thought* was King *Grol* is revealed to actually be Foo Fighter *Dave Grohl*.
 

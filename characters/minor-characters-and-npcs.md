@@ -30,17 +30,29 @@ Members:
 Bunch of goblins currently experiencing unusual levels of evil while under the
 leadership of the tyrannical King Dave Grohl.
 
-Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a multi-racial clan comprising all three groups?
+Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a
+multi-racial clan comprising all three groups?
 
 They have a thing for dire wolves.
 
 ## Fab Four
 
-John, Paul, George, and Ringo. Four [dire wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
+John, Paul, George, and Ringo. Four [dire
+wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by
+Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
 
 ## King Dave Grohl
 
 Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
+
+## Glom
+
+Goblin captured after The Gang killed Commander Klarg at the end of [[Episode 3|03-meet-the-wolves]]
+and interrogated at the beginning of [[Episode 4|04-when-the-levee-breaks]].
+
+Glom's is the first interrogation from The Gang that any creature has survived.
+
+Current status: unknown. (Last seen cowering in a corner in Klarg's lair.)
 
 ## Grunk
 
