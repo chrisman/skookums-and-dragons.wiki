@@ -67,7 +67,7 @@ They learn the following:
 
 * The hulking bugbear the gang just killed was indeed [[Commander Klarg|minor-characters-and-npcs#commander-klarg]]
 
-* Klarg has a second-in-command named Kleeniq who is guarding Sildar back in
+* Klarg has a second-in-command named [[Kleeniq|minor-characters-and-npcs#kleeniq]] who is guarding Sildar back in
   the Eatin' Cave.
 
 And they get some general info about the layout of the cave and its defenses,
@@ -204,7 +204,8 @@ life. Somebody yells back, "Klarg? We killed that guy way back in episode
 three!" and Kleeniq's like, "Oh, cool. Okay, nice, I was gonna double cross
 you anyway. Kill these fools!"
 
-And then he hurls Sildar over the ledge behind him. Sildar tumbles down toward the roasting spit and Klenniq enters the fray himself.
+And then he hurls Sildar over the ledge behind him. Sildar tumbles down toward
+the roasting spit and Klenniq enters the fray himself.
 
 Combat continues.
 
@@ -240,7 +241,10 @@ of lucidity before swaying on its feet and falling down dead.
 Meanwhile, Dug, Fisty, and Buldrick are occupied in the back of the room,
 wailing on Kleeniq. 
 
-Buldrick crouches down into position and yells, "[[Shield!|team-tactic-shield-vault]]" and everybody looks around expecting Hiro to appear to complete the maneuver, but he doesn't because he's still back at the cart tending to Mayonez.
+Buldrick crouches down into position and yells,
+"[[Shield!|team-tactic-shield-vault]]" and everybody looks around expecting
+Hiro to appear to complete the maneuver, but he doesn't because he's still back
+at the cart tending to Mayonez.
 
 Combat continues.
 

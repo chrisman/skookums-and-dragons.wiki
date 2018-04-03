@@ -66,12 +66,23 @@ jade frog statue.
 Current status: either dead, or being digested by Mayonez, or banished to the
 pocket dimension inside Mayo's belly.
 
+## Kleeniq
+
+Second banana to Klarg. Hobgoblin. Tried to get The Gang to kill Klarg for him.
+To which The Gang replied, "We can't kill him for you because we already killed
+him for _us_!"
+
+Responsible for roughing up Sildar pretty bad.
+
+current status: killed by Dug
+
 ## Klob
 
 *previously known as "Unknown Goblin"*
 
 Poor, doomed lone goblin. psycologically and physically tortured, and
-ultimately killed by the group in [[Episode 2|02-interrogation]]. Never learned his name :(
+ultimately killed by the group in [[Episode 2|02-interrogation]]. Never learned
+his name :(
 
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
 
