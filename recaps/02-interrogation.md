@@ -37,7 +37,7 @@ Fisty's teammates:
 
 1. Buldrick attempts, several times, to either seduce or intimidate the goblin
    (actual motives unclear) by making continued references to the handful of
-   ball bearings he is rolling around in his palm. Nobody is sure whether
+   [[ball bearings|cliches#ball-bearings]] he is rolling around in his palm. Nobody is sure whether
    there's some kind of innuendo going on here, or if he's about to go off the
    deep end and somehow physically torture the goblin. Later he explains he was
    going to "insert the bearings" into the goblin, which clarifies nothing.
