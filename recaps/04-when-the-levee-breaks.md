@@ -130,29 +130,27 @@ Ducky shudders and feels a sense of loss.
 
 💀🦉
 
-Buldrick deliberately counts out 900 ball bearings and scatters them across the
-entrance to the cavern and the group retreats into the hallway and regroups.
+Buldrick moves forward in the direction that Thatso went and is able to hear movement in the room ahead. Not wanting to walk into an ambush but also not willing to use all of his ball bearings, he deliberately counts out 900 ball bearings and scatters them across the entrance to the cavern. The group then retreats into the hallway and regroups. Tumutch plays his bagpipes to candlelight in an attempt to draw out the occupants of the cave. It's not very effective. Tumutch then breaks his bagpipes.
 
 Not quite up to the task right now of taking on a huge room full of goblins,
-the group decides to stop and strategize for about an hour. Short rest!
+the group decides to stop and strategize for about an hour and let Tumutch fix his bagpipes. Short rest!
 
 Two things happen during this rest:
 
 1. The goblins apparently get hungry. They cut off Sildar's arm in the back of the
    cavern, attach it to a spit, and start roasting it over the fire.
 
-2. Responding to some stimuli felt by him and him alone, Buldrick turns and
-   sprints away back across the bridge. The group watches him go, collectively
+2. Responding to some stimuli felt by him and him alone (retcon: remembering that there was a bear trap in the costco boxes), Buldrick turns and sprints away back across the bridge. The group watches him go, collectively
    shrug their shoulders, and continue reading, eating, drinking, and talking
 
 ## Buldrick's Solo Adventure
 
-Buldrick, for reasons known to himself, is sprinting through the caves, back
+Buldrick, for reasons known to himself (see the above retcon), is sprinting through the caves, back
 across the bridge, past the broken dams, past the now depleted pools, back into
 Klarg's hall where he finds a huge bugbear and the original Fab Four pack of
 dire wolves, now agitated and primed for combat by the bugbear.
 
-The rogue assesses his five to one odds, and decides to get out of there.
+The rogue assesses his five to one odds, and decides to grab the bear trap he came for and get out of there.
 
 Drawing on his ancestral connection to the feywild, Buldrick dashes straight
 toward the enemies in front of him, shimmers and fades from sight, and
@@ -187,12 +185,12 @@ The group collectively nods and accepts this.
 Fisty, still in the form of Klarg, attempts to approach the mouth of the cave,
 crawling carefully through the ball bearings, sweeping them to the side and
 calling out, "It's me! It's Klarg! I'm covered in blood! *My god! There's blood
-everywhere!*"
+everywhere!*" (He poured the contents of a waterskin on his head and turned it blood red)
 
 But the goblins aren't having any of that nonsense and they fire on him as he
 enters the entryway. Fisty bravely crawls away.
 
-The group gathers up all their nerve and follows as Tumutch charges into the
+The group gathers up all their nerve and follows as Tumutch charges blindly into the
 room. Chaotic battle ensues.
 
 At the back of the cave, Kleeniq is holding a wretched and one-armed Sildar.
@@ -228,7 +226,9 @@ insane by one of it's crazy goblin gods.
 Ducky shouts at Tumutch to heal the nilbog. Tumutch is like, "I got this,"
 uncorks one of his healing potions, and empties it out over the nilbog's head.
 
-The nilbog gets wet.
+The nilbog gets wet and immediately hates Tumutch. 
+
+The nilbog then tries repeatedly to hit Tumutch with his stick magic managing to successfully hit him once to little effect.
 
 Next Ducky approaches the nilbog and pulls out her last two remaining health
 potions. She sips both, showing that the contents are safe to drink, and hands
@@ -264,4 +264,4 @@ _the end?_
 * The Gang spend a _really_ long time leading up this session creating a
   detailed, intricate plan with multiple contingencies and lots of _Its Always
   Sunny in Philadephia_ references. A plan which almost immediately went
-  straight out the window.
+  straight out the window. RIP the D.E.N.N.I.S. System
