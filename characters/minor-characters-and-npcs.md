@@ -80,6 +80,8 @@ pocket dimension inside Mayo's belly.
 
 ## Kleeniq
 
+Pronounced Kleenex
+
 Second banana to Klarg. Hobgoblin. Tried to get The Gang to kill Klarg for him.
 To which The Gang replied, "We can't kill him for you because we already killed
 him for _us_!"
