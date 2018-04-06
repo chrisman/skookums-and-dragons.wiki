@@ -37,7 +37,7 @@
 
 Here we are once again, with the gang pressing in on all sides around a lone
 goblin after massacring its entire party. Fisty manacles the goblin and starts
-to give him the shacke down while Ducky tends to the fallen and barely
+to give him the shake down while Ducky tends to the fallen and barely
 breathing Mayo.
 
 Mayo is stabilized, has a health potion poured down his throat, and is somewhat
@@ -55,7 +55,8 @@ Ducky finds a treasure chest full of coins, healing potions, and a little jade
 frog statue.
 
 Meanwhile Fisty and Buldrick are playing Bad Cop/Sleazy Cop. Undeterred by the
-language barrier, the rogue gleefully shows a [[palm full of ball bearings|cliches#ball-bearings]] to the confused goblin.
+language barrier, the rogue gleefully shows a [[palm full of ball bearings|cliches#ball-bearings]]
+to the confused goblin.
 
 The interrogation is quite effective!
 
@@ -63,12 +64,14 @@ They learn the following:
 
 * The goblin's name is [[Glom|minor-characters-and-npcs#glom]].
 
-* Who we *thought* was King *Grol* is revealed to actually be Foo Fighter *Dave Grohl*.
+* Who we *thought* was King *Grol* is revealed to actually be Foo Fighter 
+  [[Dave *Grohl*|minor-characters-and-npcs#king-dave-grohl]].
 
-* The hulking bugbear the gang just killed was indeed [[Commander Klarg|minor-characters-and-npcs#commander-klarg]]
+* The hulking bugbear the gang just killed was indeed
+  [[Commander Klarg|minor-characters-and-npcs#commander-klarg]]
 
-* Klarg has a second-in-command named [[Kleeniq|minor-characters-and-npcs#kleeniq]] who is guarding Sildar back in
-  the Eatin' Cave.
+* Klarg has a second-in-command named [[Kleeniq|minor-characters-and-npcs#kleeniq]]
+  who is guarding Sildar back in the Eatin' Cave.
 
 And they get some general info about the layout of the cave and its defenses,
 in addition to some info about the location of Castle Cragmaw.
@@ -130,7 +133,9 @@ Ducky shudders and feels a sense of loss.
 
 💀🦉
 
-Buldrick moves forward in the direction that Thatso went and is able to hear movement in the room ahead. Not wanting to walk into an ambush but also not willing to use all of his ball bearings, he deliberately counts out 900 ball bearings and scatters them across the entrance to the cavern. The group then retreats into the hallway and regroups. Tumutch plays his bagpipes to candlelight in an attempt to draw out the occupants of the cave. It's not very effective. Tumutch then breaks his bagpipes.
+Buldrick moves forward in the direction that Thatso went and is able to hear movement in the room ahead. Not wanting to walk into an ambush but also not willing to use all of his ball bearings, he deliberately counts out 900 ball bearings and scatters them across the entrance to the cavern, retaining 100 to be used later in some awful and obscene manner of his choosing. The group then retreats into the hallway and regroups.
+
+Tumutch plays his bagpipes in the soft candlelight in an attempt to draw out the occupants of the cave. It's not very effective. Tumutch then breaks his bagpipes.
 
 Not quite up to the task right now of taking on a huge room full of goblins,
 the group decides to stop and strategize for about an hour and let Tumutch fix his bagpipes. Short rest!
@@ -140,12 +145,12 @@ Two things happen during this rest:
 1. The goblins apparently get hungry. They cut off Sildar's arm in the back of the
    cavern, attach it to a spit, and start roasting it over the fire.
 
-2. Responding to some stimuli felt by him and him alone (retcon: remembering that there was a bear trap in the costco boxes), Buldrick turns and sprints away back across the bridge. The group watches him go, collectively
-   shrug their shoulders, and continue reading, eating, drinking, and talking
+2. Responding to some stimuli felt by him and him alone (retcon: remembering that there was a bear trap in the Costco boxes), Buldrick turns and sprints away back across the bridge. The group watches him go, collectively
+   shrug their shoulders, and continue reading, eating, drinking, and talking.
 
 ## Buldrick's Solo Adventure
 
-Buldrick, for reasons known to himself (see the above retcon), is sprinting through the caves, back
+Buldrick, visions of bear traps dancing in his head, is sprinting through the caves, back
 across the bridge, past the broken dams, past the now depleted pools, back into
 Klarg's hall where he finds a huge bugbear and the original Fab Four pack of
 dire wolves, now agitated and primed for combat by the bugbear.
@@ -194,8 +199,9 @@ The group gathers up all their nerve and follows as Tumutch charges blindly into
 room. Chaotic battle ensues.
 
 At the back of the cave, Kleeniq is holding a wretched and one-armed Sildar.
-Multiple goblin archers lie below them, and a mad goblin dressed up like a
-court jester is entertaining himself and giggling to himself in the corner.
+Between Kleeniq and the group lie multiple goblin archers, and a mad goblin
+dressed up like a court jester is entertaining himself and giggling to
+himself in the corner.
 
 Kleeniq calls out to the group and offers a deal in exchange for the Klarg's
 life. Somebody yells back, "Klarg? We killed that guy way back in episode
@@ -228,14 +234,18 @@ uncorks one of his healing potions, and empties it out over the nilbog's head.
 
 The nilbog gets wet and immediately hates Tumutch. 
 
-The nilbog then tries repeatedly to hit Tumutch with his stick magic managing to successfully hit him once to little effect.
+The nilbog then tries repeatedly to hit Tumutch with his stick magic managing
+to successfully hit him once to little effect.
 
 Next Ducky approaches the nilbog and pulls out her last two remaining health
 potions. She sips both, showing that the contents are safe to drink, and hands
 one to the nilbog, offers a hearty Cheers! and downs the potion.
 
-As the nilbog does the same, the possessing spirit rises out of the body up
-into the air and dissipates. The goblin, now free, experiences a brief moment
+Fisty, bloodied and quite hurt from battle, looks on with despair as the last
+two healing potions are quaffed.
+
+As the nilbog downs its potion, the possessing spirit rises up out of the body,
+into the air, and dissipates. The goblin, now free, experiences a brief moment
 of lucidity before swaying on its feet and falling down dead.
 
 Meanwhile, Dug, Fisty, and Buldrick are occupied in the back of the room,
