@@ -16,15 +16,20 @@ After Hiro escorted an injured Mayonez back to the cart to recover and digest, t
     * 🦎 Mayonez the Slav, Lizardfolk Drunken Master Monk
     * ⚔️ Hiro Protagonist, Dragonborn Samurai
 
-## Preface
-
-
-
 ## Recap
+1. Boxes and Spare Limbs
+2. A Whisper In The Trees
+3. Dragon Tales
+4. The Most Handicapable Man
 
 
+### Boxes and Spare Limbs
 
-### Interrogation
+### A Whisper In The Trees
+
+### Dragon Tales
+
+### The Most Handicapable Man
 
 
 
