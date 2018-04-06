@@ -65,7 +65,7 @@ They learn the following:
 * The goblin's name is [[Glom|minor-characters-and-npcs#glom]].
 
 * Who we *thought* was King *Grol* is revealed to actually be Foo Fighter 
-  [[Dave *Grohl*|minor-characters-and-npcs#king-dave-grohl]].
+  [[Dave Grohl|minor-characters-and-npcs#king-dave-grohl]].
 
 * The hulking bugbear the gang just killed was indeed
   [[Commander Klarg|minor-characters-and-npcs#commander-klarg]]
