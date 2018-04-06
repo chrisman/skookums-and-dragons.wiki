@@ -178,7 +178,7 @@ By way of explaining his absence, and the gruesome severed appendage he's
 carrying, he simply offers "Fell down a trash shoot and almost trapped myself
 in the trap."
 
-The group collectively nods and accepts this.
+The group collectively nods and accepts this. "That's so Buldrick!"
 
 ## The Eatin' Cave
 
