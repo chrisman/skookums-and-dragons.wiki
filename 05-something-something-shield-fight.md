@@ -29,7 +29,7 @@ After Hiro escorted an injured Mayonez back to the cart to recover and digest, t
 
 ### Dragon Tales
 
-### The Most Handicapable Man
+### The Most (Handi)Capable Man
 
 
 
