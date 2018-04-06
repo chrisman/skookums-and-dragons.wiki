@@ -133,29 +133,41 @@ Ducky shudders and feels a sense of loss.
 
 💀🦉
 
-Buldrick moves forward in the direction that Thatso went and is able to hear movement in the room ahead. Not wanting to walk into an ambush but also not willing to use all of his ball bearings, he deliberately counts out 900 ball bearings and scatters them across the entrance to the cavern, retaining 100 to be used later in some awful and obscene manner of his choosing. The group then retreats into the hallway and regroups.
+Buldrick moves forward in the direction that Thatso went and is able to hear
+movement in the room ahead. Not wanting to walk into an ambush but also not
+willing to use all of his ball bearings, he deliberately counts out 900 ball
+bearings and scatters them across the entrance to the cavern, retaining 100 to
+be used later in some awful and obscene manner of his choosing. The group then
+retreats into the hallway and regroups.
 
-Tumutch plays his bagpipes in the soft candlelight in an attempt to draw out the occupants of the cave. It's not very effective. Tumutch then breaks his bagpipes.
+Tumutch plays his bagpipes in the soft candlelight in an attempt to draw out
+the occupants of the cave. It's not very effective. Tumutch then breaks his
+bagpipes.
 
 Not quite up to the task right now of taking on a huge room full of goblins,
-the group decides to stop and strategize for about an hour and let Tumutch fix his bagpipes. Short rest!
+the group decides to stop and strategize for about an hour and let Tumutch fix
+his bagpipes. Short rest!
 
 Two things happen during this rest:
 
 1. The goblins apparently get hungry. They cut off Sildar's arm in the back of the
    cavern, attach it to a spit, and start roasting it over the fire.
 
-2. Responding to some stimuli felt by him and him alone (retcon: remembering that there was a bear trap in the Costco boxes), Buldrick turns and sprints away back across the bridge. The group watches him go, collectively
-   shrug their shoulders, and continue reading, eating, drinking, and talking.
+2. Responding to some stimuli felt by him and him alone (retcon: remembering
+   that there was a bear trap in the Costco boxes), Buldrick turns and sprints
+   away back across the bridge. The group watches him go, collectively shrug
+   their shoulders, and continue reading, eating, drinking, and talking.
 
 ## Buldrick's Solo Adventure
 
-Buldrick, visions of bear traps dancing in his head, is sprinting through the caves, back
-across the bridge, past the broken dams, past the now depleted pools, back into
-Klarg's hall where he finds a huge bugbear and the original Fab Four pack of
-dire wolves, now agitated and primed for combat by the bugbear.
+Buldrick, visions of bear traps dancing in his head, is sprinting through the
+caves, back across the bridge, past the broken dams, past the now depleted
+pools, back into Klarg's hall where he finds a huge bugbear and the original
+Fab Four pack of dire wolves, now agitated and primed for combat by the
+bugbear.
 
-The rogue assesses his five to one odds, and decides to grab the bear trap he came for and get out of there.
+The rogue assesses his five to one odds, and decides to grab the bear trap he
+came for and get out of there.
 
 Drawing on his ancestral connection to the feywild, Buldrick dashes straight
 toward the enemies in front of him, shimmers and fades from sight, and
@@ -190,13 +202,14 @@ The group collectively nods and accepts this. "That's so Buldrick!"
 Fisty, still in the form of Klarg, attempts to approach the mouth of the cave,
 crawling carefully through the ball bearings, sweeping them to the side and
 calling out, "It's me! It's Klarg! I'm covered in blood! *My god! There's blood
-everywhere!*" (He poured the contents of a waterskin on his head and turned it blood red)
+everywhere!*" (He poured the contents of a waterskin on his head and turned it
+blood red)
 
 But the goblins aren't having any of that nonsense and they fire on him as he
 enters the entryway. Fisty bravely crawls away.
 
-The group gathers up all their nerve and follows as Tumutch charges blindly into the
-room. Chaotic battle ensues.
+The group gathers up all their nerve and follows as Tumutch charges blindly
+into the room. Chaotic battle ensues.
 
 At the back of the cave, Kleeniq is holding a wretched and one-armed Sildar.
 Between Kleeniq and the group lie multiple goblin archers, and a mad goblin
