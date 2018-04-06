@@ -25,6 +25,7 @@
 * [[Episode 2|02-interrogation]]
 * [[Episode 3|03-meet-the-wolves]]
 * [[Episode 4|04-when-the-levee-breaks]]
+* [[Episode 5|05-something-something-shield-fight]]
 
 ## Characters
 
