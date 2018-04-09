@@ -1,3 +1,7 @@
+# Places
+
+This is a list of notable places and locations.
+
 ## Cragmaw Castle
 
 A castle in the woods where Dave Grohl is holding Grunden.
