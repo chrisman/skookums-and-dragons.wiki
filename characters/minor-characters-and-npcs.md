@@ -29,6 +29,8 @@ Members:
 
 A member and some kind of leader of the gang of Ghillie Kobolds. Has some kind of flaming hand magic. Entered into an agreement with Hiro, who promised to deliver a dragon to him.
 
+Current status: unknown
+
 ## Costco
 
 A large and powerful merchant guild in Phandalin. Crates bearing Costco's blue lion emblem were found in Klarg's caves. An attempt was made to return several of the crates to Costco in Phandalin, but most were lost in a skirmish with a Green Dragon.
@@ -49,6 +51,8 @@ John, Paul, George, and Ringo. Four [dire
 wolves](https://roll20.net/compendium/dnd5e/Dire%20Wolf#content). Tamed by
 Ducky and used in combat by The Gang in [[Episode 3|03-meet-the-wolves]].
 
+Current status: the DM won't let us keep them 😞
+
 ## Ghillie Kobolds
 
 A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a green dragon that has been seen around Phandalin. They really roughed up Hiro's retainers and were caught pillaging The Gang's supplies for dragon tribute.
@@ -68,7 +72,9 @@ Current status: unknown. (Last seen cowering in a corner in Klarg's lair.)
 
 ## Green Dragon
 
-A rude and greedy green dragon that first appeared in Episode 5, when it kind of toyed and cat-and-moused with the gang for a little while before getting bored and leaving. 
+A rude and greedy green dragon that first appeared in [[Episode 5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and cat-and-moused with the gang for a little while before getting bored and leaving.
+
+Current status: unknown
 
 ## Grunk
 
@@ -78,9 +84,10 @@ Cragmaw defector briefly befriended by the party in [[Episode 1|01-beginnings]].
 
 Dwarf who hired us to haul his cart full of things to Phandalin.
 
-Current status: Held captive at Cragmaw Castle at Dave Grohl's orders. His dead
-horse, along with Sildar's, used as a road block in order to ambush Steel
+His dead horse, along with Sildar's, used as a road block in order to ambush Steel
 Reserve. Well, probably not them specifically. Any unlucky passersby really.
+
+Current status: Held captive at Cragmaw Castle at Dave Grohl's orders.
 
 ## Commander Klarg
 
@@ -125,10 +132,13 @@ under the leadership of Mysterious New Leader of the Brigands
 
 ## Sildar Hallwinter
 
-Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
+Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer? Possibly an employee of Gundren and so our equal?
 
-Current status: presumably held in the Eatin' Cave by the Cragmaw. Being
-fattened up for eatin'
+Held by the Cragmaw for fattening up and eating. Actually did have his arm severed, roasted, and partially devoured by the goblins before The Gang got around to rescuing him.
+
+Suffered a lot of abuse at the hands of the well intentioned (?) group, and finally parted ways with the gang on the way to Phandelin.
+
+Current status: unknown.
 
 ## Thatso Raven the Owl
 
