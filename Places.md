@@ -4,8 +4,8 @@ This is a list of notable places and locations.
 
 <details>
 
-<summary>Blank map</summary>
-[[/files/map.jpg|map of the area]]
+<summary>Map of the journey</summary>
+[[/files/journey.png|map of the area]]
 
 </details>
 

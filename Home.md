@@ -41,7 +41,7 @@
 
 ## Places
 
-* [[Places]]
+* [[places]]
 
 ## Team Tactics
 
