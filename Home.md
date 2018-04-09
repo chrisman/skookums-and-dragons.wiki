@@ -27,7 +27,7 @@
 * [[Episode 4|04-when-the-levee-breaks]]
 * [[Episode 5|05-dragons?-dragons!]]
 
-## Characters
+## People
 
 * Player Characters
     * [[Buldrick]]
@@ -38,6 +38,10 @@
     * [[Mayonez]]
     * [[Tumutch]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
+
+## Places
+
+* [[Places]]
 
 ## Team Tactics
 
