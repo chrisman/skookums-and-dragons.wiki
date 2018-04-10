@@ -12,7 +12,7 @@
 - Dagger
 
 ## Magic Items:
-- ~Pipes of the Sewers (summon all rats within a half mile)~
+- ~Pipes of the Sewers (summon all rats within a half mile)~ Surrendered to the [[Green Dragon|minor-characters-and-npcs#green-dragon]] in [[Ep. 5|05-Dragons?-Dragons!]]
 - [[Candle of the Deep|cliches#shitwick]] (Never burns down, can burn under water, looks and kind of smells like shit)
 
 ## Unique Features:
