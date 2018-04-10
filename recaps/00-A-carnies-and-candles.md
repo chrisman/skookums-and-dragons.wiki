@@ -60,7 +60,7 @@ by throwing a live rat.
 The party heads into the Mirror Maze and discovers the townspeople and carnival
 owner trapped by some sort of demon. They defeat it and begrudgingly free the
 captives despite their lack of funds to motivate the group. They refuse to free
-the candlemaker without getting some candles.
+the candlemaker without getting some [[candles|cliches#shitwick]].
 
 ### Aftermath
 

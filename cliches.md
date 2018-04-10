@@ -8,5 +8,22 @@ anybody really with his collection of ball bearings.
 He's never actually done this, and his intent to do so is rarely
 clear because he never has the opportunity to explain what he's doing
 whenever he menacingly rolls the balls around in his hand or asks people if
-they "like ball bearings", and his would-be victims (and his friends) often just end up confused
-and/or weirded out.
+they "like ball bearings", and his would-be victims (and his friends) often
+just end up confused and/or weirded out.
+
+## Shitwick
+
+The fabled `Candle of the Deep` which will burn underwater and never burn down.
+Awarded to the fledgling group in [[pre-episode A|00-A-carnies-and-candles]] by
+the Candlemaker. Well, kind of extorted from the Candlemaker in exchange for
+freeing him.
+
+It looks like a poop 💩
+
+There are four of them:
+
+* Hiro sold his to [[Bolo|minor-characters-and-npcs#bolo]] in [[Episode 5|05-Dragons?-Dragons!]]
+
+* Fisty might have left his lying on the ground.
+
+* Buldrick and Tumutch presumably still possess theirs.

@@ -96,8 +96,8 @@ The kobold is super unimpressed with attempts at intimidation, and flat out
 refuses to acknowledge Hiro's dragon superiority. "You're not a real dragon!"
 
 Trying _really_ hard to negotiate this peacefully, Hiro offers his magic
-candle. The kobold refuses, producing a flame in the palm of its hand. "We need
-more than a candle!"
+[[candle|cliches#shitwick]]. The kobold refuses, producing a flame in the palm
+of its hand. "We need more than a candle!" But then he takes it anyway.
 
 Mayo does some kind of cool grappling hook "Get over here" move and yanks
 the kobold to him, and still somehow avoids initiating full blown combat. 

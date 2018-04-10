@@ -140,7 +140,7 @@ bearings and scatters them across the entrance to the cavern, retaining 100 to
 be used later in some awful and obscene manner of his choosing. The group then
 retreats into the hallway and regroups.
 
-Tumutch plays his bagpipes in the soft candlelight in an attempt to draw out
+Tumutch plays his bagpipes in the soft [[candlelight|cliches#shitwick]] in an attempt to draw out
 the occupants of the cave. It's not very effective. Tumutch then breaks his
 bagpipes.
 
