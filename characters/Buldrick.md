@@ -6,6 +6,6 @@ acrobatic in combat. Seems to be primarily motivated by beer and wenches.
 Notable gear:
 
 * twin katanas
-* ball bearings
+* [[ball bearings|cliches#ball-bearings]]
 * string
 * bear trap
