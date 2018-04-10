@@ -45,6 +45,6 @@ Currently run by the Red Brand Gang.
 
 ## Rave Echo Cave
 
-A lost cave where the magical forge lies.
+A lost cave where the magical forge lies. Dug is probably super excited about this forge.
 
 Current status: lost
