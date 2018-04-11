@@ -8,4 +8,5 @@ These are the people in your adventurers group and ostensibly your friends.
 * [[Fisty McKnuckles|Fisty]]
 * [[Hiro Protagonist|Hiro]]
 * [[Mayonez the Slav|Mayonez]]
+* [[Pankas the Entertainer|Pankas]]
 * [[Tumutch Dijon|Tumutch]]

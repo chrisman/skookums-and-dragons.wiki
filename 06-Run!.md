@@ -1,1 +1,0 @@
-Tumutch got drunk and Pankas hid in a barrel
