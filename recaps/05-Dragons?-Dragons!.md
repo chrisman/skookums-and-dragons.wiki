@@ -141,13 +141,17 @@ the dragon with a spell. The dragon sprays most of the team with poison breath.
 
 Buldrick offers "[[magical ball bearings|cliches#ball-bearings]]" to the dragon.
 
-The dragon seemingly gets bored and flies away.
+Dug casts a spell to temporarily make a completely ordinary light-hammer a magical one and tosses it in front of the dragon. With a little persuasion, he buys into the ruse, and accepts the hammer.
+
+The dragon then proclaims "You have nothing else for me" and smashes the remaining crates. 
+
+The team tries to attack a few more times, unsuccessfully, and after a while the dragon seemingly gets bored and flies away.
 
 ### Shield Fight
 
 In the aftermath, Sildar refuses to return the shield to Dug when he asks for
-it. And Dug offers to take the shield back by force. Dug blinds and deafens
-Sildar with a spell and the super heats the shield until Sildar single-handedly drops it.
+it. And Dug offers to take the shield back by force. Fisty blinds and deafens
+Sildar with a spell while Dug super-heats the shield until Sildar single-handedly drops it.
 
 Ducky channels Find Familiar into the severed leg that Buldrick has produced
 from his pack, trying to breathe life into the dead limb. They gang tries to

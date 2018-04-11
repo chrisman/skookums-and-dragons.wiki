@@ -70,6 +70,8 @@ Glom's is the first interrogation from The Gang that any creature has survived.
 
 Current status: unknown. (Last seen cowering in a corner in Klarg's lair.)
 
+Fan theory: Glom and the Dire Wolves are living happily and peacefully in the caves by themselves, fishing in the stream, doing belly rubs 🐺😍
+
 ## Green Dragon
 
 A rude and greedy green dragon that first appeared in [[Episode 5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and cat-and-moused with the gang for a little while before getting bored and leaving.
