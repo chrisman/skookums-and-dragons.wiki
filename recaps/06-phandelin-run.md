@@ -4,7 +4,7 @@
 
 * 2018.05.10
 * Present: Alex, Carlos, Chris B., Drey, Ryan
-* Previously: [[Dragons? Dragons!]] 
+* Previously: [[Dragons? Dragons!|05-dragons?-dragons!]] 
 * Party:
     * 🤹 Buldrick, Eladrin Swashbuckler
     * 🦆 Ducky, Gnome Wizard
@@ -196,7 +196,9 @@ their beds.
 ### Epilogue
 
 As everybody is drifting off to sleep, Ducky spends an hour summoning her
-familiar, Thatso Raven the Owl, in the form of a rat.
+familiar, [Thatso Raven the Owl](minor-characters-and-npcs#thatso-raven-the-owl), in the form of a rat.
+
+This closes [#7](https://github.com/chrisman/skookums-and-dragons/issues/7)
 
 She then goes to Tumutch's room and wakes him up, knocking on the door. She
 asks Tumutch to play his bagpipes for her, and he happily obliges. As he plays,
@@ -206,6 +208,10 @@ the music.
 Ducky gasps and tells Tumutch that he has summoned a rat with his bagpipes! He
 never needed the Pipes of the Sewer at all! The magic was within him this whole
 time!
+
+Finally, everybody gets some much needed rest.
+
+This closes [#6](https://github.com/chrisman/skookums-and-dragons/issues/6)
 
 _the end?_
 
