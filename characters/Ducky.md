@@ -82,6 +82,16 @@ skeletons she needs in order to do her work.
 And so when the opportunity to join up with the Steel Reserve adventurers group
 presents itself, she enlists with zero hesitation.
 
+## Personality Characteristics
+
+* __Personality Traits:__ I’m used to helping out those who aren’t as smart as I am, and I patiently explain anything and everything to others.
+
+* __Ideals:__ No Limits -- Nothing should fetter the infinite possibility inherent in all existence.
+
+* __Bonds:__ I’ve been searching my whole life for the answer to a certain question. (Can death be eliminated?)
+
+* __Flaws:__ Most people scream and run when they see a demon. I stop and take notes on its anatomy.
+
 ## Other character traits
 
 * __Friendly:__ Loves meeting new people. In fact is kind of zealous in
