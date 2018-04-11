@@ -142,10 +142,10 @@ earnest. "Get out of there, Pankas!"
 
 They shoot some craps and play some blackjack, and at one point Tumutch and
 Pankas are ridiculously up. They've got, like, all the gold. The thugs are
-rahter put out and are really looking forward to the opportunity to win their
-money back. So much in fact, that they try to bypass the whole gambling part and demand all the gold that Pankas and Tumutch had just won! 
+rather put out and are really looking forward to the opportunity to win their
+money back. So much in fact, that they try to bypass the whole gambling part and demand all the gold that Pankas and Tumutch had just won.
 
-Seeing that Pankas and Tumuth aren't giving up their winnings, one of the thugs then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing that this is no longer just a friendly group of criminals gambling, reaches into his coin purse, palms a few silver and then throws it at the thug asking for money. Pankas, seeing that the silver was no where near what he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the street.
+Seeing that Pankas and Tumuth aren't giving up their winnings, one of the thugs then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing that this is no longer just a friendly group of criminals gambling, reaches into his coin purse, palms a few silver and then throws it at the thug that is demanding money. Pankas, seeing that the silver was no where near what he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the street.
 
 Tumutch gleefully follows throwing copper pieces in random directions yelling, "Here's your money!".
 
@@ -179,7 +179,7 @@ Eventually the dust settles and the remaining thugs have thoughts of self preser
 "[[Bluebrand Carl|minor-characters-and-npcs#bluebrang-gangan-unnamed-band-of-merry-thieves]]
 sent us!" before delivering a killing blow. 
 
-Having flashbacks of orc gambling matches and the associated bloodshed, Tumutch yells into the night, "Where are you going?! I have money to win!" He then trudges towards the inn, key in hand, and the bed that awaits him there.
+Having flashbacks of orc gambling matches and the associated bloodshed, Tumutch yells into the night, "Where are you going?! I have money to win!" He then trudges, key in hand, towards the inn and the bed that awaits him there.
 
 The group tries to clean up their mess, hiding the bodies on the side of the alley and burning them with
 some torches and booze someone stole at some point.
