@@ -145,7 +145,7 @@ Pankas are ridiculously up. They've got, like, all the gold. The thugs are
 rather put out and are really looking forward to the opportunity to win their
 money back. So much in fact, that they try to bypass the whole gambling part and demand all the gold that Pankas and Tumutch had just won.
 
-Seeing that Pankas and Tumuth aren't giving up their winnings, one of the thugs then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing that this is no longer just a friendly group of criminals gambling, reaches into his coin purse, palms a few silver and then throws it at the thug that is demanding money. Pankas, seeing that the silver was no where near what he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the street.
+Seeing that Pankas and Tumutch aren't giving up their winnings, one of the thugs then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing that this is no longer just a friendly group of criminals gambling, reaches into his coin purse, palms a few silver and then throws it at the thug that is demanding money. Pankas, seeing that the silver was no where near what he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the street.
 
 Tumutch gleefully follows throwing copper pieces in random directions yelling, "Here's your money!".
 
