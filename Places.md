@@ -29,14 +29,17 @@ aka Friendulin aka Mandolin
 
 The place we were supposed to take the cart.
 
-Used to be a huge trade center because of a magical forge in a nearby cave
-called the Rave Echo Cave. Humans and Dwarves created the Pact of Phandelin to
-protect the forge and keep it's location a secret. Then there was an orc
-invasion lead by a mysterious dark wizard who wanted the magic of the forge for
-himself. A huge war ensued during which the location of the cave was lost. In
-the aftermath, Phandelin became impoverished as it lost the boon of the forge.
-Inhabitants left, abandoning the town for more prosperous and less war-ravaged
-places like Neverwinter.
+Used to be a huge trade center because of a magical forge--called, I kid you
+not, the _Special Forge of Magic Spells_--in a nearby cave called the Rave Echo
+Cave. The SFMS can imbue any item with magic. Humans and Dwarves entered into
+an agreement brokered by Phandelver, called the _Pact of Phandelver_, to
+protect the forge and keep it's location a secret.
+
+Then there was an orc invasion lead by a mysterious dark wizard who wanted the
+magic of the forge for himself. A huge war ensued during which the location of
+the cave was lost. In the aftermath, Phandelin became impoverished as it lost
+the boon of the forge.  Inhabitants left, abandoning the town for more
+prosperous and less war-ravaged places like Neverwinter.
 
 Every once in a while an explorer or adventurer will arrive in town with the
 goal of finding the lost cave, but so far, always with no luck.
