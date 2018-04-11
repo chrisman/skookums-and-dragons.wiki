@@ -221,3 +221,5 @@ _the end?_
 ## Notes
 
 * Debut of Pankas the Bard!
+
+* Chris O. was hanging out for about the first hour of the game, "haunting" the party as a dragon-shaped phantasm. When he left to keep his prior appointment, he parted with "Looking up you see a shooting star crossing the heavens. You don't know why, but you feel special." Which was heartwarming. 
