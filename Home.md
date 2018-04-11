@@ -38,6 +38,7 @@
     * [[Hiro]]
     * [[Mayonez]]
     * [[Tumutch]]
+    * [[Pankas]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
 
 ## Places
