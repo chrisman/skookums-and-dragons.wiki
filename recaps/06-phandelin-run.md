@@ -209,6 +209,10 @@ Ducky gasps and tells Tumutch that he has summoned a rat with his bagpipes! He
 never needed the Pipes of the Sewer at all! The magic was within him this whole
 time!
 
+Finally, everybody gets some much needed rest.
+
+This closes [#6](https://github.com/chrisman/skookums-and-dragons/issues/6)
+
 _the end?_
 
 ## Notes
