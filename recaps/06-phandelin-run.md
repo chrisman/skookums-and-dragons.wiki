@@ -4,7 +4,7 @@
 
 * 2018.05.10
 * Present: Alex, Carlos, Chris B., Drey, Ryan
-* Previously: [[Dragons? Dragons!]] 
+* Previously: [[Dragons? Dragons!|05-dragons?-dragons!]] 
 * Party:
     * 🤹 Buldrick, Eladrin Swashbuckler
     * 🦆 Ducky, Gnome Wizard
