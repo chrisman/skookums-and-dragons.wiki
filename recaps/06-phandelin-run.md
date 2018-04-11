@@ -196,7 +196,9 @@ their beds.
 ### Epilogue
 
 As everybody is drifting off to sleep, Ducky spends an hour summoning her
-familiar, Thatso Raven the Owl, in the form of a rat.
+familiar, [Thatso Raven the Owl](minor-characters-and-npcs#thatso-raven-the-owl), in the form of a rat.
+
+This closes [#7](https://github.com/chrisman/skookums-and-dragons/issues/7)
 
 She then goes to Tumutch's room and wakes him up, knocking on the door. She
 asks Tumutch to play his bagpipes for her, and he happily obliges. As he plays,
