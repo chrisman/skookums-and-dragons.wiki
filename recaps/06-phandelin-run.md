@@ -9,7 +9,7 @@
     * 🤹 Buldrick, Eladrin Swashbuckler
     * 🦆 Ducky, Gnome Wizard
     * 😈 Fisty, Tiefling Tome Pact Warlock
-    * 🛡 Tumutch, Human Paladin of the Silver Flame
+    * 🛡 Tumutch, Human Vengence Paladin of the Silver Flame
     * 🎸 Pankas, Human Bard of Whispers
 
 ## Recap
