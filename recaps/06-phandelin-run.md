@@ -129,7 +129,7 @@ Buldrick, who seems to at all times require at least two out his needs met
 ### Run!
 
 Tumutch and Pankas decide to leave Stone Hill Inn and head over to the Sleeping
-Giant to check on Buldrick.
+Giant to check on Buldrick, but mostly to continue drinking.
 
 They arrive and see the very same thuggish ne'er-do-wells shooting dice in the
 doorway of the tavern. Pankas approaches them and, streetwise popular
@@ -142,21 +142,21 @@ earnest. "Get out of there, Pankas!"
 
 They shoot some craps and play some blackjack, and at one point Tumutch and
 Pankas are ridiculously up. They've got, like, all the gold. The thugs are
-really put out and are really looking forward to the opportunity to win their
-money back. They're getting pretty anxious and rowdy-looking in fact. Pankas
-considers continuing the game, turns to Tumutch, says, "RUN." and tears off
-down the alley.
+rahter put out and are really looking forward to the opportunity to win their
+money back. So much in fact, that they try to bypass the whole gambling part and demand all the gold that Pankas and Tumutch had just won! 
 
-Tumutch gleefully follows.
+Seeing that Pankas and Tumuth aren't giving up their winnings, one of the thugs then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing that this is no longer just a friendly group of criminals gambling, reaches into his coin purse, palms a few silver and then throws it at the thug asking for money. Pankas, seeing that the silver was no where near what he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the street.
+
+Tumutch gleefully follows throwing copper pieces in random directions yelling, "Here's your money!".
 
 ### Rumble in the Alley
 
 Inside the bar, Buldrick hears some shouting and some scuffling. Thinking there
 might be some killing to be done, he heads outside in time to see his buddy
-Tumutch and that lute-playing fellow tearing off down the alley. He falls in
+Tumutch and that lute-playing fellow tearing off down the road. He falls in
 with them.
 
-With impressive timing, Fisty and Ducky arrive in the alley at roughly the same moment.
+With impressive timing, Fisty and Ducky arrive at the road at roughly the same moment.
 
 Before all out combat starts, Ducky tries to distract the thugs with an
 illusion of gold coins spilling across the alley. The thugs aren't really
@@ -171,14 +171,17 @@ Pankas leaps into a barrel and kind of snipes at people from his cover.
 
 One of the thugs scoops up Tumutch from the ground, where he's still fumbling
 with coins he can see but not touch, grabs him in a headlock, and starts
-dragging him back to the bar. The gang focuses their attention on him, with
+dragging him back to the bar while Tumutch says something like, "If you wanted a hug, you could have just asked!". The gang focuses their attention on him, with
 Ducky eventually casting the biggest, loudest tolling of the bell she's ever
-done, which shakes him loose from Tumutch.
+done, which shakes him loose from Tumutch. Angered by the unsolicited manhandling, Tumutch grabs his morningstar with both hands and brings it down on the stunned thug bouncer, crushing his face.
 
-Eventually the dust settles. Buldrick taunts one of the thugs,
+Eventually the dust settles and the remaining thugs have thoughts of self preservation and run. Buldrick taunts one of the nearby thugs,
 "[[Bluebrand Carl|minor-characters-and-npcs#bluebrang-gangan-unnamed-band-of-merry-thieves]]
-sent us!" before delivering a killing blow. And then the group tries to clean
-up their mess, hiding the bodies on the side of the alley and burning them with
+sent us!" before delivering a killing blow. 
+
+Having flashbacks of orc gambling matches and the associated bloodshed, Tumutch yells into the night, "Where are you going?! I have money to win!" He then trudges towards the inn, key in hand, and the bed that awaits him there.
+
+The group tries to clean up their mess, hiding the bodies on the side of the alley and burning them with
 some torches and booze someone stole at some point.
 
 Buldrick starts chopping up one of the corpses because, Buldrick. And Ducky
