@@ -4,15 +4,22 @@
 
 * yyyy.mm.dd
 * Present: [ players ]
-* Summary: blah
+* Previously: blah
+* Party:
+    * 🤹 Buldrick, Eladrin Swashbuckler
+    * 😈 Fisty, Tiefling Tome Pact Warlock
+    * 🦆 Ducky, Gnome Wizard
+    * 🛡 Tumutch, Human Paladin of the Silver Flame
+    * 🛠 Dug, Dwarf Forge Cleric
+    * 🦎 Mayonez the Slav, Lizardfolk Drunken Master Monk
+    * ⚔️ Hiro Protagonist, Dragonborn Samurai
+    * 🎸 Pankas, Human Bard of Whispers
 
 ## Preface
 
 * stuff that happened after last session and before this session?
 
 ## Recap
-
-### Outline
 
 1. xxx
 
