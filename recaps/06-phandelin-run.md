@@ -19,7 +19,7 @@
 3. Human Fisty and Ducky Stash the Cart
 4. Buldrick's Solo Adventure Redux
 5. Run!
-6. Rumble in the Alley
+6. Rumble in the Road
 6. Epilogue
 
 ### The Group Arrives at Phandelin
@@ -149,11 +149,11 @@ Seeing that Pankas and Tumutch aren't giving up their winnings, one of the thugs
 
 Tumutch gleefully follows, all the while, laughing and throwing copper pieces in random directions yelling, "Here's your money you rapscallions!".
 
-### Rumble in the Alley
+### Rumble in the Road
 
 Inside the bar, Buldrick hears some shouting and some scuffling. Thinking there
 might be some killing to be done, he heads outside in time to see his buddy
-Tumutch and that lute-playing fellow tearing off down the road. He falls in
+Tumutch and that lute-playing fellow tearing off down the road with a horde of thugs in hot pursuit. He falls in
 with them.
 
 With impressive timing, Fisty and Ducky arrive at the road at roughly the same moment.
@@ -165,9 +165,9 @@ of nothing.
 
 Stuff inevitably gets physical.
 
-One of the thugs slashes at Fisty, which sets off his blood lust. ("HELL YES.")
+One of the thugs slashes at Fisty, which sets off his blood lust ("HELL YES."), and ignites said thug with otherworldly fire.
 
-Pankas leaps into a barrel and kind of snipes at people from his cover.
+Pankas leaps into a barrel and goes all Snake with it, moving it from location to location, sniping at people from his mobile cover.
 
 One of the thugs scoops up Tumutch from the ground, where he's still fumbling
 with coins he can see but not touch, grabs him in a headlock, and starts
