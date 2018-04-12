@@ -167,7 +167,7 @@ Stuff inevitably gets physical.
 
 One of the thugs slashes at Fisty, which sets off his blood lust ("HELL YES."), and ignites said thug with otherworldly fire.
 
-Pankas leaps into a barrel and goes all Snake with it, moving it from location to location, sniping at people from his mobile cover.
+Pankas leaps into a barrel and goes all [Solid Snake with it](https://giphy.com/gifs/metal-gear-solid-9PAM4AeonfH7G), moving it from location to location, sniping at people from his mobile cover.
 
 One of the thugs scoops up Tumutch from the ground, where he's still fumbling
 with coins he can see but not touch, grabs him in a headlock, and starts
