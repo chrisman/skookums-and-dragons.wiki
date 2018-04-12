@@ -21,19 +21,25 @@ Members:
 * Carl
 * Carl
 
-*DM's Note*: There were six of them, but you only learned the leader's name because he offered it up freely.
+*DM's Note*: There were six of them, but you only learned the leader's name
+because he offered it up freely.
 
 *CB's Note:* We're not very good at asking for names 🤷
 
 ## Bolo
 
-A member and some kind of leader of the gang of Ghillie Kobolds. Has some kind of flaming hand magic. Entered into an agreement with Hiro, who promised to deliver a dragon to him.
+A member and some kind of leader of the gang of Ghillie Kobolds. Has some kind
+of flaming hand magic. Entered into an agreement with Hiro, who promised to
+deliver a dragon to him.
 
 Current status: unknown
 
 ## Costco
 
-A large and powerful merchant guild in Phandalin. Crates bearing Costco's blue lion emblem were found in Klarg's caves. An attempt was made to return several of the crates to Costco in Phandalin, but most were lost in a skirmish with a Green Dragon.
+A large and powerful merchant guild in Phandalin. Crates bearing Costco's blue
+lion emblem were found in Klarg's caves. An attempt was made to return several
+of the crates to Costco in Phandalin, but most were lost in a skirmish with a
+Green Dragon.
 
 ## Cragmaw
 
@@ -55,7 +61,9 @@ Current status: the DM won't let us keep them 😞
 
 ## Ghillie Kobolds
 
-A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a green dragon that has been seen around Phandalin. They really roughed up Hiro's retainers and were caught pillaging The Gang's supplies for dragon tribute.
+A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a
+green dragon that has been seen around Phandalin. They really roughed up Hiro's
+retainers and were caught pillaging The Gang's supplies for dragon tribute.
 
 ## King Dave Grohl
 
@@ -63,33 +71,44 @@ Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
 
 ## Glom
 
-Goblin captured after The Gang killed Commander Klarg at the end of [[Episode 3|03-meet-the-wolves]]
-and interrogated at the beginning of [[Episode 4|04-when-the-levee-breaks]].
+Goblin captured after The Gang killed Commander Klarg at the end of [[Episode
+3|03-meet-the-wolves]] and interrogated at the beginning of [[Episode
+4|04-when-the-levee-breaks]].
 
 Glom's is the first interrogation from The Gang that any creature has survived.
 
 Current status: unknown. (Last seen cowering in a corner in Klarg's lair.)
 
-Fan theory: Glom and the Dire Wolves are living happily and peacefully in the caves by themselves, fishing in the stream, doing belly rubs 🐺😍
+Fan theory: Glom and the Dire Wolves are living happily and peacefully in the
+caves by themselves, fishing in the stream, doing belly rubs 🐺😍
 
 ## Green Dragon
 
-A rude and greedy green dragon that first appeared in [[Episode 5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and cat-and-moused with the gang for a little while before getting bored and leaving.
+A rude and greedy green dragon that first appeared in [[Episode
+5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and
+cat-and-moused with the gang for a little while before getting bored and
+leaving.
 
 Current status: unknown
 
 ## Grunk
 
-Cragmaw defector briefly befriended by the party in [[Episode 1|01-beginnings]].
+Cragmaw defector briefly befriended by the party in
+[[Episode 1|01-beginnings]].
 
 ## Gundren Rockseeker
 
 Dwarf who hired us to haul his cart full of things to Phandalin.
 
-His dead horse, along with Sildar's, used as a road block in order to ambush Steel
-Reserve. Well, probably not them specifically. Any unlucky passersby really.
+His dead horse, along with Sildar's, used as a road block in order to ambush
+Steel Reserve. Well, probably not them specifically. Any unlucky passersby
+really.
 
 Current status: Held captive at Cragmaw Castle at Dave Grohl's orders.
+
+## Kaylin Alderleaf
+
+Helpful halfling farmer in Phandelin.
 
 ## Commander Klarg
 
@@ -132,13 +151,20 @@ his name :(
 Bunch of rogues/brigands currently experiencing unusual levels of evil while
 under the leadership of Mysterious New Leader of the Brigands
 
+They pretty much have the run of Phandelin right now and can be found hanging
+out at the Sleeping Giant.
+
 ## Sildar Hallwinter
 
-Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer? Possibly an employee of Gundren and so our equal?
+Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
+Possibly an employee of Gundren and so our equal?
 
-Held by the Cragmaw for fattening up and eating. Actually did have his arm severed, roasted, and partially devoured by the goblins before The Gang got around to rescuing him.
+Held by the Cragmaw for fattening up and eating. Actually did have his arm
+severed, roasted, and partially devoured by the goblins before The Gang got
+around to rescuing him.
 
-Suffered a lot of abuse at the hands of the well intentioned (?) group, and finally parted ways with the gang on the way to Phandelin.
+Suffered a lot of abuse at the hands of the well intentioned (?) group, and
+finally parted ways with the gang on the way to Phandelin.
 
 Current status: unknown.
 
@@ -148,8 +174,8 @@ Current status: unknown.
 * Race: Fey, form of an owl
 * Class: Familiar
 
-Notes
+Ducky's familiar. Started out as a Raven. Then was an owl. [[Killed by a goblin
+arrow|04-when-the-levee-breaks#when-the-levee-breaks]] in the Eatin Cave.
 
-* Ducky's familiar. Started out as a Raven. Currently an Owl.
-* `Flyby` + Help = potentially way overpowered.
-
+Resummoned in the form of a rat to [[boost Tumutch's
+spirits|06-phandelin-run#epilogue]] after he lost his Pipe of the Sewers.

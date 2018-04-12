@@ -48,6 +48,23 @@ Currently run by the Red Brand Gang.
 
 ## Rave Echo Cave
 
-A lost cave where the magical forge lies. Dug is probably super excited about this forge.
+A lost cave where the magical forge lies.
 
 Current status: lost
+
+## Sleeping Giant
+
+An inn in Phandelin. Hangout (possible _hideout?_) of the Redbrand Gang.
+
+Featured: [[Ep06|06-phandelin-run#buldricks-solo-adventure-redux]]
+
+## Special Forge of Magic Spells
+
+A very special forge of magic spells, located somewhere in the Rave Echo Cave.
+Can imbue any item with magic.
+
+Dug is probably super excited about this forge.
+
+## Stone Hill Inn
+
+A respectable establishment in Phandelin. The Gang spent the night there in ep06.
