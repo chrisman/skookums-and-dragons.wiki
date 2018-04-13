@@ -5,7 +5,7 @@
 
 ## Appearance
 
-Ducky is small, about three half feet tall. Huge nose. Dark skin. Frizzy,
+Ducky is small. About three feet tall. Huge nose. Dark skin. Frizzy,
 straw-colored hair that sticks out in all directions.
 
 She wears a long, white lab coat over blue surgical scrubs. She grips a wand in
