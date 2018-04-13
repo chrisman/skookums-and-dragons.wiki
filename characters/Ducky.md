@@ -5,14 +5,14 @@
 
 ## Appearance
 
-Ducky is small, standing around three and a half feet tall. Huge nose. Dark
-brown skin and fizzy, frizzy straw-colored hair that sticks out in all
-directions. She wears a long, white lab coat over blue surgical scrubs sporting
-a pattern of yellow rubber duckies. She grips a wand in one hand and in the
-other clutches a patient file. Somewhere between 200 and 300 years old, about
-middle-aged for a gnome.
+Ducky is small, about three half feet tall. Huge nose. Dark skin. Frizzy,
+straw-colored hair that sticks out in all directions.
 
-Two tattoos peak out from under both sleeves of her coat.
+She wears a long, white lab coat over blue surgical scrubs. She grips a wand in
+one hand and in the other clutches a patient file. She's in her prime, about
+300 years old.
+
+She's got a tattoo:
 
 On the back of her left hand curls a serpent's tongue, flicking forth from the
 gaping mouth of a large black snake. The body of the snake, covered by the
@@ -21,11 +21,6 @@ arm before terminating in a thin tendril of a tail which curls around her left
 collarbone. The huge snake is a [symbol of
 healing](https://en.wikipedia.org/wiki/Rod_of_Asclepius) that she got early on
 during her days as a student at The Hospital.
-
-The back of her right hand is covered in a collection of interlocking cogs,
-wheels, and sprockets, depicting the heritage of a proud Gnomish tinkerer. The
-rest of the gearset is hidden from view, but continues up her forearm,
-terminating at the elbow
 
 ## Backstory
 
@@ -39,13 +34,14 @@ The Hospital.
 
 Her lifelong hobby to tinker and build clockwork items--a natural inclination
 for any gnome--made her surgical maneuvers all the more precise, and her
-finesse with a scalpel made her more skilled at tinkering and clockwork. Be it
-medicine or tinkering, she likes fixing and mending things.
+finesse with a scalpel made her more skilled at tinkering and clockwork.
 
-While Waywocket was away studying, Ellis fell ill, quickly worsened, and
-ultimately died of what should have been an easily curable disease. By the time
+Be it medicine or tinkering, she likes fixing and mending things.
+
+While Waywocket was away studying, Ellis fell ill, quickly worsened By the time
 Waywocket found out her mother was ill and made arrangements to go to her, it
-was too late. Ellis was dead by the time she reached her family barrow.
+was too late. Ellis was dead by the time she reached her family barrow. She had
+succumbed to what should have been a curable illness.
 
 It was then that Waywocket began to question the utility of medicine and
 healing if it couldn't be relied on to be effective all the time. Of what use
@@ -84,13 +80,17 @@ presents itself, she enlists with zero hesitation.
 
 ## Personality Characteristics
 
-* __Personality Traits:__ I’m used to helping out those who aren’t as smart as I am, and I patiently explain anything and everything to others.
+* __Personality Traits:__ I’m used to helping out those who aren’t as smart as
+  I am, and I patiently explain anything and everything to others.
 
-* __Ideals:__ No Limits -- Nothing should fetter the infinite possibility inherent in all existence.
+* __Ideals:__ No Limits -- Nothing should fetter the infinite possibility
+  inherent in all existence.
 
-* __Bonds:__ I’ve been searching my whole life for the answer to a certain question. (Can death be eliminated?)
+* __Bonds:__ I’ve been searching my whole life for the answer to a certain
+  question. (Can death be eliminated?)
 
-* __Flaws:__ Most people scream and run when they see a demon. I stop and take notes on its anatomy.
+* __Flaws:__ Most people scream and run when they see a demon. I stop and take
+  notes on its anatomy.
 
 ## Other character traits
 
