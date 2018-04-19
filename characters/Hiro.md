@@ -11,8 +11,7 @@ redeem himself so he can die with honor. He won't talk about it, but his past
 holds a great dishonor. While guarding his master a rare magic was unleashed,
 some call it _snow crash_. His master succumbed to the magic and attempted to
 murder the entire clan. Hiro, did what he had to do and killed his master.
-Hiro's fight with his master was tough, but his master was not tough enough to
-be a the best swordsman in the world. Since the tragic event Hiro has been
+Hiro's fight with his master was tough, but Hire had long surpassed his master and become the best swordsman in the world (Or maybe he just rolled a nat 20?). Since the tragic event Hiro has been
 learning as much as he can about _snow crash_. He has been spending lot's of
 time building the Metaverse. In the Metaverse Hiro can talk to other people,
 discover secrets, and even program the universe to his liking.  Overtime Hiro
