@@ -98,8 +98,14 @@ They descend and find themselves in a much older, and very well built part of
 the manor. It's still pretty sturdy. The stonework is obviously quality Dwarven
 work.
 
-Searching a large cistern, they find a waterproof satchel containing some gold,
-a few potions (healing, and ???) and some clothing.
+Searching a large cistern, they find a waterproof satchel containing some basic clothing, gold,
+and two potions: one healing, the other an unknown milky white liquid.
+
+Dug, ignoring the risk of poison, takes a sip of the unknown potion to experiment with the effects. A awkward burning sensation flairs up in his mouth and travels down to one hand to where the fingers visibly fade in and out. 
+
+"It appears to be a potion that makes your arm disappear", he proclaims.
+
+To which Buldrick immediately adds, "It's a Sildar potion!"
 
 Coming around the cistern, they find a door, on the other side of which are a
 bunch of Redcoats ready to kick some ass.
