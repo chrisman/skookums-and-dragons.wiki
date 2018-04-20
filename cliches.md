@@ -18,6 +18,12 @@ Hiro insists that he's an actual dragon and should be worshipped as such.
 This usually results in dismissal or mockey, to which Hiro either takes
 offense, or which he completely ignores.
 
+Instances of getting no respect:
+
+* [[Kobolds|05-Dragons?-Dragons!#whisper-in-the-trees]]
+
+* [[Pankas|07-cellar-door#sleeping-giant]]
+
 ## Shitwick
 
 The fabled `Candle of the Deep` which will burn underwater and never burn down.
