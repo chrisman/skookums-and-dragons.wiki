@@ -13,7 +13,7 @@
     * 🛠 Dug, Dwarf Forge Cleric
     * 🦎 Mayonez the Slav, Lizardfolk Drunken Master Monk
     * ⚔️ Hiro Protagonist, Dragonborn Samurai
-    * 🎸 Pankas, Human Bard of Whispers
+    * 🎸 Pankas, Wood Half-Elf Bard of Whispers
 
 ## Preface
 

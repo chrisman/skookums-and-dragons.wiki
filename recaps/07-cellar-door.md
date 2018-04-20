@@ -32,18 +32,19 @@
 
 ### Prologue
 
-A lone and weary [[one-armed figure|minor-characters-and-npcs#sildar-hallwinter]] trudges down the road, leaning on a large
-branch for support. He enters Phandelin and continues straight toward Barthen's
-Provisions
+A lone and weary [[one-armed figure|minor-characters-and-npcs#sildar-hallwinter]]
+trudges down the road, leaning on a large branch for support. He enters
+Phandelin and continues straight toward Barthen's Provisions
 
 ### Morning
 
-The gang wakes up in the [[Stone Hill Inn|Places#stone-hill-inn]] to various degrees of pain and regret
-because of their antics the previous night. They regroup, have some bread and
-meat and wine, and decide to continue routing out the Redbrand. [[Toblerone|minor-characters-and-npcs#toblerone]]
-filled them in on a couple new details about the gang, mainly that they hang
-out a lot at the [[Sleeping Giant|Places#sleeping-giant]], and can sometimes be seen milling about
-suspiciously at the old abandon [[Chesendar Manor|Places#chesendar-manor]].
+The gang wakes up in the [[Stone Hill Inn|Places#stone-hill-inn]] to various
+degrees of pain and regret because of their antics the previous night. They
+regroup, have some bread and meat and wine, and decide to continue routing out
+the Redbrand. [[Toblerone|minor-characters-and-npcs#toblerone]] filled them in
+on a couple new details about the gang, mainly that they hang out a lot at the
+[[Sleeping Giant|Places#sleeping-giant]], and can sometimes be seen milling
+about suspiciously at the old abandon [[Chesendar Manor|Places#chesendar-manor]].
 
 He also shares with the group that basically everybody saw them murdering
 redcoats and burning their bodies in the middle of the street last night,
@@ -98,10 +99,13 @@ They descend and find themselves in a much older, and very well built part of
 the manor. It's still pretty sturdy. The stonework is obviously quality Dwarven
 work.
 
-Searching a large cistern, they find a waterproof satchel containing some basic clothing, gold,
-and two potions: one healing, the other an unknown milky white liquid.
+Searching a large cistern, they find a waterproof satchel containing some basic
+clothing, gold, and two potions: one healing, the other an unknown milky white
+liquid.
 
-Dug, ignoring the risk of poison, takes a sip of the unknown potion to experiment with the effects. A awkward burning sensation flairs up in his mouth and travels down to one hand to where the fingers visibly fade in and out. 
+Dug, ignoring the risk of poison, takes a sip of the unknown potion to
+experiment with the effects. A awkward burning sensation flairs up in his mouth
+and travels down to one hand to where the fingers visibly fade in and out. 
 
 "It appears to be a potion that makes your arm disappear", he proclaims.
 
