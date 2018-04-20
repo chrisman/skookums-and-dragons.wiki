@@ -32,7 +32,7 @@
 
 ### Prologue
 
-A lone and weary one-armed figure trudges down the road, leaning on a large
+A lone and weary [[one-armed figure|minor-characters-and-npcs#sildar-hallwinter]] trudges down the road, leaning on a large
 branch for support. He enters Phandelin and continues straight toward Barthen's
 Provisions
 
