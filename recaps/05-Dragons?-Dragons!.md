@@ -93,7 +93,7 @@ drunkenly, monkenly backflips and somersaults out of the tree and lands on the
 ground.
 
 The kobold is super unimpressed with attempts at intimidation, and flat out
-refuses to acknowledge Hiro's dragon superiority. "You're not a real dragon!"
+refuses to acknowledge Hiro's dragon superiority. "[[You're not a real dragon!|cliches#not-a-real-dragon]]"
 
 Trying _really_ hard to negotiate this peacefully, Hiro offers his magic
 [[candle|cliches#shitwick]]. The kobold refuses, producing a flame in the palm

@@ -9,7 +9,7 @@
     * 🤹 Buldrick, Eladrin Swashbuckler
     * 😈 Fisty, Tiefling Tome Pact Warlock
     * 🦆 Ducky, Gnome Wizard
-    * 🛡 Tumutch, Human Paladin of the Silver Flame
+    * 🛡 Tumutch, Human Vengence Paladin of the Silver Flame
     * 🛠 Dug, Dwarf Forge Cleric
     * 🦎 Mayonez the Slav, Lizardfolk Drunken Master Monk
     * ⚔️ Hiro Protagonist, Dragonborn Samurai

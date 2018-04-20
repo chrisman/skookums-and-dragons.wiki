@@ -8,6 +8,7 @@ Recaps
   * [[Episode 4|04-when-the-levee-breaks]]
   * [[Episode 5|05-dragons?-dragons!]]
   * [[Episode 6|06-phandelin-run]]
+  * [[Episode 7|07-cellar-door]]
 
 
 Characters

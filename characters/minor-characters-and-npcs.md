@@ -166,12 +166,12 @@ around to rescuing him.
 Suffered a lot of abuse at the hands of the well intentioned (?) group, and
 finally parted ways with the gang on the way to Phandelin.
 
-Current status: unknown.
+Current status: last seen approaching Barthen's Provisions
 
 ## Thatso Raven the Owl
 
 * Player: Chris Brown
-* Race: Fey, form of an owl
+* Race: Fey
 * Class: Familiar
 
 Ducky's familiar. Started out as a Raven. Then was an owl. [[Killed by a goblin
@@ -179,3 +179,7 @@ arrow|04-when-the-levee-breaks#when-the-levee-breaks]] in the Eatin Cave.
 
 Resummoned in the form of a rat to [[boost Tumutch's
 spirits|06-phandelin-run#epilogue]] after he lost his Pipe of the Sewers.
+
+## Toblerone
+
+Barkeep and proprietor of [[Stone Hill Inn|Places#stone-hill-inn]]

@@ -11,6 +11,13 @@ whenever he menacingly rolls the balls around in his hand or asks people if
 they "like ball bearings", and his would-be victims (and his friends) often
 just end up confused and/or weirded out.
 
+## Not a real dragon
+
+Hiro insists that he's an actual dragon and should be worshipped as such.
+
+This usually results in dismissal or mockey, to which Hiro either takes
+offense, or which he completely ignores.
+
 ## Shitwick
 
 The fabled `Candle of the Deep` which will burn underwater and never burn down.

@@ -9,6 +9,10 @@ This is a list of notable places and locations.
 
 </details>
 
+## Chesendar Manor
+
+An old abandoned spooky manor in Phandelin. Probably the secret hideout of the [[Redbrand|minor-characters-and-npcs#redbrand-gand]].
+
 ## Cragmaw Castle
 
 A castle in the woods where [[Dave Grohl|minor-characters-and-npcs#king-dave-grohl]]
