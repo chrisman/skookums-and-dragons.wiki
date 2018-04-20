@@ -87,7 +87,7 @@ timespan:
   replies immediately, "[[You don't look like a dragon|cliches#not-a-real-dragon]]."
 
 * Buldrick and Tumutch discover that they managed to pocket a pair of paired
-  send stones, allowing to communicate long distances.
+  sounding stones, allowing to communicate long distances.
 
 ### Cellar Door
 
