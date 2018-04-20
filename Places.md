@@ -11,7 +11,7 @@ This is a list of notable places and locations.
 
 ## Chesendar Manor
 
-An old abandoned spooky manor in Phandelin. Probably the secret hideout of the [[Redbrand|minor-characters-and-npcs#redbrand-gand]].
+An old abandoned spooky manor in Phandelin. Probably the secret hideout of the [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
 
 ## Cragmaw Castle
 
