@@ -21,7 +21,7 @@
     * 🛡 Tumutch, Human Vengence Paladin of the Silver Flame
     * 🛠 Dug, Dwarf Forge Cleric
     * ⚔️ Hiro Protagonist, Dragonborn Samurai
-    * 🎸 Pankas, Human Bard of Whispers
+    * 🎸 Pankas, Wood Half-Elf Bard of Whispers
 
 ## Preface
 
