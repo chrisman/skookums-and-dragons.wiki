@@ -74,7 +74,7 @@ sequence of events:
 >
 > Tumutch goes in the bar, looks around, makes some small talk.
 >
-> - corey
+> -corey
 
 The gang eventually decides that things are just as they appear to be, and
 leave to go investigate the spooky old manor.
