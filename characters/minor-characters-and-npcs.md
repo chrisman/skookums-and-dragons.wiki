@@ -79,9 +79,9 @@ Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
 
 ## Glom
 
-Goblin captured after The Gang killed Commander Klarg at the end of [[Episode
-3|03-meet-the-wolves]] and interrogated at the beginning of [[Episode
-4|04-when-the-levee-breaks]].
+Goblin captured after The Gang killed Commander Klarg at the end of 
+[[Episode 3|03-meet-the-wolves]] and interrogated at the beginning of 
+[[Episode 4|04-when-the-levee-breaks]].
 
 Glom's is the first interrogation from The Gang that any creature has survived.
 
@@ -92,8 +92,8 @@ caves by themselves, fishing in the stream, doing belly rubs 🐺😍
 
 ## Green Dragon
 
-A rude and greedy green dragon that first appeared in [[Episode
-5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and
+A rude and greedy green dragon that first appeared in 
+[[Episode 5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and
 cat-and-moused with the gang for a little while before getting bored and
 leaving.
 
