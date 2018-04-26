@@ -39,7 +39,7 @@ Redcoat archers who burst into the room.
 There's some blasting and bell-ringing, stabbing and piercing. Hiro turns and
 walks toward a corner like his A.I. is broken.
 
-All but one of the Redcoats are dispatch. The survivor scurries up and away.
+All but one of the Redcoats are dispatched. The survivor scurries up and away.
 
 Buldrick attempts to retrieve three faces from three corpses, ends up making a
 huge mess, and manages to salvage one of them.
