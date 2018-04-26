@@ -52,7 +52,7 @@ so the group prepares to scout ahead.
 
 ### Crevasse
 
-Fisty and Tumutch (?) lead the way through the tunnel and find a huge crevase
+Fisty and Tumutch (?) lead the way through the tunnel and find a huge crevasse
 with two bridges crossing it.
 
 Immediately upon entering they are psychically assaulted by creepy voices
