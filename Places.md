@@ -11,7 +11,12 @@ This is a list of notable places and locations.
 
 ## Chesendar Manor
 
-An old abandoned spooky manor in Phandelin. Probably the secret hideout of the [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
+An old abandoned spooky manor in Phandelin. Probably the secret hideout of the
+[[Redbrand|minor-characters-and-npcs#redbrand-gang]].
+
+Ancestral home of [[Aldif Chesendar|minor-characters-and-npcs#aldif-chesendar]],
+the Black Hawk, who died defending [[Phandelin|Places#phandelin]] from the orc
+invasion.
 
 ## Cragmaw Castle
 

@@ -2,6 +2,14 @@
 
 Folks we encounter along the way. Sorted alphabetically.
 
+## Aldif Chesendar
+
+The Black Hawk. Lord of Chesndar Manor. Died defending
+[[Phandelin|Places#phandelin]] during the Orcish Invasion.
+
+His longsword, _Talon_, was found beneath the manor in a chest guarded by the
+One Eyed Freaks.
+
 ## Bluebrang Gang/An unnamed band of merry thieves
 
 Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve shared a night of
@@ -145,6 +153,12 @@ his name :(
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
 
 > *His name is Klobert Klobson. His name is Klobert Klobson.*
+
+## One Eyed Freaks
+
+Some big ole one-eyed cave creatures that the group dispatched in
+[[Episode 8|08-intervention#one-eyed-freaks]]. They could have been bad guys.
+They could also have just been some hungry dudes trying to protect their chest.
 
 ## Redbrand Gang
 
