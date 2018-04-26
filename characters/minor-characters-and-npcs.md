@@ -4,7 +4,7 @@ Folks we encounter along the way. Sorted alphabetically.
 
 ## Aldif Chesendar
 
-The Black Hawk. Lord of Chesndar Manor. Died defending
+The Black Hawk. Lord of [[Chesndar Manor|Places#chesendar-manor]]. Died defending
 [[Phandelin|Places#phandelin]] during the Orcish Invasion.
 
 His longsword, _Talon_, was found beneath the manor in a chest guarded by the
