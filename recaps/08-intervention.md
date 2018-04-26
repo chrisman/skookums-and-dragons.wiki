@@ -72,9 +72,9 @@ The psychic voices say something like, "Thanks. Yum. Leave. Go!" to which Ducky
 answers, "Right-o! Leaving now!" And starts to cross one of the bridges.
 
 The bridge collapses and Ducky falls down into the crevasse. It hurts when she
-lands, like she landed on her keys or something. They bottom of the crevasse is
+lands, like she landed on her keys or something. The bottom of the crevasse is
 littered with skeletons and bodies. One body up ahead has just the upper half
-remaining. And beyond that, beneath the other bridge is a treasure chest.
+remaining. And beyond that, beneath the other bridge, is a treasure chest.
 
 Fisty flies down into the crevasse to Ducky's aid, and Hiro tosses down one end
 of a rope.
@@ -87,8 +87,8 @@ They're almost at the chest when the constant screaming warnings from the voices
 inside Ducky's head prove too much for her, and she tugs on the rope and is
 hoisted up.
 
-Around this time, the speakers of the voices make themselves known, as three big
-ole [[One Eyed Freaks|minor-characters-and-npcs#one-eyed-freaks]] start to emerge.
+Around this time, the speakers of the voices make themselves known as three big
+ole [[One Eyed Freaks|minor-characters-and-npcs#one-eyed-freaks]] start to emerge from the dark.
 
 Pankas mage-hands the chest open like a crafty sort of fellow, and Fisty darts
 toward the chest and rifles through it.
@@ -110,10 +110,11 @@ nearly claws her straight to death.
 She missiles the monster right in the face, and Fisty swoops in to finish it
 off.
 
-The threat, for now, is neutralized.
+The others polish off the remaining two creatures and the threat, for now, is neutralized.
 
 The group pilfers the remaining contents of the chest, which include a cool
-longsword of historical significance, and then they decide to have a little
+longsword of 
+[[historical significance|minor-characters-and-npcs#aldif-chesendar]], and then they decide to have a little
 group chat.
 
 ### Intervention
@@ -128,8 +129,10 @@ corpse-hacking and face-stealing. The conversation is stop and go, with evasions
 and ultimatums, but the two eventually enter an uneasy agreement: Ducky will
 procure for Buldrick a total of five faces so that he can make a patchwork mask
 of human faces to wear in battle to intimidate his enemies. In return, Ducky
-is assured that Buldrick will not mutilate or desecrate any more corpses in this
-pursuit.
+is assured that Buldrick will not mutilate or desecrate any more corpses. At least not related this
+particular pursuit.
+
+_The end?_
 
 ## Notes
 
@@ -137,6 +140,6 @@ pursuit.
   resulting in Hiro acting like he was controlled by a poor A.I. We are unsure of
   the effect this had on his work.
 
-* Buldrick's intervention got a little out of hand and escalated to the point
-  where Drey decided to leave the game for a little while, to the regret of
-  everybody involved.
+* Buldrick's intervention got a little out of hand (and a little out-of-character)
+and in fact escalated to the point that Drey decided to leave the game for a little 
+while, much to the regret of everybody involved.
