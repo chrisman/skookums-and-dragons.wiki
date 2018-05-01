@@ -137,9 +137,9 @@ _The end?_
 ## From the Desk of Treasurer Hammerhound
 
 > We made some great gains this session. Good work everyone.
-
+> 
 > Early on, we made a little profit by looting a few Red Brandons. Then later, we really made bank when we decided to open that hungry, grumpy, mind-talking chest. 
-
+> 
 > _Note: Any previous party funds held by individuals are to be turned over to the treasury as soon as possible._
 
 Treasury totals are as follows:
