@@ -41,8 +41,8 @@ aka Friendulin aka Mandolin
 The place we were supposed to take the cart.
 
 Used to be a huge trade center because of a magical forge--called, I kid you
-not, the _Special Forge of Magic Spells_--in a nearby cave called the Rave Echo
-Cave. The SFMS can imbue any item with magic. Humans and Dwarves entered into
+not, the [[Special Forge of Magic Spells|Places#special-forge-of-magic-spells]]--in a nearby cave called the 
+[[Rave Echo Cave|Places#rave-echo-cave]]. The SFMS can imbue any item with magic. Humans and Dwarves entered into
 an agreement brokered by Phandelver, called the _Pact of Phandelver_, to
 protect the forge and keep it's location a secret.
 
@@ -50,30 +50,30 @@ Then there was an orc invasion lead by a mysterious dark wizard who wanted the
 magic of the forge for himself. A huge war ensued during which the location of
 the cave was lost. In the aftermath, Phandelin became impoverished as it lost
 the boon of the forge.  Inhabitants left, abandoning the town for more
-prosperous and less war-ravaged places like Neverwinter.
+prosperous and less war-ravaged places like [[Neverwinter|Places#neverwinter]].
 
 Every once in a while an explorer or adventurer will arrive in town with the
 goal of finding the lost cave, but so far, always with no luck.
 
-Currently run by the Red Brand Gang.
+Currently run by the [[Red Brand Gang|minor-characters-and-npcs#redbrand-gang]].
 
 ## Rave Echo Cave
 
 A lost cave where the magical forge lies.
 
-It's location has apparently been discovered by the Black Spider.
+It's location has apparently been discovered by the [[Black Spider|minor-characters-and-npcs#black-spider]].
 
 Current status: found
 
 ## Sleeping Giant
 
-An inn in Phandelin. Hangout of the Redbrand Gang.
+An inn in [[Phandelin|Places#phandelin]]. Hangout of the [[Redbrand Gang|minor-characters-and-npcs#redbrand-gang]].
 
 Featured: [[Ep06|06-phandelin-run#buldricks-solo-adventure-redux]]
 
 ## Special Forge of Magic Spells
 
-A very special forge of magic spells, located somewhere in the Rave Echo Cave.
+A very special forge of magic spells, located somewhere in the [[Rave Echo Cave|Places#rave-echo-cave]].
 Can imbue any item with magic.
 
 Dug is probably super excited about this forge.
