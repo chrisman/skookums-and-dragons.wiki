@@ -81,3 +81,9 @@ Dug is probably super excited about this forge.
 ## Stone Hill Inn
 
 A respectable establishment in Phandelin. The Gang spent the night there in ep06.
+
+## Thunder Tree
+
+North of Phandelin.
+
+Home of the [[Dendrar family|minor-characters-and-npcs#dendrar]]. There's a big amulet hidden there that was promised to us by Myrna Dendrar.
