@@ -57,6 +57,7 @@ Almost everybody takes turns fussing over the skeletons:
 * Tumutch studies the auras of the skellies. The two "normal" ones are kinda
   _good_. And Purple Heart vacillates between good and evil as the light in its
   chest pulses.
+* Tumutch lights his [[special candle|cliches#shitwick]] and shows it to Purple Heart in an attempt to bond over the fact that they both possess undying flames of some sort.
 
 Ultimately, the skeletons do a whole lot of nothing while the gang stands and
 watches them do nothing.
@@ -120,6 +121,8 @@ Some quick interrogation happens.
 * They're scared of the skeletons but don't know much about them.
 
 * There's big hairy things in the cave that they also don't like. (Bugbears?)
+
+* Dug tries to tear the cloak off of the guard while he was still wearing it and also still grappled by Tumutch. This proved ineffective.
 
 The gang frees the prisoners and locks the guards in the cage. The woman is
 [[Myrna Dendrar|minor-characters-and-npcs#dendrar]] and her child is Nars. They are a merchant family, and the Redbrand
