@@ -310,4 +310,6 @@ remaining monsters. (Ducky kills a bugbear with her phantom bell!)
 
 Tumutch grapples the remaining hobgoblin and drags him out of the room.
 
+This closes [[#4|https://github.com/chrisman/skookums-and-dragons/issues/4]]?
+
 _The end?_
