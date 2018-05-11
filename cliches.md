@@ -15,7 +15,7 @@ just end up confused and/or weirded out.
 
 Dug "Doorbane" Hammerhound has a thing for doors.
 
-Contrary to rumor, he doesn't just smash doors. He in fact as much of a Door Whisperer as he is the Doorbane, employing a variety of ways to interact with doors including touching (feeling for heat and drafts), listening, and whispering through keyholes.
+Contrary to rumor, he doesn't just smash doors. In fact, he is as much of a Door Whisperer as he is the Doorbane, employing a variety of ways to interact with doors including touching (feeling for heat and drafts), listening, and whispering through keyholes.
 
 Though, the number of doors he has hammered to pieces is ultimately unknowable.
 
