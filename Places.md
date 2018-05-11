@@ -11,12 +11,14 @@ This is a list of notable places and locations.
 
 ## Chesendar Manor
 
-An old abandoned spooky manor in Phandelin. Probably the secret hideout of the
+An old abandoned spooky manor in Phandelin. Secret hideout of the
 [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
 
 Ancestral home of [[Aldif Chesendar|minor-characters-and-npcs#aldif-chesendar]],
 the Black Hawk, who died defending [[Phandelin|Places#phandelin]] from the orc
 invasion.
+
+Sits apot an expanse of caves and a gaping chasm.
 
 ## Cragmaw Castle
 
@@ -59,11 +61,13 @@ Currently run by the Red Brand Gang.
 
 A lost cave where the magical forge lies.
 
-Current status: lost
+It's location has apparently been discovered by the Black Spider.
+
+Current status: found
 
 ## Sleeping Giant
 
-An inn in Phandelin. Hangout (possible _hideout?_) of the Redbrand Gang.
+An inn in Phandelin. Hangout of the Redbrand Gang.
 
 Featured: [[Ep06|06-phandelin-run#buldricks-solo-adventure-redux]]
 

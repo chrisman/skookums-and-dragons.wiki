@@ -10,6 +10,13 @@ The Black Hawk. Lord of [[Chesndar Manor|Places#chesendar-manor]]. Died defendin
 His longsword, _Talon_, was found beneath the manor in a chest guarded by the
 One Eyed Freaks.
 
+## Black Spider
+
+The big bad evil guy? The one pulling all the strings. The secret boss of Glass
+Staff.
+
+Has discovered the secret location of the Rave Echo Cave.
+
 ## Bluebrang Gang/An unnamed band of merry thieves
 
 Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve shared a night of
@@ -163,10 +170,12 @@ They could also have just been some hungry dudes trying to protect their chest.
 ## Redbrand Gang
 
 Bunch of rogues/brigands currently experiencing unusual levels of evil while
-under the leadership of Mysterious New Leader of the Brigands
+under the leadership of Mysterious New Leader of the Brigands.
 
 They pretty much have the run of Phandelin right now and can be found hanging
 out at the Sleeping Giant.
+
+They're all named Brandon.
 
 ## Sildar Hallwinter
 
@@ -182,6 +191,12 @@ finally parted ways with the gang on the way to Phandelin.
 
 Current status: last seen approaching Barthen's Provisions
 
+## Talon
+
+A sentient blade possibly possessed by the vengeful spirit of Aldif Chesendar.
+
+Currently fused to Hiro's hand and demanding blood.
+
 ## Thatso Raven the Owl
 
 * Player: Chris Brown
@@ -195,3 +210,12 @@ Resummoned in the form of a rat to [[boost Tumutch's spirits|06-phandelin-run#ep
 ## Toblerone
 
 Barkeep and proprietor of [[Stone Hill Inn|Places#stone-hill-inn]]
+
+## Yarno "Glass Staff" Albreck
+
+Yarno Albreck was a member of the Lord's Alliance, sent to Phandelin as a sort
+of peace keeper. Presumed dead, he adopted the identity of Glass Staff and
+seized control of the Redbrand.
+
+A fairly powerful wizard and alchemist. Knows necromaney. Ducky is totally a
+fangirl.
