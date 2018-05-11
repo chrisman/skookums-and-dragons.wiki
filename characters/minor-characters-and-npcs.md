@@ -56,6 +56,8 @@ lion emblem were found in Klarg's caves. An attempt was made to return several
 of the crates to Costco in Phandalin, but most were lost in a skirmish with a
 Green Dragon.
 
+Was working in secret with Dendrar to overthrow the Redbrand.
+
 ## Cragmaw
 
 Bunch of goblins currently experiencing unusual levels of evil while under the
@@ -65,6 +67,14 @@ Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a
 multi-racial clan comprising all three groups?
 
 They have a thing for dire wolves.
+
+## Dendrar
+
+The family Dendrar is a powerful merchant family.
+
+Mister Dendrar--along with his wife Myrna and son Nars--was captured by the Redbrand for working with Costco to overthrow the gang. Dendrar was killed, but Myrna and Nars lived long enough to be rescued and freed by the Reserve.
+
+Hiro, having just fused with Talon for the first time, attacked Myrna and sliced her hand open in an attempt to satisfy the blade's bloodlust.
 
 ## Fab Four
 
