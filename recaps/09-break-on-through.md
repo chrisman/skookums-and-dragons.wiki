@@ -270,7 +270,7 @@ group does, improbably, manage to talk themselves down, stop combat, gently
 release Tumutch from the holding spell, and ultimately all join together as one
 team.
 
-* Glass Staff is actually Yarno Albreck, presumed dead, formerly of the Lord's
+* Glass Staff is actually Iarno Albreck, presumed dead, formerly of the Lord's
   Alliance, originally tasked with setting up a civil police service to protect
   Phanelin. Instead, he realized and seized the opportunity to gain control of
   the Redbrand himself.
@@ -313,3 +313,23 @@ Tumutch grapples the remaining hobgoblin and drags him out of the room.
 This closes [[#4|https://github.com/chrisman/skookums-and-dragons/issues/4]]?
 
 _The end?_
+
+## From the Desk of Treasurer Hammerhound
+
+> Hello my constituents,
+> 
+> I can't help feel that we have strayed from our path. We have been failing to loot felled Brandons and as a result, the recent income we've been enjoying has come to a complete stop. We all share the blame in this but I believe we can, with dedication, correct our course. Moving forward, we must renew and prioritize our focus on growing our wealth at ever opportunity.
+>
+> We did come across some good news in regards a prized Dendar family heirloom that remains hidden in a nearby town named Thunder Tree. From the description, it sounds like it could be worth a pretty penny. I suggest we follow up on this.
+>
+> With guidance,
+> Dug Hammerhound
+>
+> _Second notice: Any previous party funds held by individuals are to be turned over to the treasury as soon as possible._
+
+Treasury totals are as follows:
+* 285 Gold
+* 15 Electrum
+* 316 Silver
+* 2 Garnets
+* 3 Malachite
