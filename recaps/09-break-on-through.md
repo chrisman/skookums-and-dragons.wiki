@@ -27,7 +27,7 @@ they recede from sight, singing a song and swinging a bear trap.
 
 The remaining Reserve ventures forward around the corner and into a hall.
 
-There are two doors. Dug approaches the one to the right and smashes it down.
+There are two doors. Dug approaches the one to the right and [[smashes it down|cliches#doorbane]].
 
 Dug: 1
 
