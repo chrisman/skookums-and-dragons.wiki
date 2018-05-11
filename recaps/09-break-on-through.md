@@ -323,6 +323,7 @@ _The end?_
 > We did come across some good news in regards a prized Dendar family heirloom that remains hidden in a nearby town named Thunder Tree. From the description, it sounds like it could be worth a pretty penny. I suggest we follow up on this.
 >
 > With guidance,
+>
 > Dug Hammerhound
 >
 > _Second notice: Any previous party funds held by individuals are to be turned over to the treasury as soon as possible._
