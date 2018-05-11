@@ -138,7 +138,7 @@ Helpful halfling farmer in Phandelin.
 ## Commander Klarg
 
 Commander of the Cragmaw Hideout. Kidnapped Gundren and delivered him to King
-Dave Grohl at Cragmaw Castle.
+Dave Grohl at [[Cragmaw Castle|Places#cragmaw-castle]].
 
 Secretly a sensitive guy and an artist who likes making little sculptures and
 figurines. Ducky is currently in possession of both his wolf skull helm and his
