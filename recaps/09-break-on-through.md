@@ -91,7 +91,7 @@ child--in a cage off to the side.
 
 Tumutch and Dug storm the room pretty much instantly kill one of the guards.
 
-Hiro draws Talon and as he does, the ornate hilt--the blade's namesake, carven
+Hiro draws [[Talon|minor-characters-and-npcs#talon]] and as he does, the ornate hilt--the blade's namesake, carven
 to look like the twin talons of a great black hawk--squirms to life. The now
 quite real talons twist and writhe in Hiro's grasp, and in turn grasp him right
 back. Each individual claw twists and digs deep into the flesh of his hand until
@@ -122,7 +122,7 @@ Some quick interrogation happens.
 * There's big hairy things in the cave that they also don't like. (Bugbears?)
 
 The gang frees the prisoners and locks the guards in the cage. The woman is
-Myrna Dendrar and her child is Nars. They are a merchant family, and the Redbrand
+[[Myrna Dendrar|minor-characters-and-npcs#dendrar]] and her child is Nars. They are a merchant family, and the Redbrand
 captured them all and then killed her husband (Mister Dendrar?) allegedly
 because he was planning with Costco to overthrow the Redbrand and drive them
 out.
