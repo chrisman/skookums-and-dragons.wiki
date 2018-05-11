@@ -207,6 +207,8 @@ A sentient blade possibly possessed by the vengeful spirit of Aldif Chesendar.
 
 Currently fused to Hiro's hand and demanding blood.
 
+Discovered and given to Hiro during a [[the battle|08-intervention#one-eyed-freaks]] with the [[one eyed freaksminor-characters-and-npcs#one-eyed-freaks]].
+
 ## Thatso Raven the Owl
 
 * Player: Chris Brown
