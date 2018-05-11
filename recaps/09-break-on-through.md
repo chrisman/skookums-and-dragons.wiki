@@ -201,7 +201,8 @@ strange rat is startled to see Thatso and runs away. Thatso runs after the rat,
 anxious to make a friend.
 
 They run through what looks like a wizard's laboratory and through another doorway
-just as that door swings shut. Thatso sees a shadowy figure escape out the back
+just as that door swings shut. Thatso sees a 
+[[shadowy figure|minor-characters-and-npcs#yarno-glass-staff-albreck]] escape out the back
 of that room, out yet another door, and the figure retreats toward the cave
 entrance through which the gang originally entered.
 
@@ -209,7 +210,7 @@ Meanwhile, the rest of the gang--except for Ducky, who is in a trance while
 sharing Thatso's senses--is pilfering through the wizard's laboratory. They find
 among the items a journal belonging to a servant of Lhander, god of dawn and of
 the riding sun. It goes on to describe a holy weapon, the Light Bringer, that
-was forged in the Special Forge of Magic Spells as part of the Pact of
+was forged in the [[Special Forge of Magic Spells|Places#special-forge-of-magic-spells]] as part of the Pact of
 Phandelver, but which is now lost, presumably somewhere in Rave Echo Cave.
 
 Anyway, Ducky snaps awake and rushes into the lab (What _is_ all of this
@@ -263,8 +264,8 @@ team.
 
 * Sildar was sent to capture/kill/stop him?
 
-* His boss is the Black Spider, a super scary dude who has already found the
-  Rave Echo Cave.
+* His boss is the [[Black Spider|minor-characters-and-npcs#black-spider]], a super scary dude who has already found the
+  [[Rave Echo Cave|Places#rave-echo-cave]].
 
 * He doesn't know where the cave is, but one of the Hobgoblins in the back of
   the cave might.
