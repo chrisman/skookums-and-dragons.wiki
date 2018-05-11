@@ -29,9 +29,10 @@ The remaining Reserve ventures forward around the corner and into a hall.
 
 There are two doors. Dug approaches the one to the right and [[smashes it down|cliches#doorbane]].
 
+```
 Dug: 1
-
 Doors: 0
+```
 
 Beyond the door lies a small crypt containing three large coffins, and a door in
 the back of the room.  Distant, muffled weeping can be heard. As the gang
@@ -83,9 +84,10 @@ Ducky says "Now!" and Dug smashes into the door. The Brandon on the other side
 is braced up against it though and it doesn't work. On Dug's second charge,
 though, the door smashes open.
 
+```
 Dug: 2
-
 Doors: 0
+```
 
 There are three guards in the room, and two prisoners--a woman and a small
 child--in a cage off to the side.
@@ -188,9 +190,10 @@ hallway before the crypt. ("Hello, door!")
 Dug starts hammering away with his hammer, and then bursts through to the other
 side like the Kool Aid man.
 
+```
 Dug: 3
-
 Doors: 0
+```
 
 They find themselves in a small armory and snatch up a whole bunch of loot.
 
