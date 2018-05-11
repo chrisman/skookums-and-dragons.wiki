@@ -179,8 +179,15 @@ without saying a word. Sweet, innocent child of summer.
 When they arrive, Ducky rebandages Myrna's hand to stop the bleeding more
 effectively.
 
-Fisty leads the Dendrars back toward the entrance of the lair, only to find the
-trapdoor locked and obstructed from the outside. So they head back to the breezy
+Fisty and Dug lead the Dendrars back toward the entrance of the lair, only to find the
+trapdoor locked and obstructed from the outside. Dug hammers at it a few times, but it is thoroughly barricaded from above. 
+
+```
+Dug: 2
+Doors: 1
+```
+
+So they head back to the breezy
 entrance that Pankas, Buldrick, and now Hiro have exited through. The Dendrars
 take their leave.
 
@@ -192,7 +199,7 @@ side like the Kool Aid man.
 
 ```
 Dug: 3
-Doors: 0
+Doors: 1
 ```
 
 They find themselves in a small armory and snatch up a whole bunch of loot.
