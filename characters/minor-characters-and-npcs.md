@@ -12,10 +12,10 @@ One Eyed Freaks.
 
 ## Black Spider
 
-The big bad evil guy? The one pulling all the strings. The secret boss of Glass
-Staff.
+The big bad evil guy? The one pulling all the strings. The secret boss of 
+[[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]].
 
-Has discovered the secret location of the Rave Echo Cave.
+Has discovered the secret location of the [[Rave Echo Cave|Places#rave-echo-cave]].
 
 ## Bluebrang Gang/An unnamed band of merry thieves
 
