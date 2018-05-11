@@ -29,6 +29,7 @@
 * [[Episode 6|06-phandelin-run]]
 * [[Episode 7|07-cellar-door]]
 * [[Episode 8|08-intervention]]
+* [[Episode 9|09-break-on-through]]
 
 ## People
 

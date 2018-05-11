@@ -10,12 +10,16 @@ Recaps
   * [[Episode 6|06-phandelin-run]]
   * [[Episode 7|07-cellar-door]]
   * [[Episode 8|08-intervention]]
-
+  * [[Episode 9|09-break-on-through]]
 
 Characters
   
   * [[Player Characters|player-characters]]
   * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
+
+Places
+
+  * [[Places]]
 
 Tactics
 
