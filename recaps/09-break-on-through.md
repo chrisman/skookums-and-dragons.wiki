@@ -75,12 +75,12 @@ off as one of the Brandons. "Um, you need anything?"
 
 "What? You know.."
 
-And while that is or is not working, Thatso Raven the Rat squishes under the
+And while that is or is not working, [[Thatso Raven the Rat|minor-characters-and-npcs#thatso-raven-the-owl]] squishes under the
 door and runs around making a little rodent distraction.
 
 ### Prisoners
 
-Ducky says "Now!" and Dug smashes into the door. The Brandon on the other side
+Ducky says "Now!" and Dug smashes into the door. The [[Brandon|minor-characters-and-npcs#redbrand-gang]] on the other side
 is braced up against it though and it doesn't work. On Dug's second charge,
 though, the door smashes open.
 
@@ -118,7 +118,7 @@ surrender beneath Ducky's withering glare.
 
 Some quick interrogation happens.
 
-* Their leader is somewhere in the cave and his name is Glass Staff.
+* Their leader is somewhere in the cave and his name is [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]].
 
 * They're scared of the skeletons but don't know much about them.
 
@@ -129,10 +129,10 @@ Some quick interrogation happens.
 The gang frees the prisoners and locks the guards in the cage. The woman is
 [[Myrna Dendrar|minor-characters-and-npcs#dendrar]] and her child is Nars. They are a merchant family, and the Redbrand
 captured them all and then killed her husband (Mister Dendrar?) allegedly
-because he was planning with Costco to overthrow the Redbrand and drive them
+because he was planning with [[Costco|minor-characters-and-npcs#costco]] to overthrow the Redbrand and drive them
 out.
 
-Myrna tells them of her family home in Thundertree and of a special amulet she
+Myrna tells them of her family home in [[Thunder Tree|Places#thunder-tree]] and of a special amulet she
 had hidden there. Sidequest!
 
 The team backs up out of the prison room back into the crypt.
@@ -161,8 +161,8 @@ Hiro nods and leaves the caves, not to be seen again.
 
 Ducky and Fisty leave to perform some dirty work.
 
-They head back trough into the crypt into the prison. Ducky, fulfilling her
-obligation to Buldrick, attempts to retrieve a face from the fallen guard at the
+They head back trough into the crypt into the prison. Ducky, [[fulfilling her
+obligation to Buldrick|08-intervention#intervention]], attempts to retrieve a face from the fallen guard at the
 back of the room, but is not successful.
 
 Fisty, shooting fish in a barrel, blasts the two imprisoned guards to death,
@@ -173,8 +173,8 @@ the group.
 
 Tumutch stops Ducky and is very concerned. "I heard screaming, and .. Fisty
 looks kind of ... unnatural. What were you doing in there?" Ducky shakes her
-head no, shushes him and gently touches her face before turning and walking away
-without saying a word. Sweet, innocent child of summer.
+head no, shushes him and gently touches her hand to his face before turning and walking away
+without saying a word. Sweet Tumutch. Sweet, innocent, summer child Tumutch.
 
 When they arrive, Ducky rebandages Myrna's hand to stop the bleeding more
 effectively.
@@ -209,7 +209,7 @@ They find themselves in a small armory and snatch up a whole bunch of loot.
 The gang continues to explore the expanse of the caverns, now approaching the
 far side of the chasm. They see a stairway leading down into the dark.
 
-Thato scampers ahead and is startled and excited to see another rat! The
+Thatso scampers ahead and is startled and excited to see another rat! The
 strange rat is startled to see Thatso and runs away. Thatso runs after the rat,
 anxious to make a friend.
 
@@ -236,9 +236,9 @@ The group finds the cloaked figure trying to lift and escape through the blocked
 trapdoor. They call out to him "Glass Staff! Let's talk?"
 
 Glass Staff though is like, "Aren't you guys are killing all of the Redbrand?
-You _burned_ a bunch of them in town?" and he draws his staff defensively.
+You [[BURNED a bunch of them|06-phandelin-run#rumble-in-the-road]] in town?" and he draws his staff defensively.
 
-Ducky calls up to him, "How did you do all that stuff back there with the
+Ducky calls up to him, "Hey! How did you do all that stuff back there with the
 skeletons?" and he's like, "Um. Necromancy?"
 
 Tumutch snaps. He hurls a spear straight toward the wizard while squealing,
@@ -257,7 +257,7 @@ Tumutch and sends him flying. He lands prone.
 
 Visible again, Glass Staff is targeted and attacked by Fisty and Dug.
 
-Glass Staff renders Tumutch entirely immobile through some spell.
+Glass Staff renders Tumutch entirely immobile and speechless with some spell.
 
 Ducky is aghast at the thought of Glass Staff dying before she can learn all she
 can from him. She attempts to immediately stop combat by magically disguising
