@@ -21,13 +21,13 @@
 
 ### A Spooky Crypt!
 
-Pankas and Buldrick wander off toward a breezy tunnel on the other side of the
+[[Pankas]] and [[Buldrick]] wander off toward a breezy tunnel on the other side of the
 crevasse. Maybe it leads outside? The rest of the gang waves goodbye to them as
 they recede from sight, singing a song and swinging a bear trap.
 
 The remaining Reserve ventures forward around the corner and into a hall.
 
-There are two doors. Dug approaches the one to the right and [[smashes it down|cliches#doorbane]].
+There are two doors. [[Dug]] approaches the one to the right and [[smashes it down|cliches#doorbane]].
 
 ```
 Dug: 1
@@ -43,7 +43,7 @@ bony hands.
 One of the skeletons has a throbbing purple light in the center of its chest and
 seems to exert control over the two remaining skeletons.
 
-All three seem fixated on Fisty, who is wearing the red cloak of a fallen
+All three seem fixated on [[Fisty]], who is wearing the red cloak of a fallen
 Brandon. Fisty, testing his apparent authority, orders the skeletons to stand
 down. The two normal skeletons lower their swords, and Purple Heart stands by
 not doing very much.
@@ -52,10 +52,10 @@ Almost everybody takes turns fussing over the skeletons:
 
 * Fisty throws a bag full of water on Purple Heart, hoping to extinguish the
   purple light. What actually happens is that the skeleton gets wet.
-* Ducky is amazed by the sight of the animated dead. She studies the magical
+* [[Ducky]] is amazed by the sight of the animated dead. She studies the magical
   energies and determines that there is definitely some necromancy going on here
   and that there is a touch of evocation magic emanating from Purple Heart.
-* Tumutch studies the auras of the skellies. The two "normal" ones are kinda
+* [[Tumutch]] studies the auras of the skellies. The two "normal" ones are kinda
   _good_. And Purple Heart vacillates between good and evil as the light in its
   chest pulses.
 * Tumutch lights his [[special candle|cliches#shitwick]] and shows it to Purple Heart in an attempt to bond over the fact that they both possess undying flames of some sort.
