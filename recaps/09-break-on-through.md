@@ -337,34 +337,34 @@ Treasury totals are as follows:
 
 ## Ducky's Adventure Journal
 
-Oh my goodness, I could not _be_ more excited!
-
-So we were looking for this guy called Glass Staff who we thought was the
-leader of the Brandons, and well he is, but he's also this totally awesome
-wizard named Yarno. He knows how to brew health potions and he knows
-invisibility but most importantly, he was able to command the skeletons we
-found!
-
-I don't know if he was able to raise them himself, or if he simply found a way
-to control them. I hope the former! And I hope he will agree to teach me! I
-suddenly feel much closer to achieving my goal. I feel very encouraged!
-
-If he doesn't have the knowledge to raise the dead, I'll be so disappointed. But
-at least there is so much more for me to learn from him either way.
-
-I can't let him get away or let anything happen to him before I learn all I can
-from him!
-
-In other news, I tried to retrieve a face for Buldrick and ended up making a
-mess of things which really surprised me. Either I'm out of practice and my
-surgical skills are getting rusty, or I was fatigued from battle. Or both. Oh
-well. Zero down, three to go.
-
-Oh, note to self: keep an eye on Tumutch. Dear, sweet Tumutch. He was acting
-kind of suspicious after Fisty and I were done tending to the remaining
-Brandons. (sidenote: Fisty drew life energy from the Brandons he killed.
-Interesting.) And seeing how he speared the crap out of Yarno, he is super not
-down with channeling life energies! Poor thing. He's under a lot of stress.
-
-I either need to keep him far away from my studies, or bring him all the way
-into my confidence and show him how noble and important my work is.
+> Oh my goodness, I could not _be_ more excited!
+> 
+> So we were looking for this guy called Glass Staff who we thought was the
+> leader of the Brandons, and well he is, but he's also this totally awesome
+> wizard named Yarno. He knows how to brew health potions and he knows
+> invisibility but most importantly, he was able to command the skeletons we
+> found!
+> 
+> I don't know if he was able to raise them himself, or if he simply found a way
+> to control them. I hope the former! And I hope he will agree to teach me! I
+> suddenly feel much closer to achieving my goal. I feel very encouraged!
+> 
+> If he doesn't have the knowledge to raise the dead, I'll be so disappointed. But
+> at least there is so much more for me to learn from him either way.
+> 
+> I can't let him get away or let anything happen to him before I learn all I can
+> from him!
+> 
+> In other news, I tried to retrieve a face for Buldrick and ended up making a
+> mess of things which really surprised me. Either I'm out of practice and my
+> surgical skills are getting rusty, or I was fatigued from battle. Or both. Oh
+> well. Zero down, three to go.
+> 
+> Oh, note to self: keep an eye on Tumutch. Dear, sweet Tumutch. He was acting
+> kind of suspicious after Fisty and I were done tending to the remaining
+> Brandons. (sidenote: Fisty drew life energy from the Brandons he killed.
+> Interesting.) And seeing how he speared the crap out of Yarno, he is super not
+> down with channeling life energies! Poor thing. He's under a lot of stress.
+> 
+> I either need to keep him far away from my studies, or bring him all the way
+> into my confidence and show him how noble and important my work is.
