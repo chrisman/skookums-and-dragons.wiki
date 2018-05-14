@@ -1,6 +1,5 @@
 # Welcome to the skookums-and-dragons wiki!
 
-* Current group: [[The Steel Reserve|player-characters]]
 * Current campaign: [Lost Mine of Phandelver][campaign]
 * Party [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
 
@@ -19,29 +18,21 @@
 
 ## Recaps
 
-* [[Prologue A|00-A-carnies-and-candles]]
-* [[Prologue B|00-B-forests-and-fires]]
-* [[Episode 1|01-beginnings]]
-* [[Episode 2|02-interrogation]]
-* [[Episode 3|03-meet-the-wolves]]
-* [[Episode 4|04-when-the-levee-breaks]]
-* [[Episode 5|05-dragons?-dragons!]]
-* [[Episode 6|06-phandelin-run]]
-* [[Episode 7|07-cellar-door]]
-* [[Episode 8|08-intervention]]
-* [[Episode 9|09-break-on-through]]
+* [[Prologue A - Carnies and Candles|00-A-carnies-and-candles]]
+* [[Prologue B - Forests and Fires|00-B-forests-and-fires]]
+* [[Episode 1 - Beginnings|01-beginnings]]
+* [[Episode 2 - Interrogation|02-interrogation]]
+* [[Episode 3 - Meet the Wolves|03-meet-the-wolves]]
+* [[Episode 4 - When the Levee Breaks|04-when-the-levee-breaks]]
+* [[Episode 5 - Dragons? Dragons!|05-dragons?-dragons!]]
+* [[Episode 6 - Phandelin Run|06-phandelin-run]]
+* [[Episode 7 - Cellar Door|07-cellar-door]]
+* [[Episode 8 - Intervention|08-intervention]]
+* [[Episode 9 - Break on Through|09-break-on-through]]
 
 ## People
 
-* Player Characters
-    * [[Buldrick]]
-    * [[Ducky]]
-    * [[Dug]]
-    * [[Fisty]]
-    * [[Hiro]]
-    * [[Mayonez]]
-    * [[Tumutch]]
-    * [[Pankas]]
+* [[Player Characters|player-characters]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
 
 ## Places
