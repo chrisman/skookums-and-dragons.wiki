@@ -5,13 +5,10 @@
 
 [campaign]: https://ddb.ac/campaigns/join/874313579322916
 
----
-
 ## Project Management
 
 Keep track of your goals by [submitting a ticket](https://github.com/chrisman/skookums-and-dragons/issues/new). Track its progress on our [project board](https://github.com/chrisman/skookums-and-dragons/projects/1).
 
----
 ## Episode Recaps
 
 * [[Prologue A - Carnies and Candles|00-A-carnies-and-candles]]
