@@ -140,3 +140,25 @@ the bunch. It falls to the ground, and Talon finally fully relaxes and releases
 its grasp on him.
 
 _the end?_
+
+## From the Desk of Treasurer Hammerhound
+
+> Hello my friends,
+> 
+> First off, I want to thank those who graciously turned over their previous holdings to the party treasury. Thanks to you, we grew our group funds considerably. As our collective wealth increases, as does our position in this world. I can confidently say there are some new opportunities in the works that will aid in our rise.
+>
+> For the first time since my election, we made some fine purchases to further our joint cause. We bough some much needed gear and consumables to aid in future adventures. Additionally, we finally acquired and distributed the diamond and pearl that were needed by Duck and I, respectively.
+>
+> All in all, continue the fine work. If everyone is moving forward together, then success takes care of itself!
+>
+> May no door confine you,
+>
+> Dug Hammerhound
+
+
+Treasury totals are as follows:
+* 488 Gold
+* 615 Electrum
+* 546 Silver
+* 3 Garnets
+* 3 Malachite
