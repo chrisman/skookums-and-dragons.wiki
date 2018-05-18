@@ -123,9 +123,11 @@ are instantly vaporized and those remaining are charred.
 
 Some fine fighting ensues. Hiro has a cool new green flame thing that his sword
 does, and as the battle goes on, Talon releases its grasp on him more and more.
-Yarno flings some firebolts. Droop faints. Dug crushes some orc bone with his
-hammer. Ducky manages to toll one of her loudest bells yet, shattering one of
-orcs' skull.
+Yarno flings some firebolts. Droop faints. Dug crushes some orc bones with his
+hammer as though they were flimsy doors. Ducky manages to toll one of her loudest
+bells yet, nearly rattling one of the orcs into fine pieces. In fact, it's almost
+all over so fast that Pankas only has time to put his flute away and get into a 
+defensive stance before Hiro is facing off with the final foe.
 
 Hiro lands the killing blow on the last standing orc, the biggest and meanest of
 the bunch. It falls to the ground, and Talon finally fully relaxes and releases
