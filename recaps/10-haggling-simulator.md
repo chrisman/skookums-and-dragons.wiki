@@ -1,5 +1,11 @@
 # Episode 10: Haggling Simulator
 
+> > It’s like some sort of bizarre haggling simulator.
+>
+> -Probably @enrique explaining our campaign to someone
+
+-Eric
+
 ## Metadata
 
 * 2018.05.17
