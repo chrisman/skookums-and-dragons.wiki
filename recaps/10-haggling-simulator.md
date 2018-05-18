@@ -147,7 +147,7 @@ _the end?_
 > 
 > First off, I want to thank those who graciously turned over their previous holdings to the party treasury. Thanks to you, we grew our group funds considerably. As our collective wealth increases, as does our position in this world. I can confidently say there are some new opportunities in the works that will aid in our rise.
 >
-> For the first time since my election, we made some fine purchases to further our joint cause. We bough some much needed gear and consumables to aid in future adventures. Additionally, we finally acquired and distributed the diamond and pearl that were needed by Duck and I, respectively.
+> For the first time since my election, we made some fine purchases to further our joint cause. We bought some much needed gear and consumables to aid in future adventures. Additionally, we finally acquired and distributed the diamond and pearl that were needed by Duck and I, respectively.
 >
 > All in all, continue the fine work. If everyone is moving forward together, then success takes care of itself!
 >
