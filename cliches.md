@@ -22,6 +22,8 @@ whispering through keyholes.
 
 Though, the number of doors he has hammered to pieces is ultimately unknowable.
 
+He has recently demonstrated the ability to simply [intimidate doors into opening](https://www.dndbeyond.com/spells/thaumaturgy) on their own.
+
 ## Mask of Many Faces
 
 Struck with inspiration by Fisty's magical _Mask of Many Faces_, Buldrick decided to
