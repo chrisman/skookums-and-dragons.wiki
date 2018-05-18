@@ -90,7 +90,7 @@ Tons of non-combat encounters follow.
 
 * At Town Hall, they meet the Town Master, who is an obese, sleazy, oily,
   manipulative politician. He plays down the Redbrand threat (is he in cahoots?)
-  and talks the gang into clearing out some orcs on the Triboar Trail without
+  and talks the gang into clearing out some orcs on the Triboar Trail with
   vague promises of some kind of a reward.
 
 ### Thirst Quenching
