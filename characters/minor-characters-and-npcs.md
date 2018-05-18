@@ -10,7 +10,7 @@ The Black Hawk. Lord of [[Chesndar Manor|Places#chesendar-manor]]. Died defendin
 His longsword, _Talon_, was found beneath the manor in a chest guarded by the
 One Eyed Freaks.
 
-## Black Spider
+## Black Spider 🕷
 
 The big bad evil guy? The one pulling all the strings. The secret boss of 
 [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]].
@@ -72,9 +72,21 @@ They have a thing for dire wolves.
 
 The family Dendrar is a powerful merchant family.
 
-Mister Dendrar--along with his wife Myrna and son Nars--was captured by the Redbrand for working with Costco to overthrow the gang. Dendrar was killed, but Myrna and Nars lived long enough to be rescued and freed by the Reserve.
+Mister Dendrar--along with his wife Myrna and son Nars--was captured by the
+Redbrand for working with Costco to overthrow the gang. Dendrar was killed, but
+Myrna and Nars lived long enough to be rescued and freed by the Reserve.
 
-Hiro, having just fused with Talon for the first time, attacked Myrna and sliced her hand open in an attempt to satisfy the blade's bloodlust.
+Hiro, having just fused with Talon for the first time, attacked Myrna and sliced
+her hand open in an attempt to satisfy the blade's bloodlust.
+
+## Droop
+
+aka Droopy
+
+Frail, narcoleptic Goblin that the gang befriended in the
+[[Chesendar caves|Places#chesendar-manor]].
+
+Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find [[Rave Echo Cave|Places#rave-echo-cave]].
 
 ## Fab Four
 
@@ -114,7 +126,7 @@ A rude and greedy green dragon that first appeared in
 cat-and-moused with the gang for a little while before getting bored and
 leaving.
 
-Current status: unknown
+Current status: Shacked up in [[Thunder Tree|Places#thunder-tree]]?
 
 ## Grunk
 
@@ -205,10 +217,10 @@ Current status: last seen approaching Barthen's Provisions
 
 A sentient blade possibly possessed by the vengeful spirit of Aldif Chesendar.
 
-Currently fused to Hiro's hand and demanding blood.
-
 Discovered and given to Hiro during [[the battle|08-intervention#one-eyed-freaks]] 
 with the [[one eyed freaks|minor-characters-and-npcs#one-eyed-freaks]].
+
+Started out super thirsty for orc blood and fused to Hiro's hand.
 
 ## Thatso Raven the Owl
 
@@ -230,5 +242,11 @@ Yarno Albreck was a member of the Lord's Alliance, sent to Phandelin as a sort
 of peace keeper. Presumed dead, he adopted the identity of Glass Staff and
 seized control of the Redbrand.
 
-A fairly powerful wizard and alchemist. Knows necromaney. Ducky is totally a
+A fairly powerful wizard and alchemist. Knows necromancy. Ducky is totally a
 fangirl.
+
+## Zhentarim
+
+A powerful
+[secret society](https://dnd.wizards.com/dungeons-and-dragons/story/faction/zhentarim)
+and network of spies of which Dug is a member.

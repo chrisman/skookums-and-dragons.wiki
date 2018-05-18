@@ -7,6 +7,10 @@ These are the people in your adventurers group and ostensibly your friends.
 * [[Dug]]
 * [[Fisty McKnuckles|Fisty]]
 * [[Hiro Protagonist|Hiro]]
-* [[Mayonez the Slav|Mayonez]]
 * [[Pankas the Entertainer|Pankas]]
 * [[Tumutch Dijon|Tumutch]]
+
+## Recurring Characters and Guest Appearances
+
+* [[Mayonez the Slav|Mayonez]]
+* [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]] as played by Enrique in Episode 10

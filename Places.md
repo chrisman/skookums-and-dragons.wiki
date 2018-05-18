@@ -34,6 +34,10 @@ A cave in the woods full of goblins. The gang rescued
 
 That's where we started our quest.
 
+## Old Owl Well
+
+A place northeast of Phandelin currently run afoul with dark necromancy.
+
 ## Phandelin
 
 aka Friendulin aka Mandolin
@@ -87,3 +91,10 @@ A respectable establishment in Phandelin. The Gang spent the night there in ep06
 North of Phandelin.
 
 Home of the [[Dendrar family|minor-characters-and-npcs#dendrar]]. There's a big amulet hidden there that was promised to us by Myrna Dendrar.
+
+Apparently the [[Green Dragon|minor-characters-and-npcs#green-dragon]] is
+hanging out there?
+
+## Wyvern Tor
+
+A cave/outpost held by a marauding band of orcs.

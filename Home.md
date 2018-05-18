@@ -29,6 +29,7 @@
 * [[Episode 7 - Cellar Door|07-cellar-door]]
 * [[Episode 8 - Intervention|08-intervention]]
 * [[Episode 9 - Break on Through|09-break-on-through]]
+* [[Episode 10 - Haggling Simulator|10-haggling-simulator]]
 
 ## People
 

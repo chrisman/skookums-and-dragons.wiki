@@ -15,9 +15,24 @@ just end up confused and/or weirded out.
 
 Dug "Doorbane" Hammerhound has a thing for doors.
 
-Contrary to rumor, he doesn't just smash doors. In fact, he is as much of a Door Whisperer as he is the Doorbane, employing a variety of ways to interact with doors including touching (feeling for heat and drafts), listening, and whispering through keyholes.
+Contrary to rumor, he doesn't just smash doors. In fact, he is as much of a Door
+Whisperer as he is the Doorbane, employing a variety of ways to interact with
+doors including touching (feeling for heat and drafts), listening, and
+whispering through keyholes.
 
 Though, the number of doors he has hammered to pieces is ultimately unknowable.
+
+## Mask of Many Faces
+
+Struck with inspiration by Fisty's magical _Mask of Many Faces_, Buldrick decided to
+fashion himself an actual Mask of Many _Faces_. A leathery mask stitched together from
+the numerous faces of his many victims to add to his gruesome visage and which
+he can wear into battle to strike fear into his foes.
+
+Subject of [[The Intervention|08-intervention#intervention]], during which Ducky
+offered/demanded to take over face harvesting from Buldrick so that it could be
+done respectfully and--due to her medical background--hopefully more
+efficiently.
 
 ## Not a real dragon
 

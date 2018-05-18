@@ -11,6 +11,14 @@
   Gundren Rockseeker and Sildar Hallwinter slain and stretched across the path.
   A group of Goblins, Bugbears, and Wolves ambushed the group, and you managed
   to defeat them and Charm the remaining Goblin.
+* Party
+    * 🤹‍♂️ Buldrick, Eladrin Swashbuckler
+    * 😈 Fisty, Tiefling Tome Pact Warlock
+    * 🦎 Mayonez, Lizardfolk Drunken Master
+    * 🐲 Hiro, Dragonborn Samurai
+    * 🦆 Ducky, Gnome Wizard
+    * 🛡 Tumutch, Human Paladin of the Silver Flame
+    * 🛠 Dug, Dwarf Forge Cleric.
 
 ## Preface
 

@@ -4,6 +4,13 @@
 
 * Date: 2018.03.06
 * Present: Alex, Corey, Drey, Ryan, Chris O., Chris B.
+* Party
+    * 🤹‍♂️ Buldrick, Eladrin Swashbuckler
+    * 😈 Fisty, Tiefling Tome Pact Warlock
+    * 🐲 Hiro, Dragonborn Samurai
+    * 🦆 Ducky, Gnome Wizard
+    * 🛡 Tumutch, Human Paladin of the Silver Flame
+    * 🛠 Dug, Dwarf Forge Cleric.
 
 ## Recap
 
