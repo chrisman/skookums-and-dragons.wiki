@@ -77,7 +77,7 @@ And everybody levels up! 🎉🎉
 Tons of non-combat encounters follow.
 
 * We meet Derin Andermathy, the tree farmer, who asks the team to clear out the
-  foul necromancy near [[Old Owl Well|Places#old-owl-well]].
+  foul necroman-("WE'LL KILL IT" -Tumutch)-cy near [[Old Owl Well|Places#old-owl-well]].
 
 * Pankas disguises Droop as a darling little school boy.
 
@@ -85,7 +85,7 @@ Tons of non-combat encounters follow.
   [[knowing his reputation|cliches#doorbane]], opens of its own accord. Inside,
   Dug haggle talks his way into getting a large diamond for Ducky (for free, for
   clearing out the Redbrand) and is then--unbeknownst to the others--recruited
-  into the [[zhentarim|minor-characters-and-npcs#zhentarim]].
+  into the [[Zhentarim|minor-characters-and-npcs#zhentarim]].
 
   They also buy a hooded lantern and oil, and a grappling hook.
 
