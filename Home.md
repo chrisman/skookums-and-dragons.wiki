@@ -16,7 +16,7 @@
 
 ---
 
-## Recaps
+## Episode Recaps
 
 * [[Prologue A - Carnies and Candles|00-A-carnies-and-candles]]
 * [[Prologue B - Forests and Fires|00-B-forests-and-fires]]
@@ -38,7 +38,7 @@
 
 ## Places
 
-* [[places]]
+* [[Places]]
 
 ## Team Tactics
 

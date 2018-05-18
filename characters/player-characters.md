@@ -4,7 +4,7 @@ These are the people in your adventurers group and ostensibly your friends.
 
 * [[Buldrick]]
 * [[Ducky]]
-* [[Dug]]
+* [[Dug Hammerhound|Dug]]
 * [[Fisty McKnuckles|Fisty]]
 * [[Hiro Protagonist|Hiro]]
 * [[Pankas the Entertainer|Pankas]]
