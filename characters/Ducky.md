@@ -1,4 +1,8 @@
-# Waywocket "Ducky" Timbers
+# Ducky
+
+> All my friends call me Ducky!
+
+-Ducky
 
 * <https://www.dndbeyond.com/profile/actualcannibalchrisbrown/characters/1769708>
 * [[character sheet|/files/ducky.pdf]]
@@ -20,54 +24,61 @@ sleeve of her coat, curls up and around, encircling the entire length of her
 arm before terminating in a thin tendril of a tail which curls around her left
 collarbone. The huge snake is a [symbol of
 healing](https://en.wikipedia.org/wiki/Rod_of_Asclepius) that she got early on
-during her days as a student at The Hospital.
+during her days as a student at [insert learning institution here].
 
 ## Backstory
 
-Waywocket "Ducky" Timbers used to be a gifted surgeon.
+<details>
 
-Medicine was a family practice. Waywocket's mother, Ellis, was a renowned
-healer and Waywocket idolized her, and was inspired to follow her footsteps.
+<summary>click to expand</summary>
+
+Ducky used to be a gifted surgeon.
+
+Medicine was a family practice. Ducky's mother, Ellis Timbers, was a renowned
+healer and Ducky idolized her, inspired to follow in her footsteps.
 
 So she studied medicine and honed her craft, and conducted lengthy research at
-The Hospital.
+[insert learning institution here].
 
 Her lifelong hobby to tinker and build clockwork items--a natural inclination
-for any gnome--made her surgical maneuvers all the more precise, and her
-finesse with a scalpel made her more skilled at tinkering and clockwork.
+for any gnome--made her surgical maneuvers all the more precise. And her
+finesse with a scalpel in turn made her more skilled at tinkering and clockwork.
 
 Be it medicine or tinkering, she likes fixing and mending things.
 
-While Waywocket was away studying, Ellis fell ill, quickly worsened By the time
-Waywocket found out her mother was ill and made arrangements to go to her, it
+While Ducky was away studying, Ellis fell ill, and quickly worsened. By the time
+Ducky found out her mother was ill and made arrangements to go to her, it
 was too late. Ellis was dead by the time she reached her family barrow. She had
-succumbed to what should have been a curable illness.
+succumbed to what should have been a curable illness. A senseless, needless death.
 
-It was then that Waywocket began to question the utility of medicine and
+It was then that Ducky began to question the utility of medicine and
 healing if it couldn't be relied on to be effective all the time. Of what use
 is medicine if it can simply fail? How is that better than betting on the toss
 of the dice? No, if even one of the greatest healers of her age can succumb and
 fall to illness, then medicine is ultimately no more dependable or reliable
-than the whims of fate.
+than the whims of fate. She railed against the sheer randomness of it all.
 
-Seeking a deeper source truth, Waywocket became increasingly enthralled with
-the fine, permeable line between life and death. She'd seen it before at The
-Hospital: patients beating the odds to make an improbably recovery. Stable
-patients suddenly passing into death. And even those assumed dead suddenly
-taking a breath. Studying that balance of life and death, she convinced herself
-she could eliminate it.
+Seeking a deeper source truth, Ducky became increasingly enthralled with
+the fine and permeable line between life and death. She'd seen it before at
+[insert learning institution here] - patients beating the odds to make an
+improbably recovery. Stable
+patients suddenly passing into death. Those assumed dead suddenly
+taking a breath. So often--seemingly so easily--the line between life and death
+has been crossed as she watched. Studying that balance of life and death, she
+convinced herself she could master it, and in doing so, eliminate it.
 
-She started studying life energies and reanimation. She started spending more
-time in the morgues and crypts and in the cadaver labs at The Hospital.
+She started studying life energies. She started studying reanimation. She
+started spending more time in the morgues and crypts and in the cadaver labs at
+[insert learning institution here].
 
 When her closest friends found out, they tried to keep her experiments hidden
-from the faculty and the board, and desperately tried to steer her from the
+from the faculty and the board, and they desperately tried to steer her from the
 path she had chosen. Unable or unwilling to listen, she insisted on the virtue
 of her work--eliminating death itself!--and persisted undaunted.
 
 Inevitably, rumors of her obsession circulated and evidence of her experiments
-was uncovered. Called before The Hospital board, she was disciplined and
-ultimately dismissed, a talented but discredited surgeon.
+was uncovered. Called before [insert learning institution here] board, she was
+disciplined and ultimately dismissed, a talented but discredited surgeon.
 
 But still she continues her research into the manipulation of life energies and
 the reanimation of tissue, driven by her vision of a deathless utopia and
@@ -77,6 +88,8 @@ skeletons she needs in order to do her work.
 
 And so when the opportunity to join up with the Steel Reserve adventurers group
 presents itself, she enlists with zero hesitation.
+
+</details>
 
 ## Personality Characteristics
 
@@ -119,10 +132,10 @@ presents itself, she enlists with zero hesitation.
   comfortable in a gnome barrow, among the bookshelves in a library.
 
 * __Drinker:__
-  Her fellow students at The Hospital started calling her Stumbleduck, a common
-  Gnomish nickname referencing her--and most gnomes'--great fondness for ales
-  and spirits. This nickname was eventually further shortened to Ducky, which
-  she still insists her friends call her.
+  Her fellow students at [insert learning institution here] started calling her
+  Stumbleduck, a common Gnomish nickname referencing her--and most
+  gnomes'--great fondness for ales and spirits. This nickname was eventually
+  further shortened to Ducky, which she still insists her friends call her.
 
 ## Alignment
 
@@ -134,18 +147,16 @@ Ducky is chaotic good.
 
 * __Chaotic__ (anti-lawful): She's disdainful of arbitrary power. Doesn't think
   there should be hierarchies, classes, or castes. Doesn't think much of the
-  authority of something as random as a royal bloodline. Thinks people are
+  authority of something as random as a royal bloodline. Doesn't think any one
+  person or group should have too much power. Thinks people are
   better off left to their own. Bit of an anarchist. Would rather liberate an
   oppressed people than allow them continue to be exploited by an overlord.
   Possibly this world view was shaped by the rigid and unfair taboos and
-  societal rules of that lead to her expulsion from The Hospital.
+  societal rules of that lead to her expulsion from [insert learning institution here].
 
 ## Ducky's Wand
 
-* Cedar wood
-* Unicorn hair core
-* 13.5 inches long
-* Reasonably Supple flexibility 
+It looks like a scalpel.
 
 ## Ducky's Spellbook
 
@@ -153,28 +164,3 @@ A doctor's clipboard with prepared spells clipped to the board, and it has one
 of those little metal file boxes on the backside of the clipboard to hold files
 and other spells that haven't been prepared yet, in addition to cantrips and
 rituals that she knows pretty well but may need to refer to from time to time.
-
-<details>
-  <summary>It currently contains the following spells. (Expand for spoilers)</summary>
-
-| Level   | Title                         | Prepared | Ritual   | Concentration   |
-| ------: | -------                       | :------: | :------: | :-------------: |
-| 0       | Mending                       |          |          |                 |
-| 0       | Prestidigitation              |          |          |                 |
-| 0       | Toll the Dead                 |          |          |                 |
-| 1       | Detect Magic                  |          | ✅       | ✅              |
-| 1       | Disguise Self                 |          |          |                 |
-| 1       | False Life                    |   ✅     |          |                 |
-| 1       | Find Familiar                 |          | ✅       |                 |
-| 1       | Floating Disk                 |          | ✅       |                 |
-| 1       | Mage Armor                    |    ✅    |          |                 |
-| 1       | Magic Missile                 |    ✅    |          |                 |
-| 1       | Protection From Good and Evil |          |          | ✅              |
-| 1       | Ray of Sickness               |    ✅    |          |                 |
-| 1       | Shield                        |    ✅    |          |                 |
-| 2       | Gentle Repose                 |          | ✅       |                 |
-| 2       | Ray of Enfeeblement           |    ✅    |          | ✅              |
-
-
-</details>
-
