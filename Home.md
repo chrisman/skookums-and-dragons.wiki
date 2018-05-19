@@ -1,5 +1,6 @@
 # 🐉 Welcome to the skookums-and-dragons wiki!
 
+* Current Team: Steel Reserve
 * Current campaign: [Lost Mine of Phandelver][campaign]
 * Party [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
 
@@ -7,7 +8,7 @@
 
 ## Project Management
 
-Keep track of your goals by [submitting a ticket](https://github.com/chrisman/skookums-and-dragons/issues/new). Track its progress on our [project board](https://github.com/chrisman/skookums-and-dragons/projects/1).
+Keep track of your goals by [submitting a ticket](https://github.com/chrisman/skookums-and-dragons/issues/new). Track progress on our [project board](https://github.com/chrisman/skookums-and-dragons/projects/1).
 
 ## Episode Recaps
 
