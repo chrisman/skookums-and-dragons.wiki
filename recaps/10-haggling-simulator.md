@@ -82,7 +82,7 @@ Tons of non-combat encounters follow.
 * Pankas disguises Droop as a darling little school boy.
 
 * At the Mining Company, Dug glares at the front door and it,
-  [[knowing his reputation|cliches#doorbane]], opens of its own accord. Inside,
+  [[knowing his reputation|cliches#doorbane]], opens of its own accord. (`Dug: 4/Doors: 1`) Inside,
   Dug haggle talks his way into getting a large diamond for Ducky (for free, for
   clearing out the Redbrand) and is then--unbeknownst to the others--recruited
   into the [[Zhentarim|minor-characters-and-npcs#zhentarim]].
