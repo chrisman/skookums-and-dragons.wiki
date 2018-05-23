@@ -200,3 +200,5 @@ Treasury totals are as follows:
 >   necromancy at play. It will be tricky though with Tumutch around. I'll have to
 >   think about how best to manage him in this situation so he doesn't interfere
 >   with my studies. 🤔 Poor, sweet, delicate Tumutch.
+>
+> * Where has Fisty been all day?
