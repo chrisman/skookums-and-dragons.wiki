@@ -25,10 +25,17 @@
 
 ## Recap
 
-0. Interrogation
-1. Tidy Up
-2. Haggling Simulator
-3. Thirst Quenching
+__tl;dr:__ Everybody rests and levels up. Find a goblin who tells us he can help
+us find Rave Echo Cave and the Black Spider. We go shopping and get some gear.
+Collect some side quests. Dug joins a gang. We go kill some orcs and Talon lets
+go of Hiro.
+
+Contents:
+
+1. Interrogation
+2. Tidy Up
+3. Haggling Simulator
+4. Thirst Quenching
 
 ### Interrogation
 
@@ -41,12 +48,14 @@ of combat wakes up. Dug attempts to grapple the goblin, but it proves pretty
 nimble and dodgy, and Dug misses.
 
 The group attempts to intimidate the hobgoblin, pressing for the location of the
-Black Spider and/or [[Rave Echo Cave|Places#rave-echo-cave]]: Yarno sits down in
+[[Black Spider|minor-characters-and-npcs#black-spider]] and/or [[Rave Echo Cave|Places#rave-echo-cave]]: Yarno sits down in
 front of the hobgoblin and peers deeply into its soul, while Ducky punches the
 air near its face.
 
-The interrogation is ineffective because 1) those aren't good ways to intimidate
-an hobgoblin, and 2) the hobgoblin didn't know anything.
+The interrogation is ineffective because--
+1. those aren't good ways to intimidate
+an hobgoblin, and
+2. the hobgoblin didn't know anything.
 
 But at this point, Droop, the frail goblin, pipes up, "I know where it is!" much
 to the surprise of everyone there.
