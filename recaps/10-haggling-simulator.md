@@ -162,3 +162,41 @@ Treasury totals are as follows:
 * 546 Silver
 * 3 Garnets
 * 3 Malachite
+
+## Ducky's Adventure Journal
+
+> Oh. My. Gosh. Yarno is _so cool!_ When we found those orcs by the caves near
+> Wyvern Tor, and he friggin annihilated them with that fireball? 🔥
+> 
+> I almost fainted.
+> 
+> I've already learned so much from him. I can't wait to try out the new spell he
+> taught me. I tried it today to hold the big orc when it tried to attack Hiro,
+> but I didn't quite get it right. I hope we'll be able to start talking about
+> reanimation soon. 🧟‍♀️🧟‍♂️
+> 
+> Speaking of Hiro, he finally got Talon to release him after killing a few orcs! 
+> I think this supports my hypothesis that the blade might be imbued with an
+> essence of Chesendar himself, a portion of him that has yet to stop battling the
+> orcs during the siege of Phandelin. Now that it has released Hiro, perhaps he
+> will allow me to study it. I wonder if ❤️Yarno❤️ might have some insight into it.
+> It was stashed in his hidey-hole after all. I wonder if the Chesendar Spirit, or
+> whatever it is, can communicate anything other than its bloodlust. I wonder how
+> aware it is, if it realizes any time has passed..
+> 
+> I feel like I've really learned a lot and progressed in my studies recently!
+> I've managed to copy a total of four new charts into my files just
+> recently. I even managed to obtain a medium sized diamond necessary for one of
+> the spells thanks to Dug! That was very selfless of him. 💎
+> 
+> Other notes:
+> 
+> * I do _not_ like that Town Master! 😡 He is a nasty piece of work who seems to
+>   just enjoy being in charge and flaunting his authority. Whatever little
+>   authority he has. He can stand to be knocked down a few pegs.
+> 
+> * If we honor the requests of the tree farmer, we might be heading to the old
+>   owl well soon. Which bodes well for me and my studies if there is indeed
+>   necromancy at play. It will be tricky though with Tumutch around. I'll have to
+>   think about how best to manage him in this situation so he doesn't interfere
+>   with my studies. 🤔 Poor, sweet, delicate Tumutch.
