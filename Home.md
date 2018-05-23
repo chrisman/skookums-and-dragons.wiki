@@ -1,6 +1,6 @@
 # 🐉 Welcome to the skookums-and-dragons wiki!
 
-* Current Team: Steel Reserve
+* Current Team: [[Steel Reserve]]
 * Current campaign: [Lost Mine of Phandelver][campaign]
 * Party [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
 
