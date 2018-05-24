@@ -25,9 +25,9 @@
 
 ## Recap
 
-__tl;dr:__ Everybody rests and levels up. Find a goblin who tells us he can help
-us find Rave Echo Cave and the Black Spider. We go shopping and get some gear.
-Collect some side quests. Dug joins a gang. We go kill some orcs and Talon lets
+__tl;dr:__ Everybody rests and levels up. Find a goblin named Droop who tells us he can help
+us find Rave Echo Cave and the Black Spider, so he joins our team. We go shopping and get some gear.
+Collect some side quests. Dug joins a gang and nobody knows it. We go kill some orcs and Talon lets
 go of Hiro.
 
 Contents:
