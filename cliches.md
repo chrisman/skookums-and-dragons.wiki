@@ -2,7 +2,7 @@ A collection of running gags and recurring themes.
 
 ## Ball Bearings
 
-Buldrick has a preoccupation with sexually assaulting prisoners, strangers,
+[[Buldrick]] has a preoccupation with sexually assaulting prisoners, strangers,
 anybody really with his collection of ball bearings. 
 
 He's never actually done this, and his intent to do so is rarely
@@ -13,7 +13,7 @@ just end up confused and/or weirded out.
 
 ## Doorbane
 
-Dug "Doorbane" Hammerhound has a thing for doors.
+[[Dug "Doorbane" Hammerhound|Dug]] has a thing for doors.
 
 Contrary to rumor, he doesn't just smash doors. In fact, he is as much of a Door
 Whisperer as he is the Doorbane, employing a variety of ways to interact with
@@ -26,12 +26,12 @@ He has recently demonstrated the ability to simply [intimidate doors into openin
 
 ## Mask of Many Faces
 
-Struck with inspiration by Fisty's magical _Mask of Many Faces_, Buldrick decided to
+Struck with inspiration by [[Fisty's|Fisty]] magical _Mask of Many Faces_, [[Buldrick]] decided to
 fashion himself an actual Mask of Many _Faces_. A leathery mask stitched together from
 the numerous faces of his many victims to add to his gruesome visage and which
 he can wear into battle to strike fear into his foes.
 
-Subject of [[The Intervention|08-intervention#intervention]], during which Ducky
+Subject of [[The Intervention|08-intervention#intervention]], during which [[Ducky]]
 offered/demanded to take over face harvesting from Buldrick so that it could be
 done respectfully and--due to her medical background--hopefully more
 efficiently.
