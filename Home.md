@@ -27,7 +27,7 @@ Keep track of your goals by [submitting a ticket](https://github.com/chrisman/sk
 
 ## People
 
-* [[Player Characters|player-characters]]
+* [[Player Characters|steel-reserve]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
 
 ## Places
