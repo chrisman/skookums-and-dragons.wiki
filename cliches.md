@@ -38,7 +38,7 @@ efficiently.
 
 ## Not a real dragon
 
-Hiro insists that he's an actual dragon and should be worshipped as such.
+[[Hiro]] insists that he's an actual dragon and should be worshipped as such.
 
 This usually results in dismissal or mockey, to which Hiro either takes
 offense, or which he completely ignores.
