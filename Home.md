@@ -8,7 +8,8 @@
 
 ## Project Management
 
-Keep track of your goals by [submitting a ticket](https://github.com/chrisman/skookums-and-dragons/issues/new). Track progress on our [project board](https://github.com/chrisman/skookums-and-dragons/projects/1).
+* Keep track of your goals by [submitting a ticket](https://github.com/chrisman/skookums-and-dragons/issues/new). 
+* Track progress on our [project board](https://github.com/chrisman/skookums-and-dragons/projects/1).
 
 ## Episode Recaps
 
