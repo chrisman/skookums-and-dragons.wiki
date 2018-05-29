@@ -1,0 +1,13 @@
+# Other Worlds
+
+> Go then, there are other worlds than these.
+
+-Jake Chambers, _The Gunslinger_
+
+Sometimes adventures happen in other worlds. They may or may not be connected to
+the "Keystone World" of [[Steel Reserve]].
+
+## Shadowrun
+
+* [[S01E01 - Food Fight|shadowrun-s01e01]]: Sledge and Hardpoint are involved in
+  a shootout at the Stuffer Shack

@@ -3,6 +3,7 @@
 * Current Team: [[Steel Reserve]]
 * Current campaign: [Lost Mine of Phandelver][campaign]
 * Party [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
+* [[Other Worlds]]: Other games/campaigns and one-shots
 
 [campaign]: https://ddb.ac/campaigns/join/874313579322916
 
