@@ -44,7 +44,7 @@ because he offered it up freely.
 ## Bolo
 
 A member and some kind of leader of the gang of [[Ghillie Kobolds|minor-characters-and-npcs#ghillie-kobolds]]. Has some kind
-of flaming hand magic. [[Entered into an agreement|05-Dragons%3F-Dragons!#whisper-in-the-trees]] with Hiro, who promised to
+of flaming hand magic. [[Entered into an agreement|05-Dragons?-Dragons!#whisper-in-the-trees]] with Hiro, who promised to
 deliver a dragon to him.
 
 Current status: unknown
@@ -100,7 +100,7 @@ Current status: the DM won't let us keep them 😞
 
 A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a
 green dragon that has been seen around Phandalin. They really roughed up Hiro's
-retainers and were caught [[pillaging The Gang's supplies|05-Dragons%3F-Dragons!#whisper-in-the-trees]] for dragon tribute.
+retainers and were caught [[pillaging The Gang's supplies|05-Dragons?-Dragons!#whisper-in-the-trees]] for dragon tribute.
 
 ## King Dave Grohl
 
