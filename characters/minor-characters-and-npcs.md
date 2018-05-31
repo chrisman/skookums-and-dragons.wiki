@@ -53,7 +53,7 @@ Current status: unknown
 
 A large and powerful merchant guild in [[Phandelin|Places#phandelin]]. Crates bearing Costco's blue
 lion emblem were found in [[Klarg's|minor-characters-and-npcs#commander-klarg]] caves. An attempt was made to return several
-of the crates to Costco in Phandelin, but most were [[lost in a skirmish|05-Dragons%3F-Dragons!#dragons-dragons]] with a
+of the crates to Costco in Phandelin, but most were [[lost in a skirmish|05-Dragons?-Dragons!#dragons-dragons]] with a
 [[Green Dragon|minor-characters-and-npcs#green-dragon]].
 
 Was working in secret with [[Dendrar|minor-characters-and-npcs#dendrar]] to overthrow the [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
