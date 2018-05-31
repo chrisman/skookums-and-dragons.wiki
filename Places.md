@@ -63,11 +63,11 @@ Currently run by the [[Red Brand Gang|minor-characters-and-npcs#redbrand-gang]].
 
 ## Rave Echo Cave
 
-A lost cave where the magical forge lies.
+A lost cave where the [[magical forge|Places#special-forge-of-magic-spells]] lies.
 
 It's location has apparently been discovered by the [[Black Spider|minor-characters-and-npcs#black-spider]].
 
-Current status: found
+Current status: supposedly found?
 
 ## Sleeping Giant
 
