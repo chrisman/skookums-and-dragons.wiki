@@ -8,7 +8,7 @@ The Black Hawk. Lord of [[Chesndar Manor|Places#chesendar-manor]]. Died defendin
 [[Phandelin|Places#phandelin]] during the Orcish Invasion.
 
 His longsword, _Talon_, was found beneath the manor in a chest guarded by the
-One Eyed Freaks.
+[[One Eyed Freaks|minor-characters-and-npcs#one-eyed-freaks]].
 
 ## Black Spider 🕷
 
@@ -19,9 +19,9 @@ Has discovered the secret location of the [[Rave Echo Cave|Places#rave-echo-cave
 
 ## Bluebrang Gang/An unnamed band of merry thieves
 
-Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve shared a night of
-revelry and drink. Claimed to be fleeing Phandalin, and more specifically the
-suddenly dark, scary, and homicidal Redbrand.
+Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve 
+[[shared a night of revelry and drink|01-beginnings#visitors]]. Claimed to be fleeing [[Phandelin|Places#phandelin]], and more specifically the
+suddenly dark, scary, and homicidal [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
 
 Unofficial code name: Bluebrand Gang
 
@@ -43,30 +43,30 @@ because he offered it up freely.
 
 ## Bolo
 
-A member and some kind of leader of the gang of Ghillie Kobolds. Has some kind
-of flaming hand magic. Entered into an agreement with Hiro, who promised to
+A member and some kind of leader of the gang of [[Ghillie Kobolds|minor-characters-and-npcs#ghillie-kobolds]]. Has some kind
+of flaming hand magic. [[Entered into an agreement|05-Dragons%3F-Dragons!#whisper-in-the-trees]] with Hiro, who promised to
 deliver a dragon to him.
 
 Current status: unknown
 
 ## Costco
 
-A large and powerful merchant guild in Phandalin. Crates bearing Costco's blue
-lion emblem were found in Klarg's caves. An attempt was made to return several
-of the crates to Costco in Phandalin, but most were lost in a skirmish with a
-Green Dragon.
+A large and powerful merchant guild in [[Phandelin|Places#phandelin]]. Crates bearing Costco's blue
+lion emblem were found in [[Klarg's|minor-characters-and-npcs#commander-klarg]] caves. An attempt was made to return several
+of the crates to Costco in Phandelin, but most were [[lost in a skirmish|05-Dragons%3F-Dragons!#dragons-dragons]] with a
+[[Green Dragon|minor-characters-and-npcs#green-dragon]].
 
-Was working in secret with Dendrar to overthrow the Redbrand.
+Was working in secret with [[Dendrar|minor-characters-and-npcs#dendrar]] to overthrow the [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
 
 ## Cragmaw
 
 Bunch of goblins currently experiencing unusual levels of evil while under the
-leadership of the tyrannical King Dave Grohl.
+leadership of the tyrannical [[King Dave Grohl|minor-characters-and-npcs#king-dave-grohl]].
 
 Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a
 multi-racial clan comprising all three groups?
 
-They have a thing for dire wolves.
+They have a thing for [[dire wolves|minor-characters-and-npcs#fab-four]].
 
 ## Dendrar
 
@@ -74,7 +74,7 @@ The family Dendrar is a powerful merchant family.
 
 Mister Dendrar--along with his wife Myrna and son Nars--was captured by the
 Redbrand for working with Costco to overthrow the gang. Dendrar was killed, but
-Myrna and Nars lived long enough to be rescued and freed by the Reserve.
+Myrna and Nars lived long enough to be [[rescued and freed by the Reserve|09-break-on-through#prisoners]].
 
 Hiro, having just fused with Talon for the first time, attacked Myrna and sliced
 her hand open in an attempt to satisfy the blade's bloodlust.
@@ -100,7 +100,7 @@ Current status: the DM won't let us keep them 😞
 
 A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a
 green dragon that has been seen around Phandalin. They really roughed up Hiro's
-retainers and were caught pillaging The Gang's supplies for dragon tribute.
+retainers and were caught [[pillaging The Gang's supplies|05-Dragons%3F-Dragons!#whisper-in-the-trees]] for dragon tribute.
 
 ## King Dave Grohl
 
@@ -220,7 +220,10 @@ A sentient blade possibly possessed by the vengeful spirit of Aldif Chesendar.
 Discovered and given to Hiro during [[the battle|08-intervention#one-eyed-freaks]] 
 with the [[one eyed freaks|minor-characters-and-npcs#one-eyed-freaks]].
 
-Started out super thirsty for orc blood and fused to Hiro's hand.
+Started out super thirsty for orc blood and fused to Hiro's hand. Predictably unfused with his hand after 
+[[killing a bunch of orcs|10-haggling-simulator#thirst-quenching]] at [[Wyvern Tor|Places#wyvern-tor]].
+
+Current status: _Blooooood_
 
 ## Thatso Raven the Owl
 
