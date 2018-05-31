@@ -25,9 +25,9 @@
 
 ## Recap
 
-__tl;dr:__ Everybody rests and levels up. Find a goblin named Droop who tells us he can help
-us find Rave Echo Cave and the Black Spider, so he joins our team. We go shopping and get some gear.
-Collect some side quests. Dug joins a gang and nobody knows it. We go kill some orcs and Talon lets
+__tl;dr:__ Everybody rests and levels up. Find a goblin named [[Droop|minor-characters-and-npcs#droop]] who tells us he can help
+us find [[Rave Echo Cave|Places#rave-echo-cave]] and the [[Black Spider|minor-characters-and-npcs#black-spider-]], so he joins our team. We go shopping and get some gear.
+Collect some side quests. Dug joins a [[gang|minor-characters-and-npcs#zhentarim]] and nobody knows it. We go [[kill some orcs|Places#wyvern-tor]] and [[Talon|minor-characters-and-npcs#talon]] finally lets
 go of Hiro.
 
 Contents:
