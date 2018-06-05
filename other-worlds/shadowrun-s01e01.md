@@ -1,4 +1,4 @@
-# Food Fighters
+# Foo(d) Fighters
 
 Hardpoint, a rigger, and Sledge, street samurai, convene--independently of each
 other--at the inappropriately busy for the hour (3am) Stuffer Shack for a late night snack.
