@@ -9,5 +9,5 @@ the "Keystone World" of [[Steel Reserve]].
 
 ## Shadowrun
 
-* [[S01E01 - Food Fight|shadowrun-s01e01]]: Sledge and Hardpoint are involved in
+* [[S01E01 - Foo(d) Fighters|shadowrun-s01e01]]: Sledge and Hardpoint are involved in
   a shootout at the Stuffer Shack
