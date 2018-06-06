@@ -26,6 +26,7 @@
 * [[Episode 8 - Intervention|08-intervention]]
 * [[Episode 9 - Break on Through|09-break-on-through]]
 * [[Episode 10 - Haggling Simulator|10-haggling-simulator]]
+* [[Episode 11 - Fistful of Fisties|11-fistful-of-fisties]]
 
 ## People
 
