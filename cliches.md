@@ -49,7 +49,7 @@ Tumutch has a thing with necromancy.
 He sees undeath as an unnatural abomination and often makes snap decisions to
 destroy it, or signs of it, when he sees it or hears of it. For example:
 
-1. [[Hurling a javelin into Glass Staff's chest|09-break-on-through#necromancy!]].
+1. [[Hurling a javelin into Glass Staff's chest|09-break-on-through#necromancy]].
 
 2. [[Accepting a quest|10-haggling-simulator#haggling-simulator]].
 
