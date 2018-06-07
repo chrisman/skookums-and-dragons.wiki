@@ -79,14 +79,28 @@ Myrna and Nars lived long enough to be [[rescued and freed by the Reserve|09-bre
 Hiro, having just fused with Talon for the first time, attacked Myrna and sliced
 her hand open in an attempt to satisfy the blade's bloodlust.
 
+They are both possibly a [[doppelganger.|minor-characters-and-npcs#doppelganger]]
+
+## Doppelganger
+A creature that can change shape.
+
+[[Yarno|minor-characters-and-npcs#yarno-glass-staff-albreck]] apparently had one
+chained up in the Chesendar caves. Allegedly, it took the form of Myrna and Nars
+Dendrar in order to trick the Gang into freeing it.
+
+Later, it possibly took the form of [[Nico and Franko|minor-characters-and-npcs#nico-and-franko]]
+to trick the gang into freeing it again after it was captured by orcs at
+[[Wyvern Tor|Places#wyvern-tor]].
+
 ## Droop
 
-aka Droopy
+aka Droopy aka Best Fisty
 
 Frail, narcoleptic Goblin that the gang befriended in the
 [[Chesendar caves|Places#chesendar-manor]].
 
-Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find [[Rave Echo Cave|Places#rave-echo-cave]].
+Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find
+[[Rave Echo Cave|Places#rave-echo-cave]].
 
 ## Fab Four
 
@@ -182,6 +196,14 @@ his name :(
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
 
 > *His name is Klobert Klobson. His name is Klobert Klobson.*
+
+## Nico and Franko
+Nico, half-orc, and Franko, son of Nico, were captured by the orcs at
+[[Wyvern Tor|Places#wyvern-tor]] and freed by the Gang.
+
+The Gang saw them morph and turn into something ... different as the dipped
+below the horizon. [[Yarno|minor-characters-and-npcs#yarno-glass-staff-albreck]]
+said they might be [[doppelgangers.|minor-characters-and-npcs#doppelganger]]
 
 ## One Eyed Freaks
 

@@ -13,12 +13,13 @@
 
 ## Recap
 
-__tl;dr:__ Hiro climbs a mountain. The gang frees a half-orc and his son from
-cages in the orc caves and they turn out to maybe have been doppelgangers? Fisty
+__tl;dr:__ [[Hiro]] climbs a mountain. The gang frees a half-orc and his son from
+cages in the orc caves and they turn out to maybe have been doppelgangers? [[Fisty]]
 re-appears acting super suspicious, and a bunch of mysterious hand prints are
 burned into nearby trees. The gang collects a reward from the Mayor of Phandelin
-and Ducky accidentally gets a bounty put on Fisty's head. They all take off for
-Cragmaw Castle with Droop leading the way, and are ambushed by a small pack of
+and [[Ducky]] accidentally gets a bounty put on Fisty's head. They all take off for
+Cragmaw Castle with [[Droop|minor-characters-and-npcs#droop]]
+leading the way, and are ambushed by a small pack of
 displacer beasts, which they fight off before making camp for the night. Fisty
 hatches a Murder Pact.
 
@@ -29,7 +30,8 @@ hatches a Murder Pact.
 5. Conspiracy
 
 ### The orc cave
-Hiro stares in awe as Talon releases its grip on him. Cautiously he sheathes the
+Hiro stares in awe as [[Talon|minor-characters-and-npcs#talon]]
+releases its grip on him. Cautiously he sheathes the
 sword and unsheathes it, and to his delight it remains nothing more than a
 sword. He says he most retreat and meditate on the meaning of this, and he turns
 and walks right up to the side of the mountain and starts to scale it, climbing
@@ -42,17 +44,17 @@ The group watches him slowly climb straight up the side of the mountain,
 ignoring the footpath winding its way up around the mountain to the top.
 
 They shrug and cautiously explore the orc cave. Inside the cave are the orcs'
-prisoners: Nico and Franko, a half-orc carpenter and his child, both imprisoned
-in a cage; and a large treasure chest.
+prisoners: [[Nico and Franko|minor-characters-and-npcs#nico-and-franko]],
+a half-orc carpenter and his child, both imprisoned in a cage; and a large treasure chest.
 
 They tell how they were ambushed by the orcs, their cart and supplies smashed,
 and his orc wife killed. Nico himself had just recently been tortured by the
 orcs. They beg to be released and say that the big orc held the key to the cell.
 
-Ducky rushes outside, searches the body, and finds a large key and small silver
+[[Ducky]] rushes outside, searches the body, and finds a large key and small silver
 key on big orc.
 
-Ducky opens the cell, freeing the prisoners. She tosses the smaller key to Dug
+Ducky opens the cell, freeing the prisoners. She tosses the smaller key to [[Dug]]
 and tells him to open the chest, which he does easily because it wasn't even
 locked. Inside were a whole bunch of coins and two potions.
 
@@ -60,11 +62,12 @@ Ducky expertly examines the potions and determines that the dark brown one is
 cologne, and the bright yellow one is perfume.
 
 > **CB's note:** in retrospect, it
-probably would have been a really good idea to let Glass Staff, the *actual
-alchemist* take a look at them. But oh well.
+probably would have been a really good idea to let
+[[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]],
+the *actual alchemist* take a look at them. But oh well.
 
-Exit the cave. Collect heads for ransom. Ducky collects some faces without
-realizing the company surrounding her. Glass Staff looks on in shock and
+Exit the cave. Collect heads for ransom. Ducky [[collects some faces|cliches#mask-of-many-faces]]
+without realizing the company surrounding her. Glass Staff looks on in shock and
 disgust. Ducky blushes.
 
 Nico and Franko say goodbye-o and start walking away from town, cross over the
@@ -72,10 +75,12 @@ crest of the hill, and suddenly morph and twist into an odd shape, the form of
 which can't quite be determined as it recedes over hill and disappears from
 sight.
 
-Yarno says they're probably doppelgangers. Most likely the very same ones he had
-imprisoned below Chesendar Manor.
+Yarno says they're probably [[doppelgangers.|minor-characters-and-npcs#doppelganger]]
+Most likely the very same ones he had
+imprisoned below [[Chesendar Manor|Places#chesendar-manor]].
 
-**Theory:** Myrna and Nars Dendrar were actually this doppelganger. They had
+**Theory:** [[Myrna and Nars Dendrar|minor-characters-and-npcs#dendrar]]
+were actually this doppelganger. They had
 almost the exact same story as Nico and Franko. The doppelganger has been
 captured twice and we have twice released it.
 
@@ -85,6 +90,10 @@ Let's head back to town!
 The shape of a handprint with four extended fingers is burned into in the trunk
 of the trees lining the road. Nobody is quite sure what to make of that, but it
 sure is interesting.
+
+> **Note:** Hiro knows about the
+> [[deal he made with the Kobolds|05-Dragons?-Dragons!#whisper-in-the-trees]],
+> but the rest of the team does not.
 
 Fisty comes crashing out of the bushes and spills into the road. "Hey, guuuuys!"
 He cannot account for any lost time, saying he woke up in the Chesendar caves
@@ -113,7 +122,8 @@ explaining it as simply as he can in layman's terms.
 
 Ducky is in a silent panic.
 
-She sends Thatso to stealthily climb up into Fisty's pocket and do a
+She sends [[Thatso|minor-characters-and-npcs#thatso-raven-the-owl]]
+to stealthily climb up into Fisty's pocket and do a
 sniff-sniff. Yep, smells like Fisty.
 
 But she's not 100% convinced. She just saw a danged doppelganger after all.
@@ -130,7 +140,7 @@ Droop _Best Fisty_. Old Fisty is somewhat chagrined.
 
 Arrive at town.
 
-Pankas, Tumutch, and Droop stay behind, outside the town walls, and jam out.
+[[Pankas]], Tumutch, and Droop stay behind, outside the town walls, and jam out.
 Everybody else heads in to town.
 
 Fisty disguises himself as a human. Ducky is still pretty sure that Fisty is an
@@ -175,16 +185,18 @@ horns and dancing around obnoxiously.
 
 Fisty is somewhat chagrined.
 
-### Towards the castle The team tries to decide what to do next.
+### Towards the castle
 
-Yarno tells the gang to visit the old alchemy shop in Thunder Tree and gather
-supplies for potions for the fight with Black Spider.
+The team tries to decide what to do next.
 
-They decide to stick to the plan and go to Cragmaw Cave to get the location of
-Echo Cave, hopefully kill Grohl, and hopefully rescue Gundar. And go to Thunder
+Yarno tells the gang to visit the old alchemy shop in [[Thunder Tree|Places#thunder-tree]] and gather
+supplies for potions for the fight with [[Black Spider|minor-characters-and-npcs#black-spider-]].
+
+They decide to stick to the plan and go to [[Cragmaw Castle|Places#cragmaw-castle]] to get the location of
+[[Echo Cave|Places#rave-echo-cave]], hopefully kill [[Grohl|minor-characters-and-npcs#king-dave-grohl]], and hopefully rescue [[Gundren|minor-characters-and-npcs#gundren-rockseeker]]. And go to Thunder
 Tree after.
 
-Yarno decides to stay behind in Phandelin to clean up his lab and tidy up Chesendar Manor.
+Yarno decides to stay behind in [[Phandelin|Places#phandelin]] to clean up his lab and tidy up Chesendar Manor.
 
 **Fisty:** I'll go with you!
 
