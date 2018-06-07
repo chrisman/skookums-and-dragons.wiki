@@ -261,7 +261,7 @@ Staff has got to go. I gotta kill Glass Staff.
 
 **Tumutch:** Um. But..
 
-**Fisty:** Necromancy?
+**Fisty:** Um. Necromancy?
 
 **Tumutch:** [[Okay|cliches#necromancy]].
 
