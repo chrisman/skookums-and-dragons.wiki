@@ -263,7 +263,7 @@ Staff has got to go. I gotta kill Glass Staff.
 
 **Fisty:** Necromancy?
 
-**Tumutch:** Okay.
+**Tumutch:** [[Okay|cliches#necromancy]].
 
 **Fisty:** Sweet, thing is we cannot let Ducky know. She will freak out and mess
 everything up. Cool? Murder pact?

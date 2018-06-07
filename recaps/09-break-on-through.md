@@ -223,7 +223,8 @@ Meanwhile, the rest of the gang--except for Ducky, who is in a trance while
 sharing Thatso's senses--is pilfering through the wizard's laboratory. They find
 among the items a journal belonging to a servant of Lhander, god of dawn and of
 the riding sun. It goes on to describe a holy weapon, the Light Bringer, that
-was forged in the [[Special Forge of Magic Spells|Places#special-forge-of-magic-spells]] as part of the Pact of
+was forged in the [[Special Forge of Magic Spells|Places#special-forge-of-magic-spells]]
+as part of the Pact of
 Phandelver, but which is now lost, presumably somewhere in Rave Echo Cave.
 
 Anyway, Ducky snaps awake and rushes into the lab (What _is_ all of this
@@ -242,7 +243,7 @@ Ducky calls up to him, "Hey! How did you do all that stuff back there with the
 skeletons?" and he's like, "Um. Necromancy?"
 
 Tumutch snaps. He hurls a spear straight toward the wizard while squealing,
-"Necromanceeeeeeeeee!" The spear plunges deep into the wizard's shoulder, and
+"[[Necromanceeeeeeeeee|cliches#necromancy]]!" The spear plunges deep into the wizard's shoulder, and
 then it's on.
 
 He downs an invisibility potion and vanishes. The group fans out to cover all

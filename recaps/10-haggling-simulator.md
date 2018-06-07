@@ -86,7 +86,8 @@ And everybody levels up! 🎉🎉
 Tons of non-combat encounters follow.
 
 * We meet Derin Andermathy, the tree farmer, who asks the team to clear out the
-  foul necroman-("WE'LL KILL IT" -Tumutch)-cy near [[Old Owl Well|Places#old-owl-well]].
+  foul necroman-("[[WE'LL KILL IT|cliches#necromancy]]" -Tumutch)-cy
+  near [[Old Owl Well|Places#old-owl-well]].
 
 * Pankas disguises Droop as a darling little school boy.
 

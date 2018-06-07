@@ -2,6 +2,8 @@ A collection of running gags and recurring themes.
 
 ## Ball Bearings
 
+Buldrick has a thing for ball bearings.
+
 [[Buldrick]] has a preoccupation with sexually assaulting prisoners, strangers,
 anybody really with his collection of ball bearings. 
 
@@ -22,9 +24,13 @@ whispering through keyholes.
 
 Though, the number of doors he has hammered to pieces is ultimately unknowable.
 
-He has recently demonstrated the ability to simply [intimidate doors into opening](https://www.dndbeyond.com/spells/thaumaturgy) on their own.
+He has recently demonstrated the ability to simply
+[intimidate doors into opening](https://www.dndbeyond.com/spells/thaumaturgy)
+on their own.
 
 ## Mask of Many Faces
+
+Buldrick has a thing for faces.
 
 Struck with inspiration by [[Fisty's|Fisty]] magical _Mask of Many Faces_, [[Buldrick]] decided to
 fashion himself an actual Mask of Many _Faces_. A leathery mask stitched together from
@@ -36,9 +42,24 @@ offered/demanded to take over face harvesting from Buldrick so that it could be
 done respectfully and--due to her medical background--hopefully more
 efficiently.
 
+## NECROMANCY
+
+Tumutch has a thing with necromancy.
+
+He sees undeath as an unnatural abomination and often makes snap decisions to
+destroy it, or signs of it, when he sees it or hears of it. For example:
+
+1. [[Hurling a javelin into Glass Staff's chest|09-break-on-through#necromancy!]].
+
+2. [[Accepting a quest|10-haggling-simulator#haggling-simulator]].
+
+3. [[Agreeing to a Murder Pact|11-fistful-of-fisties#conspiracy]].
+
 ## Not a real dragon
 
-[[Hiro]] insists that he's an actual dragon and should be worshipped as such.
+Hiro has a thing for dragons.
+
+[[Hiro]] insists that he's an actual dragon and should be worshiped as such.
 
 This usually results in dismissal or mockey, to which Hiro either takes
 offense, or which he completely ignores.
