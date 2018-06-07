@@ -290,7 +290,9 @@ _the end?_
 >Yes! Our string of wins continues!
 >
 >By dealing with an nearby Orc problem, we efficiently closed out a nice little business deal with the Phandalin Town Master. We were paid a handsome sum on top of the money we encountered while carrying out the task, leaving us considerably wealthier in short order.
+>
 >We did however hit a minor hiccup while settling up which ultimately left some earnings on the table. Although it’s a bit upsetting, we should all view this as a learning opportunity. In the future we should at hold off on the thievery until business dealings are settled.
+>
 >Overall, great work, everyone! As we look ahead, remember: opportunity does not knock, it presents itself when you beat down the door.
 >
 >Your Treasurer,
