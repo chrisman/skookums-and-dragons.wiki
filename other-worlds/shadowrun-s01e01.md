@@ -1,7 +1,7 @@
 # Foo(d) Fighters
 
 Hardpoint, a rigger, and Sledge, street samurai, convene--independently of each
-other--at the inappropriately busy for the hour (3am) Stuffer Shack for a late night snack.
+other--at the inappropriately busy for the hour Stuffer Shack for a late night snack.
 
 Hardpoint grabs a couple soy burgers and heads to the back to warm them up in the microwave arc broiler,
 while Sledge approaches a couple making out in the pet food aisle. Startled, the
