@@ -80,11 +80,34 @@ that they are probably only a couple of hours away.
 > Terribly outmatched and outnumbered, Droop fled, promising to return one day and
 > finish the job and avenge his beloved brother's death.
 
-Dug reads his mysterious letter and immediately begins to lobby for turning back
+Dug inconspicuously reads his mysterious letter. 
+
+<details>
+
+<summary>Spoilers..</summary>
+
+It reads:
+>Agent,
+>
+>There is a group of Dragon Cultists in Thundertree attempting to treat with a dragon.
+>
+>We must interrupt their ritual.
+>
+>You have 2 days to stop them, retrieve their offering, and return it to your contact in Phandalin.
+>
+>- the Zhentarim
+
+The Zhentarim was generous when welcoming him to the organization; surely there will be a nice reward for this task. Therefore, knowing that time is tight, he shifts his priorities a bit. The hunt for Lightbringer will have to wait.
+
+He debates explaining the situation to the group but considers that any disclosure of the Zhentarim could be a risk, especially at his low rank.
+
+</details>
+
+Dug immediately begins to lobby for turning back
 and going to Thundertree.
 
 Despite the fact that doing so would mean literally turning around and going
-back the way they came, and despite giving no good or clear reason for wanting
+back the way they came, and despite giving no good or clear reason beyond "business opportunities" for wanting
 to do so, Dug manages to convince each member the group:
 
 * Fisty: Dug and Fisty exchange vague but meaningful promises of mutual aide.
@@ -177,3 +200,24 @@ book in front of him, shows him her scarred hand, and demands of him, "Red Dot,
 what _is_ this thing?"
 
 _the end?_
+
+## From the Desk of Treasurer Hammerhound
+
+>My compatriots,
+>
+>Even though my decisions may sometimes seem unnatural and erratic, they are rooted in strategy. Although I cannot fully disclose the complexity of ongoing business efforts, be ensured that there is opportunity abound. What I do, I do for the betterment of us all. Your support and good faith are required and appreciated. 
+>
+>Remember, teamwork begins by building trust.
+>
+>Sincerely,
+>
+>Dug Hammerhound
+
+Treasury totals are as follows:
+
+* 987 Gold
+* 677 Electrum
+* 726 Silver
+* 750 Copper
+* 3 Garnets
+* 3 Malachite
