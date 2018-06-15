@@ -90,10 +90,11 @@ A respectable establishment in Phandelin. The Gang spent the night there in ep06
 
 North of Phandelin.
 
-Home of the [[Dendrar family|minor-characters-and-npcs#dendrar]]. There's a big amulet hidden there that was promised to us by Myrna Dendrar.
+Home of the [[Dendrar family|minor-characters-and-npcs#dendrar]].
 
-Apparently the [[Green Dragon|minor-characters-and-npcs#green-dragon]] is
-hanging out there?
+Currently dilapidated, in ruins, and run afoul with necromancy and dark magic.
+
+A young [[green dragon|minor-characters-and-npcs#green-dragon]] has taken up residence in the tower.
 
 ## Wyvern Tor
 
