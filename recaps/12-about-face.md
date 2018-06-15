@@ -96,7 +96,7 @@ It reads:
 >
 >You have 2 days to stop them, retrieve their offering, and return it to your contact in Phandalin.
 >
->- the Zhentarim
+>—the Zhentarim
 
 The Zhentarim was generous when welcoming him to the organization; surely there will be a nice reward for this task. Therefore, knowing that time is tight, he shifts his priorities a bit. The hunt for Lightbringer will have to wait.
 
