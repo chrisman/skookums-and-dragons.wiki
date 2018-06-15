@@ -26,7 +26,7 @@ summons a small horde of undead swampthings.
 Ducky writes a letter in the privacy of her barrow before going to bed.
 
 In the morning, the gang finds the sign of a 
-[[three-fingered hand print|05-Dragons?-Dragons!whisper-in-the-trees]]
+[[three-fingered hand print|05-Dragons?-Dragons!#whisper-in-the-trees]]
 burned
 into the trunks of several nearby trees. Dug supposes they are being followed,
 and that the signs indicate some kind of a countdown. Everybody nods
