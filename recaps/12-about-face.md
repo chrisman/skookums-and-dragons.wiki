@@ -25,14 +25,16 @@ summons a small horde of undead swampthings.
 ### To Cragmaw Castle
 Ducky writes a letter in the privacy of her barrow before going to bed.
 
-In the morning, the gang finds the sign of a three-fingered hand print burned
+In the morning, the gang finds the sign of a 
+[[three-fingered hand print|05-Dragons?-Dragons!whisper-in-the-trees]]
+burned
 into the trunks of several nearby trees. Dug supposes they are being followed,
 and that the signs indicate some kind of a countdown. Everybody nods
 thoughtfully in agreement, shrugs, and continues with whatever they were doing.
 
 Ducky dismisses Thatso the rat and re-summons him as Thatso the Owl!
 
-Droop smears berry juice all over himself so he looks red, and wears his
+[[Droop|minor-characters-and-npcs#droop]] smears berry juice all over himself so he looks red, and wears his
 drum sticks behind his ears so they look like horns, proclaims, "Follow Fisty!"
 and marches up the trail, leading the way to Cragmaw Castle.
 
@@ -50,8 +52,9 @@ Once everybody is within normal earshot of each other, it is revealed that the
 tiefling bard, who looks remarkably like Fisty, is traveling from Neverwinter to
 Waterdeep to escape bit of nasty business involving a gambling debt.
 
-The group nods sympathetically. ("Did you try just murdering everybody and
-burning their bodies near the Town Square? I heard that works pretty well
+The group nods sympathetically. ("Did you try just 
+[[murdering everybody and burning their bodies|06-phandelin-run#rumble-in-the-road]]
+near the Town Square? I heard that works pretty well
 sometimes.")
 
 Tumutch initiates a jam session by playing _remarkably_ well on his pipes, so he
@@ -67,8 +70,9 @@ directions.
 The gang marches on for a while. Droop leads them off the path and onto a much
 smaller hidden footpath. He collapses in exhaustion. The group is beginning to
 doubt that Droop knows the way, and they start to question him. Fisty flies up
-above the tree line and sees that they are in fact approaching the castle and
-that they are probably only a couple of hours away.
+above the tree line and sees that they are in fact approaching the 
+[[castle|Places#cragmaw-castle]]
+and that they are probably only a couple of hours away.
 
 > **Droop's exposition!**
 > 
@@ -81,7 +85,6 @@ that they are probably only a couple of hours away.
 > finish the job and avenge his beloved brother's death.
 
 Dug inconspicuously reads his mysterious letter.
-
 
 <details>
 
@@ -104,8 +107,8 @@ He debates explaining the situation to the group but considers that any disclosu
 
 </details>
 
-He immediately begins to lobby for turning back
-and going to Thundertree.
+He immediately begins to lobby for turning back and going to
+[[Thundertree|Places#thunder-tree]].
 
 Despite the fact that doing so would mean literally turning around and going
 back the way they came, and despite giving no good or clear reason beyond "business opportunities" for wanting
@@ -117,11 +120,12 @@ to do so, Dug manages to convince each member the group:
 
     *Dug:* Necroma-
 
-    *Tumutch:* I'll kill it.
+    *Tumutch:* [[I'll kill it|cliches#necromancy]].
 
-* Droop: literally magicked against his will into agreeing with Dug.
+* Droop: literally magicked against his will into agreeing with Dug despite being so
+  close to fulfilling his oath to avenge his brother's murder.
 
-* Ducky: reminded that her mentor and idol Yarno wanted alchemy supplies from
+* Ducky: reminded that her mentor and idol [[Yarno|minor-characters-and-npcs#yarno-glass-staff-albreck]] wanted alchemy supplies from
   Thundertree. Still can't quite fathom turning around and walking in the
   opposite direction when the castle is _right friggin there_, but concedes.
 
@@ -136,13 +140,15 @@ The two Fistys share a ride on the floating disk and they double back to
 Thundertree.
 
 ### Alchemist Shop
-The gang arrives in Thundertree. The place is a ruin, with crumblings buildings
-and a dilapidated tower which is obviously housing a young green dragon.
+The gang arrives in Thundertree. The place is a ruin, with crumbling buildings
+and a dilapidated tower which is obviously housing a young
+[[green dragon|minor-characters-and-npcs#green-dragon]].
 
 They approach the only building in town that still has all four walls and its
 roof in tact, and stand before a very sturdy and impressive looking door.
 
-Dug does some door stuff, and it opens to reveal Red Dot, who ushers them
+Dug [[does some door stuff|cliches#doorbane]], and it opens to reveal
+[[Red Dot|minor-characters-and-npcs#red-dot]], who ushers them
 inside.
 
 Red Dot is a sort of alcoholic Druidic investigator sent here by his enclave to
@@ -160,6 +166,8 @@ Ducky pretty quickly finds a chest hidden behind a bookshelf. Tumutch pries the
 lock off with his glaive, and inside are some herbs and reagents, an emerald
 necklace, and an obviously evil tome of dark magic.
 
+[This closes #18](https://github.com/chrisman/skookums-and-dragons/issues/18).
+
 They search around for a while and then return to Red Dot's cabin.
 
 ### Terrible Tome
@@ -168,7 +176,7 @@ bit at the sight of the book.
 
 Not wanting to agitate the druid any further, Ducky pulls Dug aside. Once
 they're outside the cabin, Ducky asks Dug for the small key they found on the
-orc in Wyvern Tor.
+orc in [[Wyvern Tor|Places#wyvern-tor]].
 
 The key fits, and as Ducky starts to turn it, overwhelming magic courses through
 the book and through her. The key burns into the palm of her hand and a
