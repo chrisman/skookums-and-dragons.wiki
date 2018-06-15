@@ -227,6 +227,9 @@ out at the Sleeping Giant.
 
 They're all named Brandon.
 
+## Red Dot
+A drunk druid sent by his enclave to cleanse and redeem Thundertree.
+
 ## Sildar Hallwinter
 
 Human buddy of Gundren. Maybe his bodyguard? Possibly _also_ our employer?
