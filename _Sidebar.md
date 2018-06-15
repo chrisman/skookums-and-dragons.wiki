@@ -13,7 +13,7 @@ Recaps
   * [[Episode 9|09-break-on-through]]
   * [[Episode 10|10-haggling-simulator]]
   * [[Episode 11|11-fistful-of-fisties]]
-  * [[Episode 12 - About Face!|12-about-face]]
+  * [[Episode 12|12-about-face]]
 
 Characters
   
