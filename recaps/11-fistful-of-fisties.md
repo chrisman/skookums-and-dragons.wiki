@@ -70,6 +70,8 @@ Exit the cave. Collect heads for ransom. Ducky [[collects some faces|cliches#mas
 without realizing the company surrounding her. Glass Staff looks on in shock and
 disgust. Ducky blushes.
 
+[This closes #20](https://github.com/chrisman/skookums-and-dragons/issues/20).
+
 Nico and Franko say goodbye-o and start walking away from town, cross over the
 crest of the hill, and suddenly morph and twist into an odd shape, the form of
 which can't quite be determined as it recedes over hill and disappears from

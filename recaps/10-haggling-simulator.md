@@ -149,6 +149,8 @@ Hiro lands the killing blow on the last standing orc, the biggest and meanest of
 the bunch. It falls to the ground, and Talon finally fully relaxes and releases
 its grasp on him.
 
+[This closes #23](https://github.com/chrisman/skookums-and-dragons/issues/23).
+
 _the end?_
 
 ## From the Desk of Treasurer Hammerhound

@@ -96,8 +96,14 @@ to trick the gang into freeing it again after it was captured by orcs at
 
 aka Droopy aka Best Fisty
 
+Short for Droopon.
+
+Brother of Groop and son of Poop.
+
 Frail, narcoleptic Goblin that the gang befriended in the
 [[Chesendar caves|Places#chesendar-manor]].
+
+Swore an oath of vengeance to avenge the death of his brother Groop by killing the bugbear who killed him. He already disfigured him and cut out his eye. All he needs to do now is finish the job. With the help of some bigger and stronger allies.
 
 Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find
 [[Rave Echo Cave|Places#rave-echo-cave]].
@@ -220,6 +226,9 @@ They pretty much have the run of Phandelin right now and can be found hanging
 out at the Sleeping Giant.
 
 They're all named Brandon.
+
+## Red Dot
+A drunk druid sent by his enclave to cleanse and redeem Thundertree.
 
 ## Sildar Hallwinter
 
