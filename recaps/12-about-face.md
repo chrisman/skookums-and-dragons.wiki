@@ -5,7 +5,7 @@
 * 2018.06.14
 * Present: Alex, Carlos, Chris B., Corey, Ryan
 * Party:
-    * 😈 Fisty, Tiefling Tome Pact Warlock
+    * 😈 Fisty, Tiefling Fiend Pact Warlock
     * 🦆 Ducky, Gnome Wizard
     * 🛡 Tumutch, Human Vengence Paladin of the Silver Flame
     * 🛠 Dug, Dwarf Forge Cleric

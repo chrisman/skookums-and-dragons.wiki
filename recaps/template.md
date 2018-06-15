@@ -7,7 +7,7 @@
 * Previously: blah
 * Party:
     * 🤹 Buldrick, Eladrin Swashbuckler
-    * 😈 Fisty, Tiefling Tome Pact Warlock
+    * 😈 Fisty, Tiefling Fiend Pact Warlock
     * 🦆 Ducky, Gnome Wizard
     * 🛡 Tumutch, Human Vengence Paladin of the Silver Flame
     * 🛠 Dug, Dwarf Forge Cleric
