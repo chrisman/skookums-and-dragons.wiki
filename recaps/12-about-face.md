@@ -80,7 +80,8 @@ that they are probably only a couple of hours away.
 > Terribly outmatched and outnumbered, Droop fled, promising to return one day and
 > finish the job and avenge his beloved brother's death.
 
-Dug inconspicuously reads his mysterious letter. 
+Dug inconspicuously reads his mysterious letter.
+
 
 <details>
 
