@@ -102,9 +102,7 @@ The Zhentarim was generous when welcoming him to the organization; surely there 
 
 He debates explaining the situation to the group but considers that any disclosure of the Zhentarim could be a risk, especially at his low rank.
 
-</details>
-
-Dug immediately begins to lobby for turning back
+</details>He immediately begins to lobby for turning back
 and going to Thundertree.
 
 Despite the fact that doing so would mean literally turning around and going
