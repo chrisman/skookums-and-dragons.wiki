@@ -27,6 +27,7 @@
 * [[Episode 9 - Break on Through|09-break-on-through]]
 * [[Episode 10 - Haggling Simulator|10-haggling-simulator]]
 * [[Episode 11 - Fistful of Fisties|11-fistful-of-fisties]]
+* [[Episode 12 - About Face!|12-about-face]]
 
 ## People
 
