@@ -77,8 +77,8 @@ and that they are probably only a couple of hours away.
 > **Droop's exposition!**
 > 
 > Droopon and Groopon (brothers, and sons of Poopon) used to live in Cragmaw
-> Castle together until [insert name here], a big ugly Bugbear, killed Groopon for
-> some reason. Enraged, Droop stabbed [insert name here] in the face, disfiguring
+> Castle together until Brute, a big ugly Bugbear, killed Groopon for
+> some reason. Enraged, Droop stabbed Brute in the face, disfiguring
 > him and blinding him in one eye.
 > 
 > Terribly outmatched and outnumbered, Droop fled, promising to return one day and
@@ -101,9 +101,12 @@ It reads:
 >
 >—the Zhentarim
 
-The Zhentarim was generous when welcoming him to the organization; surely there will be a nice reward for this task. Therefore, knowing that time is tight, he shifts his priorities a bit. The hunt for Lightbringer will have to wait.
+The Zhentarim was generous when welcoming him to the organization; surely there
+will be a nice reward for this task. Therefore, knowing that time is tight, he
+shifts his priorities a bit. The hunt for Lightbringer will have to wait.
 
-He debates explaining the situation to the group but considers that any disclosure of the Zhentarim could be a risk, especially at his low rank.
+He debates explaining the situation to the group but considers that any
+disclosure of the Zhentarim could be a risk, especially at his low rank.
 
 </details>
 
@@ -214,7 +217,11 @@ _the end?_
 
 >My compatriots,
 >
->Even though my decisions may sometimes seem unnatural and erratic, they are rooted in strategy. Although I cannot fully disclose the complexity of ongoing business efforts, be ensured that there is opportunity abound. What I do, I do for the betterment of us all. Your support and good faith are required and appreciated. 
+>Even though my decisions may sometimes seem unnatural and erratic, they are
+>rooted in strategy. Although I cannot fully disclose the complexity of ongoing
+>business efforts, be ensured that there is opportunity abound. What I do, I do
+>for the betterment of us all. Your support and good faith are required and
+>appreciated. 
 >
 >Remember, teamwork begins by building trust.
 >
