@@ -1,4 +1,4 @@
-# Episode 13: Tribute
+# Episode 13: Heist
 
 ## Metadata
 
