@@ -14,7 +14,7 @@ Recaps
   * [[Episode 10|10-haggling-simulator]]
   * [[Episode 11|11-fistful-of-fisties]]
   * [[Episode 12|12-about-face]]
-  * [[Episode 13|13-tribute]]
+  * [[Episode 13|13-heist]]
 
 Characters
   

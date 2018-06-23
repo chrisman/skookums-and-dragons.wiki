@@ -141,6 +141,8 @@ caves by themselves, fishing in the stream, doing belly rubs 🐺😍
 
 ## Green Dragon
 
+His name is _Venom Thang._
+
 A rude and greedy green dragon that first appeared in 
 [[Episode 5|05-Dragons?-Dragons!#dragons-dragons]], when it kind of toyed and
 cat-and-moused with the gang for a little while before getting bored and
