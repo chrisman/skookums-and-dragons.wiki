@@ -100,7 +100,7 @@ hand to softly catch and then retrieve the treasure. He turns and walks out and
 everybody's jaws hit the floor.
 
 ### Retreat
-Everybody meets up with Ducky at the bottom of the hill with all the treasure.
+Everybody meets up with Ducky and the treasure at the bottom of the hill.
 Dug suggests that the group return to Phandelin. For business reasons. Ducky
 throws a bit of a fit about secrecy and whatnot, but is convinced to go along.
 
