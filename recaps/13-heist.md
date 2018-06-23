@@ -118,6 +118,6 @@ mind, and asks him to "trust her when the time comes."
 Ducky attaches a letter to Thatso's leg and sends him off to warn Yarno of
 Fisty's treachery.
 
-</details>
+</details><p>
 
 _the end?_
