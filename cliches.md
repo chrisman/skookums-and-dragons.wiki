@@ -86,3 +86,5 @@ There are four of them:
 * Fisty might have left his lying on the ground.
 
 * Buldrick and Tumutch presumably still possess theirs.
+
+* Ducky recovered one from during [[The Heist|13-heist#heist]]
