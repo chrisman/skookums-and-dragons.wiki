@@ -93,11 +93,10 @@ away, trailing all of the loot behind her as she goes.
 
 Pankas knows that all Tumutch really wants from this whole escapade is to
 recover his rat flute. In an amazing feat of heroics and cavalier disregard for
-his own safety, he saunters into the tower and approaches Venom Thang. He spots
-the pipe lodged in between the scales on the dragon's side, casts invisible
+his own safety, he saunters up to the tower and approaches the door of the room containing Venom Thang. He notices the pipes lodged in between the scales on the dragon's side, casts invisible
 servant above the spot so it can snatch the pipe as it falls, and then uses mage
 hand to softly catch and then retrieve the treasure. He turns and walks out and
-everybody's jaws hit the floor.
+everybody's jaws hit the floor. He then pretends to not want to give it back to Tumutch but the Paladin is not interested in playing games. Pankas eventually hands over the magical pipes, but the admiring gleam in Tumutch's eyes seems to have dimmed.
 
 ### Retreat
 Everybody meets up with Ducky and the treasure at the bottom of the hill.
