@@ -86,9 +86,12 @@ Piles of loot are secured atop one of Ducky's floating disks, and they start
 their way up the hill.
 
 ### Heist
-I'm not actually sure exactly how this worked, but basically the Head Cultist
+With the party egging them on, the Head Cultist
 and Bolo start jockeying for the dragon's favor ("No, it is _I_ who am the most
-humble and deserving!") and Ducky just starts to kind of turn around and walk
+humble and deserving!"). As their bickering intensifies, Fisty casts suggestion on
+them both, instructing them to approach the dragon for 8 hours. As they go along with
+the absurd request, Dug gives a little head motion to Ducky, suggesting it's time to head out.
+Ducky casually turns around and walks
 away, trailing all of the loot behind her as she goes.
 
 Pankas knows that all Tumutch really wants from this whole escapade is to
