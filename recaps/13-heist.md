@@ -63,22 +63,29 @@ The gang merrily trots along to the barracks that the cultists have taken over.
 Red Dot, true to form, stays behind to do not much of anything.
 
 ### Tribute
-Before the barracks, the gang discusses wether or not they will try to work things out with these cultists in a peaceful way. It is decided that an attempt will be made to resolve this blight via discourse, but if push came to shove, they would do some pushing and shoving... with their weapons.
+Before the barracks, the gang discusses wether or not they will try to work
+things out with these cultists in a peaceful way. It is decided that an attempt
+will be made to resolve this blight via discourse, but if push came to shove,
+they would do some pushing and shoving... with their weapons.
 
-Dug decides to sneak around and scope out the barracks, but Tumutch, full of purpose and a fresh plan, knocks on the door and requests an audience with the
-Head Cultists. For business purposes. Some death threats are made. This isn't very productive.
+Dug decides to sneak around and scope out the barracks, but Tumutch, full of
+purpose and a fresh plan, knocks on the door and requests an audience with the
+Head Cultists. For business purposes. Some death threats are made. This isn't
+very productive.
 
 Tumutch has a prolonged philosophical discourse with the cultists through the
 closed door. "What _is_ a soul, really?" "Are plants alive?" 
 
-Eventually Dug give up on his stealth mission, and the group somehow convinces the Head Cultist to come out (with a
-couple of guards) and talk to them. Despite more death threats from Tumutch, they ultimately offer to combine their
+Eventually Dug give up on his stealth mission, and the group somehow convinces
+the Head Cultist to come out (with a couple of guards) and talk to them.
+Despite more death threats from Tumutch, they ultimately offer to combine their
 tributes to the dragon and go together to make an offering.
 
 Suddenly, [[kobolds|minor-characters-and-npcs#ghillie-kobolds]] erupt from their
 hiding spaces among the trees and declare themselves the _true_ followers of the
 dragon. Much confusion ensues as the kobolds demand delivery on a promise that
-none present are aware of. Holding to the afore mentioned plan, Tumutch threatens some lives.
+none present are aware of. Holding to the afore mentioned plan, Tumutch
+threatens some lives.
 
 Finally, all three groups--the cultists, the kobolds, and the Reserve--agree to
 the original plan, despite great hesitation on behalf of the cultists at
@@ -88,21 +95,24 @@ Piles of loot are secured atop one of Ducky's floating disks, and they start
 their way up the hill.
 
 ### Heist
-With the party egging them on, the Head Cultist
-and Bolo start jockeying for the dragon's favor ("No, it is _I_ who am the most
-humble and deserving!"). As their bickering intensifies, Fisty casts suggestion on
-them both, instructing them to approach the dragon for 8 hours. As they go along with
-the absurd request, Dug gives a little head motion to Ducky, suggesting it's time to head out.
-Ducky casually turns around and walks
-away, trailing all of the loot behind her as she goes.
+With the party egging them on, the Head Cultist and Bolo start jockeying for
+the dragon's favor ("No, it is _I_ who am the most humble and deserving!"). As
+their bickering intensifies, Fisty casts suggestion on them both, instructing
+them to approach the dragon for 8 hours. As they go along with the absurd
+request, Dug gives a little head motion to Ducky, suggesting it's time to head
+out.  Ducky casually turns around and walks away, trailing all of the loot
+behind her as she goes.
 
 Pankas knows that all Tumutch really wants from this whole escapade is to
 recover his rat flute. In an amazing feat of heroics and cavalier disregard for
 his own safety, he saunters up to the tower and approaches the door of the room
-containing Venom Thang. He notices the dragon scratching at what he assumes are the pipes lodged in between the scales on his side, casts invisible servant above the spot so it can snatch the
-pipe as it falls, and then uses mage hand to softly catch and then retrieve the
-treasure. He turns and walks out of the tower to find that everyone but Tumutch has left him behind, but he's pretty sure that if they had stuck around, everybody's jaws would have hit the floor. He then
-pretends to not want to give it back to Tumutch, but the Paladin is not
+containing Venom Thang. He notices the dragon scratching at what he assumes are
+the pipes lodged in between the scales on his side, casts invisible servant
+above the spot so it can snatch the pipe as it falls, and then uses mage hand
+to softly catch and then retrieve the treasure. He turns and walks out of the
+tower to find that everyone but Tumutch has left him behind, but he's pretty
+sure that if they had stuck around, everybody's jaws would have hit the floor.
+He then pretends to not want to give it back to Tumutch, but the Paladin is not
 interested in playing games. Pankas eventually hands over the magical pipes,
 but the admiring gleam in Tumutch's eyes seems to have dimmed.
 
