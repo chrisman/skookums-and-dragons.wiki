@@ -47,7 +47,8 @@ A member and some kind of leader of the gang of [[Ghillie Kobolds|minor-characte
 of flaming hand magic. [[Entered into an agreement|05-Dragons?-Dragons!#whisper-in-the-trees]] with Hiro, who promised to
 deliver a dragon to him.
 
-Current status: unknown
+Current status: last seen in Thundertree approaching Venom Thang's tower as the
+gang made off with his loot.
 
 ## Costco
 
@@ -82,7 +83,7 @@ her hand open in an attempt to satisfy the blade's bloodlust.
 They are both possibly a [[doppelganger.|minor-characters-and-npcs#doppelganger]]
 
 ## Doppelganger
-A creature that can change shape.
+A creature (or creatures?) that can change shape.
 
 [[Yarno|minor-characters-and-npcs#yarno-glass-staff-albreck]] apparently had one
 chained up in the Chesendar caves. Allegedly, it took the form of Myrna and Nars
@@ -92,18 +93,23 @@ Later, it possibly took the form of [[Nico and Franko|minor-characters-and-npcs#
 to trick the gang into freeing it again after it was captured by orcs at
 [[Wyvern Tor|Places#wyvern-tor]].
 
+It is then possible that the doppelganger, or whoever is behind the
+doppelganger, is steering the team to Thundertree and, specifically, to the
+tome of magic found in the Dendrar apothecary.
+
 ## Droop
 
-aka Droopy aka Best Fisty
-
-Short for Droopon.
+aka Droopon aka Droopy aka Best Fisty
 
 Brother of Groop and son of Poop.
 
 Frail, narcoleptic Goblin that the gang befriended in the
 [[Chesendar caves|Places#chesendar-manor]].
 
-Swore an oath of vengeance to avenge the death of his brother Groop by killing the bugbear who killed him. He already disfigured him and cut out his eye. All he needs to do now is finish the job. With the help of some bigger and stronger allies.
+Swore an oath of vengeance to avenge the death of his brother Groop by killing
+the bugbear who killed him. He already disfigured him and cut out his eye. All
+he needs to do now is finish the job. With the help of some bigger and stronger
+allies.
 
 Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find
 [[Rave Echo Cave|Places#rave-echo-cave]].
@@ -148,7 +154,7 @@ A rude and greedy green dragon that first appeared in
 cat-and-moused with the gang for a little while before getting bored and
 leaving.
 
-Current status: Shacked up in [[Thunder Tree|Places#thunder-tree]]?
+Current status: Residing in the crumbling tower in [[Thunder Tree|Places#thunder-tree]].
 
 ## Grunk
 
