@@ -9,16 +9,16 @@ yeah, overall, a bunch of real nice folks.
 
 Members:
 
-* [[Buldrick]]
 * [[Ducky]]
 * [[Dug Hammerhound|Dug]], Treasurer
 * [[Fisty McKnuckles|Fisty]]
-* [[Hiro Protagonist|Hiro]]
 * [[Pankas the Entertainer|Pankas]]
 * [[Tumutch Dijon|Tumutch]]
 
 Associates:
 
+* [[Hiro Protagonist|Hiro]]
+* [[Buldrick]]
 * [[Mayonez the Slav|Mayonez]]
 * [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]] as played by Enrique in [[Episode 10|10-haggling-simulator]]
 
