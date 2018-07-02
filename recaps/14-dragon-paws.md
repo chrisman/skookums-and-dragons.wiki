@@ -29,7 +29,7 @@ when he gets there, Yarno is already dead.
 3. Crime Scene
 
 ### Hiro Descends
-The camera zooms in on Hiro, standing on the mountain talk. He's having a heart
+The camera zooms in on Hiro, standing on the mountain top. He's having a heart
 to heart with Talon, which--now that its blood lust has been satisfied--reveals
 itself to be the spirit of Lord Chesendar.
 
