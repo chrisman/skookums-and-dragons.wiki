@@ -123,8 +123,7 @@ rocks look really hot." Tumutch puts them back in his pouch.
 The gang heads to the manor! Again!
 
 ### Back at the Manor
-Inside the manor, everybody kind of scatters and goes about their personal
-business.
+Inside the manor, everybody kind of scatters and starts to tend to their own personal agendas.
 
 1. Ducky and Pankas scamper off to find Yarno. He lets them in and they start to
    prepare for Fisty's attack.
