@@ -70,6 +70,10 @@ Instances of getting no respect:
 
 * [[Pankas|07-cellar-door#sleeping-giant]]
 
+This turned out to be entirely unfair, however, after he
+[[revealed himself|14-dragon-paws#hiro-ascends]]
+as an actual real life dragon.
+
 ## Shitwick
 
 The fabled `Candle of the Deep` which will burn underwater and never burn down.
@@ -87,4 +91,5 @@ There are four of them:
 
 * Buldrick and Tumutch presumably still possess theirs.
 
-* Ducky recovered one from during [[The Heist|13-heist#heist]]
+* Ducky recovered one from during [[The Heist|13-heist#heist]] and gave it to
+  Fisty.

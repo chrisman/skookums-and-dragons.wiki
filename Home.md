@@ -29,6 +29,7 @@
 * [[Episode 11 - Fistful of Fisties|11-fistful-of-fisties]]
 * [[Episode 12 - About Face!|12-about-face]]
 * [[Episode 13 - Heist|13-heist]]
+* [[Episode 14 - Dragon Paws|14-dragon-paws]]
 
 ## People
 
