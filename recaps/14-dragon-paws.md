@@ -167,7 +167,7 @@ _the end?_
 
 # Notes
 
-* This episode marks the departure of Hiro Protagonist, and the exit as Chris O.
+* This episode marks the departure of Hiro Protagonist, and the exit of Chris O. as a regular player. So long, Chris! Good luck with the new job! C'mon back anytime!
 
 * Now we have a proper _Who Dunnit?_ Who's the killer? Was it...
 
