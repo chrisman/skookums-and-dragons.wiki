@@ -178,8 +178,8 @@ _the end?_
       Sildar because he’d be supes mad at him for leading the red brands" -
       Alex_
 
-    * Pankas? Recently revealed leader of the Bluebrand, Yarno--as leader of
-      the rival Redbrand gang--was his number one rival.
+    * Pankas? Recently revealed leader of the Bluebrand. Yarno, leader of
+      the rival Redbrand gang, is basically his nemesis!
 
     * Ducky? She says he was already dead when she found him. But did she have
       some hidden reason to kill her beloved mentor?
