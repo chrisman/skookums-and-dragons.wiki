@@ -102,11 +102,14 @@ Tumutch. They share a drink, and then Tumutch goes off on his own to sit in
 front of the fire, contemplate the flames and the Flame, and ponder his
 direction in life.
 
-Tumutch receives a vision of the Flame and, inspired, thrusts his hands into the
+Tumutch receives a vision of the Flame and with instruction from the blaze, thrusts his hands into the
 coals of the fire, and finds two smoldering coals that are glowing brightly with
 heat, but which are ice cold to the touch.
 
-**Achievement:** Tumutch takes a level of Warlock!
+<details>
+<summary>**See how the sausage is made: Spoilerish Warning!**</summary>
+**Tumutch takes a level of Celestial Pact Warlock!**
+</details>
 
 The rest of the gang shows up at the bar looking for Tumutch, and as soon as
 Pankas walks in the door, the Bluebrand Gang starts whooping and cheering,
@@ -118,7 +121,7 @@ this whole time!
 Hiro arrives! Dug gives him a healing potion, and he looks relieved.
 
 Tumutch shows people his glowing rocks and everybody's kind of like, "Those
-rocks look really hot." Tumutch puts them back in his pouch.
+rocks look really hot." Tumutch puts them in his pouch with the sounding stone and dubs it his _rock sack_.
 
 The gang heads to the manor! Again!
 
@@ -134,22 +137,26 @@ Inside the manor, everybody kind of scatters and starts to tend to their own per
    returns from the side entrance.
 
 3. Hiro goes back to the crypt under Talon's direction, finds a loose brick from
-   behind which he retrieves a ring and a cloak.
+   behind which he retrieves a ring and a cloak and put's them on. The ring feels like it has restored some of his health and the cloak feels incredibly tough.
 
 ### Hiro Ascends
-Hiro addresses those who are still gathered, gives them the items he found.
-Having helped the team one last time, he tells them that he and Talon have much
-to do now on their own.
+Once he returns, the group begins to hear a clatter in the tunnel that they used to enter the caves under the manor. Unable to see very well, Tumutch picks up a rock and throws it towards the noise to try to see if he can hit it. To his own surprise, as it leaves his hand, it begins to glow brightly and illuminates the tunnel, revealing two heavily armed Orcs.
 
-As he finished his speech, his hands swell up to size of large balloons.
+Seeing the approaching threat, Hiro tells the group to stand back. His hands suddenly swell up to size of large balloons.
 
 ![Foo Fighters - Everlong](https://i.makeagif.com/media/7-02-2018/7UDD6e.gif)
 
-And then his hands become two large dragon paws, and he continues to swell and
+And then his hands become two large dragon paws with one of them fused with Talon (a la Ash from evil dead mixed with Wolverine), and he continues to swell and
 contort until the Hiro that stands before them is not dragon _born_, but dragon
 _proper_. A full sized, terrible and terrific red dragon, proving once and for
 all that everybody had been 100% mistaken this whole time and
 [[he is, in fact and in truth, a real dragon|cliches#not-a-real-dragon]]
+
+He then proceeds to absolutely demolish the two enemy orcs, tearing them limb from limb. After literally seconds of fighting, it's over.
+
+Hiro addresses those who are still gathered, gives them the items he found.
+Having helped the team one last time, he tells them that he and Talon have much
+to do now on their own.
 
 Hiro smashes his way out of the caves and flies away into the night.
 
