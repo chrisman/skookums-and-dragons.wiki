@@ -111,6 +111,7 @@ heat, but which are ice cold to the touch.
 **Tumutch takes a level of Celestial Pact Warlock!**
 </details>
 
+
 The rest of the gang shows up at the bar looking for Tumutch, and as soon as
 Pankas walks in the door, the Bluebrand Gang starts whooping and cheering,
 "Boss! Hey, it's the boss! We thought you were gone!"
