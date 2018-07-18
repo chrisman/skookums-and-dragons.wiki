@@ -71,7 +71,11 @@ Current status: supposedly found?
 
 ## Sleeping Giant
 
-An inn in [[Phandelin|Places#phandelin]]. Hangout of the [[Redbrand Gang|minor-characters-and-npcs#redbrand-gang]].
+An inn in [[Phandelin|Places#phandelin]]. Hangout of the
+[[Redbrand Gang|minor-characters-and-npcs#redbrand-gang]] until the Steel
+Reserve pretty much killed them all or ran them off.
+
+Subequently served as a base of operations of sorts for the Blue Brand Gang.
 
 Featured: [[Ep06|06-phandelin-run#buldricks-solo-adventure-redux]]
 

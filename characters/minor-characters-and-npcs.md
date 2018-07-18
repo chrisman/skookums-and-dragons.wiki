@@ -17,7 +17,7 @@ The big bad evil guy? The one pulling all the strings. The secret boss of
 
 Has discovered the secret location of the [[Rave Echo Cave|Places#rave-echo-cave]].
 
-## Bluebrang Gang/An unnamed band of merry thieves
+## Bluebrand Gang
 
 Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve 
 [[shared a night of revelry and drink|01-beginnings#visitors]]. Claimed to be fleeing [[Phandelin|Places#phandelin]], and more specifically the

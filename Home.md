@@ -30,6 +30,7 @@
 * [[Episode 12 - About Face!|12-about-face]]
 * [[Episode 13 - Heist|13-heist]]
 * [[Episode 14 - Dragon Paws|14-dragon-paws]]
+* [[Episode 15 - Buried Alive!|14-buried-alive]]
 
 ## People
 
