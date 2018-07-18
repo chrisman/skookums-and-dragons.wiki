@@ -2,7 +2,7 @@
 
 ## Metadata
 
-* yyyy.mm.dd
+* 2018.07.17
 * Present: Alex, Carlos, Chris, Corey, James, Ryan
 * Party:
     * 😈 Fisty, Tiefling Fiend Pact Warlock
