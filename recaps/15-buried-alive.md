@@ -213,7 +213,7 @@ old room. Pankas is offered Buldrick's old room, but opts to go sleep behind a
 barrel out in the alley, like the Hobo King of the Bluebrand Carls that he is.
 
 Dug takes some time to identify the ring and the cloak that Hiro left behind,
-and to craft a chestplate.
+and to craft a pauldron.
 
 Ducky takes the last face and adds it to her collection. She sneaks down to the
 kitchens and prepares and preserves the items, salting and smoking them, and
