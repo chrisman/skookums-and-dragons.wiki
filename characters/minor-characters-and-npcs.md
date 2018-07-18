@@ -23,8 +23,6 @@ Bunch of happy-go-lucky neer-do-wells with whom Steel Reserve
 [[shared a night of revelry and drink|01-beginnings#visitors]]. Claimed to be fleeing [[Phandelin|Places#phandelin]], and more specifically the
 suddenly dark, scary, and homicidal [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
 
-Unofficial code name: Bluebrand Gang
-
 Members:
 
 (Can't remember their actual names. Calling them all Carl.)
@@ -40,6 +38,9 @@ Members:
 because he offered it up freely.
 
 *CB's Note:* We're not very good at asking for names 🤷
+
+It was later revealed that the leader of the Bluebrand is none other than
+our very own [[Pankas Dedas Katsewp|Pankas]]
 
 ## Bolo
 
