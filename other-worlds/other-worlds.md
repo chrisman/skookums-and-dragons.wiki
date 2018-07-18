@@ -2,7 +2,7 @@
 
 > Go then, there are other worlds than these.
 >
-> Jake Chambers, _The Gunslinger_
+> --Jake Chambers, _The Gunslinger_
 
 Sometimes adventures happen in other worlds. They may or may not be connected to
 the "Keystone World" of [[Steel Reserve]].
