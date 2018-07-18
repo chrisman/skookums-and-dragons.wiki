@@ -14,6 +14,8 @@
 
 ## Recap
 
+**tl;dr:** Ducky tries and fails to fake Yarno's death in order to protect him from Fisty, but Fisty didn't kill him, so yay it worked? The gang plans a HEIST. Dug gets all kinds of cool and/or magical loot for the gang.
+
 1. Who Killed Yarno?
 2. Burial
 3. Planning a Heist
