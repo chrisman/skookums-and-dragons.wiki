@@ -1,0 +1,1 @@
+Droop, Sledge, Jazz Solo the Trash Wizard, and El 3PO infiltrate Enrique's Empanada Emporium to steal the prototype and the marketing plans for a new menu item, code name _Double Empanada, for a mysterious client.
