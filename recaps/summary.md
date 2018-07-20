@@ -7,7 +7,7 @@ Here are all of the `tl;dr`s.
 1. The gang is hired to deliver a cart from Neverwinter to Phandelin.  Along the
    way they meet a goblin defector fleeing the Cragmaw, a gang of thieves
    fleeing Phandelin, and are ambushed by a bunch of Cragmaw thugs. They defeat
-   the ambushers and take one captive.
+   the ambushers and take one captive. [[[...]|01-words]]
 
 2. The gang successfully interrogates and then murders their hostage and learn
    that their employers, Gundren and Sildar, have been taken to Cragmaw Castle
