@@ -30,6 +30,10 @@
 
 ### Outline
 
+**tl;dr:** The gang enters the caves and uses direwolves, flaming rats,
+and general badassery to take out Kommander Klarg and an entire room full of
+goblinoids/direwolves, taking one last goblin captive.
+
 1. Into the Cave
 2. Meet the Wolves!
 3. Helter Skelter
@@ -44,8 +48,9 @@ dexterity of their spell-casting fingers.
 
 Ducky rushes up to Mayonez, the newcomer, and introduces herself and the rest
 of the group, and she invites him to join them as they venture into the cave to
-rescue their employer, [[Sildar|minor-characters-and-npcs#sildar-hallwinter]]. Because it's the right and heroic thing to do,
-and definitely not just because they won't get paid if he gets eaten.
+rescue their employer, [[Sildar|minor-characters-and-npcs#sildar-hallwinter]].
+Because it's the right and heroic thing to do, and definitely not just because
+they won't get paid if he gets eaten.
 
 Hiro sends a handful of his retainers to watch the cart and oxen, and to stand
 ineffectively nearby should the cart be stolen.
@@ -91,7 +96,7 @@ explains why he attacked a pile of berries a few weeks before.
 
 Ducky starts to exclaim excitedly, "Hey, 'uys, I have a 'reat idea---", but is
 interrupted by Tumutch stepping too close to a wolf, unintentionally drawing
-it's attack. He returns in kind, clobbering the wolf a little bit.
+its attack. He returns in kind, clobbering the wolf a little bit.
 
 "Wait, wait! What if we--" and Hiro clobbers another wolf.
 

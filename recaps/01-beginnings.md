@@ -14,6 +14,11 @@
 
 ## Recap
 
+**tl;dr:** The gang is hired to deliver a cart from Neverwinter to Phandelin.
+Along the way they meet a goblin defector fleeing the Cragmaw, a gang of thieves
+fleeing Phandelin, and are ambushed by a bunch of Cragmaw thugs. They defeat the
+ambushers and take one captive.
+
 ### Outline
 
 1. Hired

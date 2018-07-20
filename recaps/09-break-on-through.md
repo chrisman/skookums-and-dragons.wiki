@@ -13,6 +13,10 @@
 
 ## Recap
 
+**tl;dr:** The gang rescues some captives of the gang. Hiro wields a strange
+sword which seems more in control of the situation than he does. They
+confront the leader of the gang and convince him to join their side.
+
 1. A Spooky Crypt!
 2. Prisoners
 3. Dirty Work
@@ -58,7 +62,9 @@ Almost everybody takes turns fussing over the skeletons:
 * [[Tumutch]] studies the auras of the skellies. The two "normal" ones are kinda
   _good_. And Purple Heart vacillates between good and evil as the light in its
   chest pulses.
-* Tumutch lights his [[special candle|cliches#shitwick]] and shows it to Purple Heart in an attempt to bond over the fact that they both possess undying flames of some sort.
+* Tumutch lights his [[special candle|cliches#shitwick]] and shows it to Purple
+  Heart in an attempt to bond over the fact that they both possess undying
+  flames of some sort.
 
 Ultimately, the skeletons do a whole lot of nothing while the gang stands and
 watches them do nothing.
@@ -75,14 +81,16 @@ off as one of the Brandons. "Um, you need anything?"
 
 "What? You know.."
 
-And while that is or is not working, [[Thatso Raven the Rat|minor-characters-and-npcs#thatso-raven-the-owl]] squishes under the
-door and runs around making a little rodent distraction.
+And while that is or is not working,
+[[Thatso Raven the Rat|minor-characters-and-npcs#thatso-raven-the-owl]]
+squishes under the door and runs around making a little rodent distraction.
 
 ### Prisoners
 
-Ducky says "Now!" and Dug smashes into the door. The [[Brandon|minor-characters-and-npcs#redbrand-gang]] on the other side
-is braced up against it though and it doesn't work. On Dug's second charge,
-though, the door smashes open.
+Ducky says "Now!" and Dug smashes into the door. The
+[[Brandon|minor-characters-and-npcs#redbrand-gang]]
+on the other side is braced up against it though and it doesn't work. On Dug's
+second charge, though, the door smashes open.
 
 ```
 Dug: 2
@@ -94,11 +102,12 @@ child--in a cage off to the side.
 
 Tumutch and Dug storm the room pretty much instantly kill one of the guards.
 
-[[Hiro]] draws [[Talon|minor-characters-and-npcs#talon]] and as he does, the ornate hilt--the blade's namesake, carven
-to look like the twin talons of a great black hawk--squirms to life. The now
-quite real talons twist and writhe in Hiro's grasp, and in turn grasp him right
-back. Each individual claw twists and digs deep into the flesh of his hand until
-Hiro is no longer grasping the sword, but the sword is grasping _him_.
+[[Hiro]] draws [[Talon|minor-characters-and-npcs#talon]] and as he does, the
+ornate hilt--the blade's namesake, carven to look like the twin talons of a
+great black hawk--squirms to life. The now quite real talons twist and writhe in
+Hiro's grasp, and in turn grasp him right back. Each individual claw twists and
+digs deep into the flesh of his hand until Hiro is no longer grasping the sword,
+but the sword is grasping _him_.
 
 A pressure and a hungry voice crowd into his head, and he hears, "Blooooooood".
 
@@ -118,22 +127,25 @@ surrender beneath Ducky's withering glare.
 
 Some quick interrogation happens.
 
-* Their leader is somewhere in the cave and his name is [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]].
+* Their leader is somewhere in the cave and his name is
+  [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]].
 
 * They're scared of the skeletons but don't know much about them.
 
 * There's big hairy things in the cave that they also don't like. (Bugbears?)
 
-* Dug tries to tear the cloak off of the guard while he was still wearing it and also still grappled by Tumutch. This proved ineffective.
+* Dug tries to tear the cloak off of the guard while he was still wearing it and
+  also still grappled by Tumutch. This proved ineffective.
 
 The gang frees the prisoners and locks the guards in the cage. The woman is
-[[Myrna Dendrar|minor-characters-and-npcs#dendrar]] and her child is Nars. They are a merchant family, and the Redbrand
-captured them all and then killed her husband (Mister Dendrar?) allegedly
-because he was planning with [[Costco|minor-characters-and-npcs#costco]] to overthrow the Redbrand and drive them
-out.
+[[Myrna Dendrar|minor-characters-and-npcs#dendrar]] and her child is Nars. They
+are a merchant family, and the Redbrand captured them all and then killed her
+husband (Mister Dendrar?) allegedly because he was planning with
+[[Costco|minor-characters-and-npcs#costco]] to overthrow the Redbrand and drive
+them out.
 
-Myrna tells them of her family home in [[Thunder Tree|Places#thunder-tree]] and of a special amulet she
-had hidden there. Sidequest!
+Myrna tells them of her family home in [[Thunder Tree|Places#thunder-tree]] and
+of a special amulet she had hidden there. Sidequest!
 
 The team backs up out of the prison room back into the crypt.
 
@@ -161,9 +173,10 @@ Hiro nods and leaves the caves, not to be seen again.
 
 Ducky and Fisty leave to perform some dirty work.
 
-They head back trough into the crypt into the prison. Ducky, [[fulfilling her
-obligation to Buldrick|08-intervention#intervention]], attempts to retrieve a face from the fallen guard at the
-back of the room, but is not successful.
+They head back trough into the crypt into the prison. Ducky,
+[[fulfilling her obligation to Buldrick|08-intervention#intervention]],
+attempts to retrieve a face from the fallen guard at the back of the room, but
+is not successful.
 
 Fisty, shooting fish in a barrel, blasts the two imprisoned guards to death,
 visibly gaining vigor and health with each kill.
@@ -180,7 +193,8 @@ When they arrive, Ducky rebandages Myrna's hand to stop the bleeding more
 effectively.
 
 Fisty and Dug lead the Dendrars back toward the entrance of the lair, only to find the
-trapdoor locked and obstructed from the outside. Dug hammers at it a few times, but it is thoroughly barricaded from above. 
+trapdoor locked and obstructed from the outside. Dug hammers at it a few times,
+but it is thoroughly barricaded from above. 
 
 ```
 Dug: 2
@@ -237,14 +251,15 @@ The group finds the cloaked figure trying to lift and escape through the blocked
 trapdoor. They call out to him "Glass Staff! Let's talk?"
 
 Glass Staff though is like, "Aren't you guys are killing all of the Redbrand?
-You [[BURNED a bunch of them|06-phandelin-run#rumble-in-the-road]] in town?" and he draws his staff defensively.
+You [[BURNED a bunch of them|06-phandelin-run#rumble-in-the-road]] in town?" and
+he draws his staff defensively.
 
 Ducky calls up to him, "Hey! How did you do all that stuff back there with the
 skeletons?" and he's like, "Um. Necromancy?"
 
 Tumutch snaps. He hurls a spear straight toward the wizard while squealing,
-"[[Necromanceeeeeeeeee|cliches#necromancy]]!" The spear plunges deep into the wizard's shoulder, and
-then it's on.
+"[[Necromanceeeeeeeeee|cliches#necromancy]]!" The spear plunges deep into the
+wizard's shoulder, and then it's on.
 
 He downs an invisibility potion and vanishes. The group fans out to cover all
 the exits to the room and starts advancing toward the middle of the room.
@@ -271,15 +286,15 @@ group does, improbably, manage to talk themselves down, stop combat, gently
 release Tumutch from the holding spell, and ultimately all join together as one
 team.
 
-* Glass Staff is actually Iarno Albreck, presumed dead, formerly of the Lord's
+* Glass Staff is actually Yarno Albreck, presumed dead, formerly of the Lord's
   Alliance, originally tasked with setting up a civil police service to protect
   Phanelin. Instead, he realized and seized the opportunity to gain control of
   the Redbrand himself.
 
 * Sildar was sent to capture/kill/stop him?
 
-* His boss is the [[Black Spider|minor-characters-and-npcs#black-spider]], a super scary dude who has already found the
-  [[Rave Echo Cave|Places#rave-echo-cave]].
+* His boss is the [[Black Spider|minor-characters-and-npcs#black-spider]], a
+  super scary dude who has already found the [[Rave Echo Cave|Places#rave-echo-cave]].
 
 * He doesn't know where the cave is, but one of the Hobgoblins in the back of
   the cave might.
@@ -301,8 +316,9 @@ fire in the barracks. They leave, granting full access to room beyond.
 In the room beyond, a bunch of bugbears, hobgoblins, and goblins are hanging
 out. Yarno sends in the skeletons, which go in swinging.
 
-One of the goblin faints immediately. The goblinoids rough up the skeletons
-pretty good, and Purple Heart ultimately takes a heavy blow to the chest,
+[[One of the goblins|minor-characters-and-npcs#droop]] faints immediately. The
+goblinoids rough up the skeletons pretty good, and Purple Heart ultimately takes
+a heavy blow to the chest,
 shattering the lantern, which explodes violently, knocking one of the bugbears
 prone and injuring a bunch of bystanders.
 
@@ -319,15 +335,23 @@ _The end?_
 
 > Hello my constituents,
 > 
-> I can't help feel that we have strayed from our path. We have been failing to loot felled Brandons and as a result, the recent income we've been enjoying has come to a complete stop. We all share the blame in this but I believe we can, with dedication, correct our course. Moving forward, we must renew and prioritize our focus on growing our wealth at ever opportunity.
+> I can't help feel that we have strayed from our path. We have been failing to
+> loot felled Brandons and as a result, the recent income we've been enjoying
+> has come to a complete stop. We all share the blame in this but I believe we
+> can, with dedication, correct our course. Moving forward, we must renew and
+> prioritize our focus on growing our wealth at ever opportunity.
 >
-> We did come across some good news in regards a prized Dendar family heirloom that remains hidden in a nearby town named Thunder Tree. From the description, it sounds like it could be worth a pretty penny. I suggest we follow up on this.
+> We did come across some good news in regards a prized Dendar family heirloom
+> that remains hidden in a nearby town named Thunder Tree. From the description,
+> it sounds like it could be worth a pretty penny. I suggest we follow up on
+> this.
 >
 > With guidance,
 >
 > Dug Hammerhound
 >
-> _Second notice: Any previous party funds held by individuals are to be turned over to the treasury as soon as possible._
+> _Second notice: Any previous party funds held by individuals are to be turned
+> over to the treasury as soon as possible._
 
 Treasury totals are as follows:
 * 285 Gold

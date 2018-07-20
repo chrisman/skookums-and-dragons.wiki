@@ -28,6 +28,10 @@
 
 ## Recap
 
+**tl;dr:** The gang flushes out the cave with a water trap, wages an epic battle
+in the Eatin Cave, and rescues Sildar, but not before the goblins amputated one
+of his arms.
+
 1. Interrogation
 2. When the Levee Breaks
 3. Buldrick's Solo Adventure
@@ -55,7 +59,8 @@ Ducky finds a treasure chest full of coins, healing potions, and a little jade
 frog statue.
 
 Meanwhile Fisty and Buldrick are playing Bad Cop/Sleazy Cop. Undeterred by the
-language barrier, the rogue gleefully shows a [[palm full of ball bearings|cliches#ball-bearings]]
+language barrier, the rogue gleefully shows a
+[[palm full of ball bearings|cliches#ball-bearings]]
 to the confused goblin.
 
 The interrogation is quite effective!
@@ -140,9 +145,9 @@ bearings and scatters them across the entrance to the cavern, retaining 100 to
 be used later in some awful and obscene manner of his choosing. The group then
 retreats into the hallway and regroups.
 
-Tumutch plays his bagpipes in the soft [[candlelight|cliches#shitwick]] in an attempt to draw out
-the occupants of the cave. It's not very effective. Tumutch then breaks his
-bagpipes.
+Tumutch plays his bagpipes in the soft [[candlelight|cliches#shitwick]] in an
+attempt to draw out the occupants of the cave. It's not very effective. Tumutch
+then breaks his bagpipes.
 
 Not quite up to the task right now of taking on a huge room full of goblins,
 the group decides to stop and strategize for about an hour and let Tumutch fix

@@ -21,12 +21,12 @@
 
 ## Recap
 
+**tl;dr:** The group explores a crevasse filled with one-eyed freaks and
+confront Buldrick about his recklessly violent tendencies.
+
 1. Skirmish
-
 2. Crevasse
-
 3. One Eyed Freaks
-
 3. Intervention
 
 ### Skirmish
@@ -88,7 +88,8 @@ inside Ducky's head prove too much for her, and she tugs on the rope and is
 hoisted up.
 
 Around this time, the speakers of the voices make themselves known as three big
-ole [[One Eyed Freaks|minor-characters-and-npcs#one-eyed-freaks]] start to emerge from the dark.
+ole [[One Eyed Freaks|minor-characters-and-npcs#one-eyed-freaks]] start to
+emerge from the dark.
 
 Pankas mage-hands the chest open like a crafty sort of fellow, and Fisty darts
 toward the chest and rifles through it.
@@ -110,12 +111,13 @@ nearly claws her straight to death.
 She missiles the monster right in the face, and Fisty swoops in to finish it
 off.
 
-The others polish off the remaining two creatures and the threat, for now, is neutralized.
+The others polish off the remaining two creatures and the threat, for now, is
+neutralized.
 
 The group pilfers the remaining contents of the chest, which include a cool
 longsword of 
-[[historical significance|minor-characters-and-npcs#aldif-chesendar]], and then they decide to have a little
-group chat.
+[[historical significance|minor-characters-and-npcs#aldif-chesendar]],
+and then they decide to have a little group chat.
 
 ### Intervention
 
@@ -129,8 +131,8 @@ corpse-hacking and face-stealing. The conversation is stop and go, with evasions
 and ultimatums, but the two eventually enter an uneasy agreement: Ducky will
 procure for Buldrick a total of five faces so that he can make a patchwork mask
 of human faces to wear in battle to intimidate his enemies. In return, Ducky
-is assured that Buldrick will not mutilate or desecrate any more corpses. At least not related this
-particular pursuit.
+is assured that Buldrick will not mutilate or desecrate any more corpses. At
+least not related this particular pursuit.
 
 _The end?_
 
@@ -138,9 +140,12 @@ _The end?_
 
 > We made some great gains this session. Good work everyone.
 > 
-> Early on, we made a little profit by looting a few Red Brandons. Then later, we really made bank when we decided to open that hungry, grumpy, mind-talking chest. 
+> Early on, we made a little profit by looting a few Red Brandons. Then later,
+> we really made bank when we decided to open that hungry, grumpy, mind-talking
+> chest. 
 > 
-> _Note: Any previous party funds held by individuals are to be turned over to the treasury as soon as possible._
+> _Note: Any previous party funds held by individuals are to be turned over to
+> the treasury as soon as possible._
 
 Treasury totals are as follows:
 * 285 Gold
@@ -157,6 +162,6 @@ Treasury totals are as follows:
   resulting in Hiro acting like he was controlled by a poor A.I. We are unsure of
   the effect this had on his work.
 
-* Buldrick's intervention got a little out of hand (and a little out-of-character)
-and in fact escalated to the point that Drey decided to leave the game for a little 
-while, much to the regret of everybody involved.
+* Buldrick's intervention got a little out of hand (and a little
+  out-of-character) and in fact escalated to the point that Drey decided to
+  leave the game for a little while, much to the regret of everybody involved.

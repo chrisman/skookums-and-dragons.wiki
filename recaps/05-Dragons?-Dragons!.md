@@ -33,6 +33,12 @@
 >
 > DM
 
+**tl;dr:** The gang is escorting Sildar, the wagon, and a lot of loot crates
+back to Phandelin. Hiro makes a pack with a troop of kobolds to deliver them a
+dragon. Then an actual dragon shows up and messes up all their crates. Sildar
+borrows a shield from Dug, refuses to give it back, irreparably damages
+his relationship with the gang, and leaves to go off on his own.
+
 1. Back at the Hideout
 2. Whisper In The Trees
 3. Dragons? Dragons!
@@ -54,23 +60,23 @@ might later attach it to Sildar to give him a kickin' new arm.
 Buldrick, tickled by the idea, places the leg back into the bear trap and
 slings it over his back.
 
-Ducky conjures up a magic disk and stacks as many of the [[Costco|minor-characters-and-npcs#costco]]
-crates on it as
-she can. She climbs up on Fisty's back as he takes into the air. The crates
-trail behind them as they and the rest of the gang head back toward the cart.
+Ducky conjures up a magic disk and stacks as many of the
+[[Costco|minor-characters-and-npcs#costco]]
+crates on it as she can. She climbs up on Fisty's back as he takes into the air.
+The crates trail behind them as they and the rest of the gang head back toward the cart.
 
 ### Whisper In The Trees
 
 _Cut to Hiro and Mayonez, and flash back to right after the gang flooded the caves._
 
-As Hiro helps Mayo back toward the cart, they watch the
-stream start to swell and rise. It floods the banks and soon one corpse after another appears and floats
-downstream. They watch them go and continue on their way.
+As Hiro helps Mayo back toward the cart, they watch the stream start to swell
+and rise. It floods the banks and soon one corpse after another appears and
+floats downstream. They watch them go and continue on their way.
 
 Suddenly, Hiro's retainers appear, running and clambering down the trail toward
-them, visibly beaten and bloodied. They cry out to Hiro, imploring him to hurry and return to
-the cart, where somebody or somebodies ambushed them, brutally attacked them,
-and then started plundering the supplies.
+them, visibly beaten and bloodied. They cry out to Hiro, imploring him to hurry
+and return to the cart, where somebody or somebodies ambushed them, brutally
+attacked them, and then started plundering the supplies.
 
 As the retainers relate the details of their attack, Hiro tends to their wounds
 as best he can--and his best is surprisingly good--which includes using the sharp edge
@@ -93,7 +99,8 @@ drunkenly, monkenly backflips and somersaults out of the tree and lands on the
 ground.
 
 The kobold is super unimpressed with attempts at intimidation, and flat out
-refuses to acknowledge Hiro's dragon superiority. "[[You're not a real dragon!|cliches#not-a-real-dragon]]"
+refuses to acknowledge Hiro's dragon superiority.
+"[[You're not a real dragon!|cliches#not-a-real-dragon]]"
 
 Trying _really_ hard to negotiate this peacefully, Hiro offers his magic
 [[candle|cliches#shitwick]]. The kobold refuses, producing a flame in the palm
@@ -136,12 +143,14 @@ with a friggin dragon.
 
 Combat proceeds rather ineffectively for a couple rounds. Sildar calls for a
 shield, which Dug provides, and then single-handedly charges toward the dragon. Ducky spills
-the Costco crates between the dragon and the front line to provide some cover and then enfeebles
+The Costco crates between the dragon and the front line to provide some cover and then enfeebles
 the dragon with a spell. The dragon sprays most of the team with poison breath.
 
 Buldrick offers "[[magical ball bearings|cliches#ball-bearings]]" to the dragon.
 
-Dug casts a spell to temporarily make a completely ordinary light-hammer a magical one and tosses it in front of the dragon. With a little persuasion, he buys into the ruse, and accepts the hammer.
+Dug casts a spell to temporarily make a completely ordinary light-hammer a
+magical one and tosses it in front of the dragon. With a little persuasion, he
+buys into the ruse, and accepts the hammer.
 
 The dragon then proclaims "You have nothing else for me" and smashes the remaining crates. 
 

@@ -30,6 +30,14 @@
 
 ## Recap
 
+**tl;dr:** The gang learns about and delves into the lair of the Redbrand Gang.
+
+1. Prologue
+2. Morning
+3. Sleeping Giant
+4. Cellar Door
+5. Skirmish
+
 ### Prologue
 
 A lone and weary [[one-armed figure|minor-characters-and-npcs#sildar-hallwinter]]
@@ -109,7 +117,7 @@ and travels down to one hand to where the fingers visibly fade in and out.
 
 "It appears to be a potion that makes your arm disappear", he proclaims.
 
-To which Buldrick immediately adds, "It's a Sildar potion!"
+To which Buldrick immediately adds knowingly, "It's a Sildar potion!"
 
 Coming around the cistern, they find a door, on the other side of which are a
 bunch of Redcoats ready to kick some ass.

@@ -14,6 +14,10 @@
 
 ## Recap
 
+**tl;dr:** Pankas joins the gang, they turn in the cart and claim their rewards, and
+in what will come to be known as The Incident, murder a bunch of gangbangers
+and burn their corpses in the middle of the town square.
+
 1. The group arrives at Phandelin
 2. Tumutch/Pankas Jam Session
 3. Human Fisty and Ducky Stash the Cart
@@ -143,18 +147,26 @@ earnest. "Get out of there, Pankas!"
 They shoot some craps and play some blackjack, and at one point Tumutch and
 Pankas are ridiculously up. They've got, like, all the gold. The thugs are
 rather put out and are really looking forward to the opportunity to win their
-money back. So much in fact, that they try to bypass the whole gambling part and demand all the gold that Pankas and Tumutch had just won.
+money back. So much in fact, that they try to bypass the whole gambling part and
+demand all the gold that Pankas and Tumutch had just won.
 
-Seeing that Pankas and Tumutch aren't giving up their winnings, one of the thugs then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing that this is no longer just a friendly group of criminals gambling, reaches into his coin purse, palms a few silver and then throws it at the thug that is demanding money. Pankas, aware that a handful of silver was no where near what he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the street.
+Seeing that Pankas and Tumutch aren't giving up their winnings, one of the thugs
+then claims that Pankas owes him money and it is time to pay up. Tumutch, seeing
+that this is no longer just a friendly group of criminals gambling, reaches into
+his coin purse, palms a few silver and then throws it at the thug that is
+demanding money. Pankas, aware that a handful of silver was no where near what
+he owes the thug, turns to Tumutch, and yells , "RUN." Tearing off down the
+street.
 
-Tumutch gleefully follows, all the while, laughing and throwing copper pieces in random directions yelling, "Here's your money you rapscallions!".
+Tumutch gleefully follows, all the while, laughing and throwing copper pieces in
+random directions yelling, "Here's your money you rapscallions!".
 
 ### Rumble in the Road
 
 Inside the bar, Buldrick hears some shouting and some scuffling. Thinking there
 might be some killing to be done, he heads outside in time to see his buddy
-Tumutch and that lute-playing fellow tearing off down the road with a horde of thugs in hot pursuit. He falls in
-with them.
+Tumutch and that lute-playing fellow tearing off down the road with a horde of
+thugs in hot pursuit. He falls in with them.
 
 With impressive timing, Fisty and Ducky arrive at the road at roughly the same moment.
 
@@ -165,24 +177,31 @@ of nothing.
 
 Stuff inevitably gets physical.
 
-One of the thugs slashes at Fisty, which sets off his blood lust ("HELL YES."), and ignites said thug with otherworldly fire.
+One of the thugs slashes at Fisty, which sets off his blood lust ("HELL YES."),
+and ignites said thug with otherworldly fire.
 
 Pankas leaps into a barrel and goes all [Solid Snake with it](https://giphy.com/gifs/metal-gear-solid-9PAM4AeonfH7G), moving it from location to location, sniping at people from his mobile cover.
 
 One of the thugs scoops up Tumutch from the ground, where he's still fumbling
 with coins he can see but not touch, grabs him in a headlock, and starts
-dragging him back to the bar while Tumutch says something like, "If you wanted a hug, you could have just asked!". The gang focuses their attention on him, with
+dragging him back to the bar while Tumutch says something like, "If you wanted a
+hug, you could have just asked!". The gang focuses their attention on him, with
 Ducky eventually casting the biggest, loudest tolling of the bell she's ever
-done, which shakes him loose from Tumutch. Angered by the unsolicited manhandling, Tumutch grabs his morningstar with both hands and brings it down on the stunned thug bouncer, crushing his face.
+done, which shakes him loose from Tumutch. Angered by the unsolicited
+manhandling, Tumutch grabs his morningstar with both hands and brings it down on
+the stunned thug bouncer, crushing his face.
 
-Eventually the dust settles and the remaining thugs have thoughts of self preservation and run. Buldrick taunts one of the nearby thugs,
+Eventually the dust settles and the remaining thugs have thoughts of self
+preservation and run. Buldrick taunts one of the nearby thugs,
 "[[Bluebrand Carl|minor-characters-and-npcs#bluebrang-gangan-unnamed-band-of-merry-thieves]]
 sent us!" before delivering a killing blow. 
 
-Having flashbacks of orc gambling matches and the associated bloodshed, Tumutch yells into the night, "Where are you going?! I have money to win!" He then trudges, key in hand, towards the inn and the bed that awaits him there.
+Having flashbacks of orc gambling matches and the associated bloodshed, Tumutch
+yells into the night, "Where are you going?! I have money to win!" He then
+trudges, key in hand, towards the inn and the bed that awaits him there.
 
-The group tries to clean up their mess, hiding the bodies on the side of the alley and burning them with
-some torches and booze someone stole at some point.
+The group tries to clean up their mess, hiding the bodies on the side of the
+alley and burning them with some torches and booze someone stole at some point.
 
 Buldrick starts chopping up one of the corpses because, Buldrick. And Ducky
 rushes over to guide him through a more careful, methodical, and scientific
@@ -199,7 +218,9 @@ their beds.
 ### Epilogue
 
 As everybody is drifting off to sleep, Ducky spends an hour summoning her
-familiar, [Thatso Raven the Owl](minor-characters-and-npcs#thatso-raven-the-owl), in the form of a rat.
+familiar,
+[[Thatso Raven the Owl|minor-characters-and-npcs#thatso-raven-the-owl]],
+in the form of a rat.
 
 This closes [#7](https://github.com/chrisman/skookums-and-dragons/issues/7)
 
@@ -222,4 +243,7 @@ _the end?_
 
 * Debut of Pankas the Bard!
 
-* Chris O. was hanging out for about the first hour of the game, "haunting" the party as a dragon-shaped phantasm. When he left to keep his prior appointment, he parted with "Looking up you see a shooting star crossing the heavens. You don't know why, but you feel special." Which was heartwarming. 
+* Chris O. was hanging out for about the first hour of the game, "haunting" the
+  party as a dragon-shaped phantasm. When he left to keep his prior appointment,
+  he parted with "Looking up you see a shooting star crossing the heavens. You
+  don't know why, but you feel special." Which was heartwarming. 

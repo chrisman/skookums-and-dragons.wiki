@@ -27,6 +27,11 @@
 
 ## Recap
 
+**tl;dr:** The gang successfully interrogates and then murders their
+hostage and learn that their employers, Gundren and Sildar, have been taken to
+Cragmaw Castle and Cragmaw Hideout, respectively. The gang fights their way to
+the entrance of the Hideout and meet Mayo.
+
 ### Outline
 
 1. Interrogation
