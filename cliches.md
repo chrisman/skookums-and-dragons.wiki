@@ -39,12 +39,12 @@ attack as a psychological weapon while interrogating prisoners.
 To date, attempts to attack with her Spooky Staff have also delivered zero
 damage after hitting opponents.
 
-## Mask of Many Faces
+## Mask of Several Faces
 
 Buldrick has a thing for faces.
 
 Struck with inspiration by [[Fisty's|Fisty]] magical _Mask of Many Faces_, [[Buldrick]] decided to
-fashion himself an actual Mask of Many _Faces_. A leathery mask stitched together from
+fashion himself an actual Mask of Several (Severed) Faces. A leathery mask stitched together from
 the numerous faces of his many victims to add to his gruesome visage and which
 he can wear into battle to strike fear into his foes.
 

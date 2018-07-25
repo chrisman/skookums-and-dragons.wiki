@@ -66,7 +66,7 @@ probably would have been a really good idea to let
 [[Glass Staff|minor-characters-and-npcs#yarno-glass-staff-albreck]],
 the *actual alchemist* take a look at them. But oh well.
 
-Exit the cave. Collect heads for ransom. Ducky [[collects some faces|cliches#mask-of-many-faces]]
+Exit the cave. Collect heads for ransom. Ducky [[collects some faces|cliches#mask-of-several-faces]]
 without realizing the company surrounding her. Glass Staff looks on in shock and
 disgust. Ducky blushes.
 

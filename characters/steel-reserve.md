@@ -4,7 +4,7 @@ The Steel Reserve is a loose band of adventurers of questionable morals and
 motives. On the whole, they mostly seem intersted in doing the Right Thing, but
 also in maximizing their own wealth and power. And [[collecting souls|Fisty]] for their
 demon prince dark lord. And uncovering and delving into the [[secrets of undeath|Ducky]].
-And collecting [[trophies of flesh|cliches#mask-of-many-faces]] from their victims. But
+And collecting [[trophies of flesh|cliches#mask-of-several-faces]] from their victims. But
 yeah, overall, a bunch of real nice folks. 
 
 Members:

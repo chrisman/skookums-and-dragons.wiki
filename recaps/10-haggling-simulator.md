@@ -78,7 +78,7 @@ All back together again, the gang decides to further explore
 [[Talon's|minor-characters-and-npcs#talon]] behavior by turning the hobgoblin
 over to Hiro. Hiro runs the hobgoblin through with no discernible change.
 
-Ducky successfully [[retrieves the hobgoblin's face|cliches#mask-of-many-faces]].
+Ducky successfully [[retrieves the hobgoblin's face|cliches#mask-of-several-faces]].
 
 Everybody heads back to Glass Staff's quarters to rest. Ducky and Glass Staff
 compare spellbooks and trade arcane knowledge.

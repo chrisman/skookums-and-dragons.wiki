@@ -208,7 +208,8 @@ is pissed and glad to see them in a confusing kind of greeting. Dug smooths thin
 problem.
 
 A disgusted Toblerone gives them Buldrick's burlap sack, which contains a
-[[severed face|cliches#mask-of-many-faces]]. Ducky's like, "Oh yeah, I got that. I'll take care of it." and takes the bag. Toblerone remains disgusted.
+[[severed face|cliches#mask-of-several-faces]]. Ducky's like, "Oh yeah, I got
+that. I'll take care of it." and takes the bag. Toblerone remains disgusted.
 
 Everybody winds down and prepares to bed down for the night. Mayo takes Hiro's
 old room. Pankas is offered Buldrick's old room, but opts to go sleep behind a
