@@ -37,7 +37,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 
 ## Cliches
 
-* [[cliches]]]
+* [[cliches]]
 
 ## People and Places
 
