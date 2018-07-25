@@ -2,7 +2,7 @@
 
 * Current Team: [[Steel Reserve]]
 * Current campaign: [Lost Mine of Phandelver][campaign]
-* Party [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
+* [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
 * [[Other Worlds]]: Other games/campaigns and one-shots
 
 [campaign]: https://ddb.ac/campaigns/join/874313579322916
@@ -14,7 +14,7 @@
 
 ## Episode Recaps
 
-Read [[a brief summary|summary]] of the entire story thus far.
+The story so far: [[a brief summary|summary]] of the entire adventure.
 
 * [[Prologue A - Carnies and Candles|00-A-carnies-and-candles]]
 * [[Prologue B - Forests and Fires|00-B-forests-and-fires]]
@@ -35,13 +35,14 @@ Read [[a brief summary|summary]] of the entire story thus far.
 * [[Episode 15 - Buried Alive!|15-buried-alive]]
 * [[Episode 16 - Siege|16-siege]]
 
-## People
+## Cliches
+
+* [[cliches]]]
+
+## People and Places
 
 * [[Player Characters|steel-reserve]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
-
-## Places
-
 * [[Places]]
 
 ## Team Tactics
