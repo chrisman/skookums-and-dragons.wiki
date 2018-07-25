@@ -179,7 +179,7 @@ Treasury totals are as follows:
 * 3 Garnets
 * 3 Malachite
 
-## Ducky's Adventure Journal
+## 📚 Ducky's Adventure Journal 📚
 
 > Oh. My. Gosh. Yarno is _so cool!_ When we found those orcs by the caves near
 > Wyvern Tor, and he friggin annihilated them with that fireball? 🔥

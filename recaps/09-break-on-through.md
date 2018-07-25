@@ -360,7 +360,7 @@ Treasury totals are as follows:
 * 2 Garnets
 * 3 Malachite
 
-## Ducky's Adventure Journal
+## 📚 Ducky's Adventure Journal 📚
 
 > Oh my goodness, I could not _be_ more excited!
 > 
