@@ -192,7 +192,8 @@ Pankas has wandered off somewhere..
 
 Ducky does precious little. She lights a small fire so Tumutch can see what he's
 doing, and casts mending at the door behind her (_I am called Doorfriend, the anti-doorbane
-and I am here to calm and soothe and repair_) and the wolf behind the door is crawling and
+and I am here to calm and soothe and repair. That which is broken shall be mended and the last
+enemy that shall be destroyed is death, for doors and for all!_) and the wolf behind the door is crawling and
 scratching and destroying furniture and eating remotes and couch cushions and
 stuff and jesus christ why can this dog not calm the heck down and be cool?
 
