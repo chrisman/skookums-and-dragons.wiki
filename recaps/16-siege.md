@@ -134,6 +134,8 @@ three feet tall anyway, so this is like riding on a brontasaurus.
 
 😈❤️🦆
 
+🦆❤️😈
+
 ### Siege!
 The gang arrives at the castle. Pankas conjures up a tiny hut and everybody
 crawls inside and deliberates on how to proceed. (Dug makes some stylish
