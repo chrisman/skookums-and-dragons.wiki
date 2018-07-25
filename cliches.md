@@ -28,6 +28,17 @@ He has recently demonstrated the ability to simply
 [intimidate doors into opening](https://www.dndbeyond.com/spells/thaumaturgy)
 on their own.
 
+## Ducky Can't Hit
+
+Ducky is good at landing punches, but her strength is so pitiful that her melee
+attacks, sometimes by definition and sometimes through bad rolls, do zero damage.
+
+Her unarmed strike, for example, does zero damage. She has used this feeble
+attack as a psychological weapon while interrogating prisoners.
+
+To date, attempts to attack with her Spooky Staff have also delivered zero
+damage after hitting opponents.
+
 ## Mask of Many Faces
 
 Buldrick has a thing for faces.

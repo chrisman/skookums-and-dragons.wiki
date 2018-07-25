@@ -29,7 +29,7 @@ Cave, and feed a false copy to Spiderman's toady.
 The gang is finishing up their fantastic breakfast of steak and eggs at the
 Stone Hill Inn, all together like one big happy family.
 
-Dug is like, "Hey guys, what do you fell like doing today?"
+Dug is like, "Hey guys, what do you feel like doing today?"
 
 And Fisty is like, "I feel like we've left something unfinished. Isn't there
 something we're supposed to be doing right now?"
