@@ -80,3 +80,8 @@ Here are all of the `tl;dr`s.
 15. Ducky tries and fails to fake Yarno's death in order to protect him from
     Fisty, but Fisty didn't kill him, so yay it worked? The gang plans a HEIST.
     Dug gets all kinds of cool and/or magical loot for the gang. [[[...]|15-buried-alive]]
+
+16. The gang decides to go back to Cragmaw Castle! Along the way, Ducky opens
+    the _Bloodshadow Tome_ and releases a few Shadows. They finally infiltrate
+    the castle, kill Dave Grohl and a few henchgoblins, steal a map to Rave Echo
+    Cave, and feed a false copy to Spiderman's toady. [[[...]|16-siege]]
