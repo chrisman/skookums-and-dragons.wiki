@@ -137,10 +137,6 @@ rest of the way. He's only flying five feed off the ground, but she's barely
 three feet tall anyway, so this is like
 [riding on a brontosaurus](https://imgur.com/gallery/5Acgi/).
 
-😈❤️🦆
-
-🦆❤️😈
-
 ### Siege!
 The gang arrives at the castle. Pankas conjures up a tiny hut and everybody
 crawls inside and deliberates on how to proceed. (Dug makes some stylish
@@ -215,3 +211,55 @@ Froot and Doot go back into Grohl's chambers and conduct business with Thagorith
 her the fake map for 20 gold and take possession of the dwarf.
 
 _the end?_
+
+## 📚 Ducky's Adventure Journal 📚
+Oh boy, a whole heck of a lot has happened since I last wrote. Let's see.
+
+So the biggest news is that I uncovered a secret plot of Fisty's a while back
+where his book "told him" he has to kill Yarno 🤢🤮 (and NOBODY has ever heard
+his stupid book actually TALK to him and even DROOP is making fun of him for
+insisting that it's true, so. whatever 😡) so I launched a counter secret plot
+to _save_ Yarno and we faked his death, which was totally awesome 💪💯 but the
+spell didn't last long enough so I had to wake him up early and everybody found
+out, so that was pretty lame 😭 but then Fisty didn't kill him after all, so I
+guess it all worked out after all! 🙌
+
+**Note to self:** get better at secret plots. Dug always seems to have secret
+plots of his own going on and he saw through mine almost right away. Maybe he
+can help me get smarter at that...🤔
+
+I think me and Fisty are back to being friends again now 👯‍♀️ Not BFFs. And
+maybe not even FFs. But definitely Fs. Which is important. He's the only other
+one on the team who knows about and uses the same kind of magicks that I do. So
+it's good that we can work together and trust each other again 👍
+
+That whole thing was
+kind of weird now that I think about it. I think I can understand where he was
+coming from though. I have a pretty weird, dark, evil book now too. 📓🧙‍♀️
+Although mine hasn't told me to murder any mentors or personal heroes of ours
+and I don't pretend like it talks to me. On the other hand, his hasn't grown
+shadow creatures that tried to kill us all so, whatever.
+
+😈❤️🦆
+
+🦆❤️😈
+
+Speaking of dark magic... so Dug found me this super cool bloodmagic staff. And I
+also figured out how to work this bloodshadow tome. (Thanks to a clever suggestion
+from _Yarno_ ❤️😍) Which, _I know_, both looks and sounds pretty
+bad. But `bloodmagic = life magic` and they both could be huge helps to me
+getting closer to achieving The Goal.
+
+**Reminder:** The Goal is to conquer death and help everybody live forever! 🚫👻
+
+I just wish that people didn't always immediately equate life magic with evil
+stuff. I don't UNDERSTAND where that weird association comes from! It is really
+frustrating! 😖
+
+One thing that I know about Yarno (ugh, he is so COOL) is that on top of being a
+super excellent wizard ⚡️, he is also a pretty strong fighter too 💪. I'd like to be
+stronger and be able to take care of myself in a fight too, and I think my
+bloodmagic staff and my bloodshadow book can both help me with that a little
+bit, but so far it is not enough. I hit those shadows today as hard as I could and they
+didn't even BLINK! Maybe I just need to train harder. I should ask Tumutch if he
+can help me get stronger.. 🤔
