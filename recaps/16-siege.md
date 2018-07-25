@@ -232,6 +232,8 @@ _the end?_
 > maybe not even FFs. But definitely Fs. Which is important. He's the only other
 > one on the team who knows about and uses the same kind of magicks that I do. So
 > it's good that we can work together and trust each other again 👍
+>
+> **Note to self:** remember that Dug is also pretty smart at ~necromancy~ life magic 🤔
 > 
 > That whole thing was
 > kind of weird now that I think about it. I think I can understand where he was
