@@ -58,7 +58,10 @@ lion emblem were found in [[Klarg's|minor-characters-and-npcs#commander-klarg]] 
 of the crates to Costco in Phandelin, but most were [[lost in a skirmish|05-Dragons?-Dragons!#dragons-dragons]] with a
 [[Green Dragon|minor-characters-and-npcs#green-dragon]].
 
-Was working in secret with [[Dendrar|minor-characters-and-npcs#dendrar]] to overthrow the [[Redbrand|minor-characters-and-npcs#redbrand-gang]].
+Was working in secret with
+[[Dendrar|minor-characters-and-npcs#dendrar]]
+to overthrow the
+[[Redbrand|minor-characters-and-npcs#redbrand-gang]].
 
 ## Cragmaw
 
@@ -263,7 +266,17 @@ with the [[one eyed freaks|minor-characters-and-npcs#one-eyed-freaks]].
 Started out super thirsty for orc blood and fused to Hiro's hand. Predictably unfused with his hand after 
 [[killing a bunch of orcs|10-haggling-simulator#thirst-quenching]] at [[Wyvern Tor|Places#wyvern-tor]].
 
-Current status: _Blooooood_
+Current status: Flying around with Hiro, seeking adventure and killing orcs
+
+## Thagorith
+
+Drow toady to [[Black Spider|minor-characters-and-npcs#black-spider-]]. Was
+trying to buy a map to [[Rave Echo Cave|Places#rave-echo-cave]] from
+[[Dave Grohl|minor-characters-and-npcs#king-dave-grohl]] before the gang
+intercepted it and sold her a fake.
+
+She said she needed the map and
+[[Gundren|minor-characters-and-npcs#gundren-rockseeker]].
 
 ## Thatso Raven the Owl
 
