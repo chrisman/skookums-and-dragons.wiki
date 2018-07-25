@@ -289,8 +289,7 @@ She said she needed the map and
 
 ## Thatso Raven the Owl
 
-> ... it was believed that owls were harbingers of death. If one saw an owl or heard its hoot, someone was going to die. In general, owls are viewed as harbingers of bad luck, ill health, or death.
-> [source](http://www.owlpages.com/articles.php?section=Owl+Mythology&title=Owls+Lore+Culture&page=8)
+> ... it was believed that owls were harbingers of death. If one saw an owl or heard its hoot, someone was going to die. In general, owls are viewed as harbingers of bad luck, ill health, or death. -[source](http://www.owlpages.com/articles.php?section=Owl+Mythology&title=Owls+Lore+Culture&page=8)
 
 Ducky's familiar. A large [snowy owl](https://en.wikipedia.org/wiki/Snowy_owl) with peculiar, vaguely skull-like markings around its face.
 
