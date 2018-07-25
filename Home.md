@@ -37,7 +37,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 
 ## Cliches
 
-* [[cliches]]
+* [[cliches]]: a collection of running jokes and recurring themes that tend to pop up now and then.
 
 ## People and Places
 
