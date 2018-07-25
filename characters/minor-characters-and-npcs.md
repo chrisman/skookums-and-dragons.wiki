@@ -110,13 +110,16 @@ Brother of Groop and son of Poop.
 Frail, narcoleptic Goblin that the gang befriended in the
 [[Chesendar caves|Places#chesendar-manor]].
 
-Swore an oath of vengeance to avenge the death of his brother Groop by killing
-the bugbear who killed him. He already disfigured him and cut out his eye. All
-he needs to do now is finish the job. With the help of some bigger and stronger
-allies.
+Swore an oath of vengeance to kill
+Brute, the bugbear who killed his brother. Which basically makes him a Paladin. He already 
+disfigured Brute and cut out his eye. (Which is why he's on the run from Cragmaw Castle.)
+All he needs to do now is finish the job. 
+With the help of some bigger and stronger allies.
 
 Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find
 [[Rave Echo Cave|Places#rave-echo-cave]].
+
+Idolizes Fisty.
 
 ## Fab Four
 
