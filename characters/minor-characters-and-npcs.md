@@ -7,7 +7,8 @@ Folks we encounter along the way. Sorted alphabetically.
 The Black Hawk. Lord of [[Chesndar Manor|Places#chesendar-manor]]. Died defending
 [[Phandelin|Places#phandelin]] during the Orcish Invasion.
 
-His longsword, _Talon_, was found beneath the manor in a chest guarded by the
+His bloodthirsty soul resides in his longsword, _Talon_, which was found beneath the
+manor in a chest guarded by the
 [[One Eyed Freaks|minor-characters-and-npcs#one-eyed-freaks]].
 
 ## Black Spider 🕷
@@ -133,11 +134,14 @@ Current status: the DM won't let us keep them 😞
 
 A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a
 green dragon that has been seen around Phandalin. They really roughed up Hiro's
-retainers and were caught [[pillaging The Gang's supplies|05-Dragons?-Dragons!#whisper-in-the-trees]] for dragon tribute.
+retainers and were caught [[pillaging The Gang's supplies|05-Dragons?-Dragons!#whisper-in-the-trees]]
+for dragon tribute.
 
 ## King Dave Grohl
 
-Leader of the Cragmaw, hangs out in Cragmaw Castle. Bad dude.
+Leader of the Cragmaw, a battle hardened bugbear who hangs out in Cragmaw Castle. Bad dude.
+
+Current status: murdered by the Steel Reserve
 
 ## Glom
 
@@ -176,7 +180,7 @@ His dead horse, along with Sildar's, used as a road block in order to ambush
 Steel Reserve. Well, probably not them specifically. Any unlucky passersby
 really.
 
-Current status: Held captive at Cragmaw Castle at Dave Grohl's orders.
+Current status: Rescued by the Steel Reserve!
 
 ## Kaylin Alderleaf
 
@@ -243,7 +247,9 @@ out at the Sleeping Giant.
 They're all named Brandon.
 
 ## Red Dot
-A drunk druid sent by his enclave to cleanse and redeem Thundertree.
+A drunk druid sent by his enclave to cleanse and redeem [[Thunder Tree|Places#thunder-tree]].
+
+current status: probably drunk off fermented goodberry
 
 ## Sildar Hallwinter
 
@@ -257,7 +263,7 @@ around to rescuing him.
 Suffered a lot of abuse at the hands of the well intentioned (?) group, and
 finally parted ways with the gang on the way to Phandelin.
 
-Current status: last seen approaching Barthen's Provisions
+Current status: last seen single-handedly approaching Barthen's Provisions
 
 ## Talon
 
@@ -283,17 +289,14 @@ She said she needed the map and
 
 ## Thatso Raven the Owl
 
-* Player: Chris Brown
-* Race: Fey
-* Class: Familiar
+> ... it was believed that owls were harbingers of death. If one saw an owl or heard its hoot, someone was going to die. In general, owls are viewed as harbingers of bad luck, ill health, or death.
+> [source](http://www.owlpages.com/articles.php?section=Owl+Mythology&title=Owls+Lore+Culture&page=8)
 
-Ducky's familiar. Started out as a Raven. Then was an owl. [[Killed by a goblin arrow|04-when-the-levee-breaks#when-the-levee-breaks]] in the Eatin Cave.
-
-Resummoned in the form of a rat to [[boost Tumutch's spirits|06-phandelin-run#epilogue]] after he lost his Pipe of the Sewers.
+Ducky's familiar. A large [snowy owl](https://en.wikipedia.org/wiki/Snowy_owl) with peculiar, vaguely skull-like markings around its face.
 
 ## Toblerone
 
-Barkeep and proprietor of [[Stone Hill Inn|Places#stone-hill-inn]]
+Barkeep and proprietor of [[Stone Hill Inn|Places#stone-hill-inn]].
 
 ## Yarno "Glass Staff" Albreck
 
@@ -303,6 +306,9 @@ seized control of the Redbrand.
 
 A fairly powerful wizard and alchemist. Knows necromancy. Ducky is totally a
 fangirl.
+
+Fisty kind of tried to kill him one time, and Ducky kind of helped him fake his 
+death to get out of it.
 
 ## Zhentarim
 
