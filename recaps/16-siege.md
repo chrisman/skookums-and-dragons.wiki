@@ -209,7 +209,7 @@ electrum, which she dutifully hands right over to the Treasurer.
 
 She makes a quick copy of the map which shows a false location of the cave. The
 false location is that of
-[[Venom Thang|minor-characters-and-npcs#green-dragon]]'s tower in Thunder Tree.
+[[Venom Thang|minor-characters-and-npcs#green-dragon]]'s tower in [[Thunder Tree|Places#thunder-tree]].
 
 Froot and Doot go back into Grohl's chambers and conduct business with Thagorith. They sell
 her the fake map for 20 gold and take possession of the dwarf.
