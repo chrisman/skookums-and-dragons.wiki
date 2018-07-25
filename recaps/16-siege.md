@@ -235,7 +235,7 @@ _the end?_
 >
 > **Note to self:** remember that Dug is also pretty smart at ~necromancy~ life magic 🤔
 > 
-> That whole thing was
+> That whole thing with Fisty was
 > kind of weird now that I think about it. I think I can understand where he was
 > coming from though. I have a pretty weird, dark, evil book now too. 📓🧙‍♀️
 > Although mine hasn't told me to murder any mentors or personal heroes of ours
