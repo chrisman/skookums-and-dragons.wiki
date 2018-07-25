@@ -95,11 +95,15 @@ energy forks, and it arcs around her to either side and then plunges into the tw
 flanking her. She exclaims, "I knew it!" and with renewed trust in and
 admiration for Fisty, she returns to the fight. "I believed in him all along."
 
+![close-call.gif](https://media.giphy.com/media/gcn2lEChjIGli/giphy.gif)
+
 [[Dug]] and [[Tumutch]] do some radiant smashing and some hard smiting, and the shadows
 are done for.
 
 Ducky is like, "Hey guys, did you see those shadows come out of this book?
 Crazy!"
+
+![whoopsie.gif](https://media.giphy.com/media/3ohzdYJK1wAdPWVk88/giphy.gif)
 
 The palm of her hand is still bleeding pretty freely. Fisty gives her a small
 vial and she collects some of the blood for later use before bandaging her hand.
@@ -130,7 +134,8 @@ myself aren't you? That is so typical.
 The gang resumes their trek to the castle. Instead of Ducky pulling Fisty along
 on her spooky disc, she jumps up on his back, and he flies her along for the
 rest of the way. He's only flying five feed off the ground, but she's barely
-three feet tall anyway, so this is like riding on a brontasaurus.
+three feet tall anyway, so this is like
+[riding on a brontosaurus](https://imgur.com/gallery/5Acgi/).
 
 😈❤️🦆
 
@@ -192,6 +197,8 @@ scratching and destroying furniture and eating remotes and couch cushions and
 stuff and jesus christ why can this dog not calm the heck down and be cool?
 
 So Grohl basically dies.
+
+![dave-grohl.gif](https://media.giphy.com/media/3o7aCRTSe9jyfcYLlK/giphy.gif)
 
 Dug channels some [[door magic|cliches#doorbane]] and kills the wolf through the door.
 
