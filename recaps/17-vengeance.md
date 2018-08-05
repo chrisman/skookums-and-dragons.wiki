@@ -183,7 +183,7 @@ and they all leave the room together.
 
 Fisty and Ducky and Gundren enter the hall from one side, and Dug and Tutmutch
 and Pankas enter from the other, all just in time to see Droop finally saw through the last of
-the bone and hoists Dave Grohl's head aloft.
+the bone and hoist Dave Grohl's head aloft.
 
 **Droop:** YES! I AM KING DROOP! YESSSSS
 
