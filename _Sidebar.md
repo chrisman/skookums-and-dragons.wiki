@@ -18,6 +18,7 @@ Recaps
   * [[Episode 14|14-dragon-paws]]
   * [[Episode 15|15-buried-alive]]
   * [[Episode 16|16-siege]]
+  * [[Episode 17|17-vengeance]]
 
 Characters
   

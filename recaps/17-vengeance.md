@@ -27,15 +27,18 @@ Cragmaw. Dug and Tumutch start a cult?
 
 Here's the scene:
 
-Ducky and Fisty are in Dave Grohl's chambers with Thagorith and Gundren
+[[Ducky]] and [[Fisty]] are in 
+[[Dave Grohl|minor-characters-and-npcs#king-dave-grohl]]'s
+chambers with [[Thagorith|minor-characters-and-npcs#thagorith]] and
+[[Gundren|minor-characters-and-npcs#gundren-rockseeker]]
 wrapping up their negotiations.
 
-Droop is passed out in the hallway outside those chambers
+[[Droop|minor-characters-and-npcs#droop]] is passed out in the hallway outside those chambers
 
-Tumutch and Dug are farther down the corridor about to go into the room that
+[[Tumutch]] and [[Dug]] are farther down the corridor about to go into the room that
 the owlbear came from.
 
-Pankas is goofing around outside the castle somewhere.
+[[Pankas]] is goofing around outside the castle somewhere.
 
 Okay, here we go.
 
@@ -80,7 +83,7 @@ north. He opens it wide and to reveal Dug, hammer raised and about to swing it
 crashing down on him.
 
 Dug sees Pankas wearing a big rubber nose, thick glasses, bushy eyebrows and a
-big mustache.
+big mustache. Possibly also a big poofy wig, but I'm not sure.
 
 **Dug:** Pankas?
 
@@ -109,7 +112,10 @@ glares at it and mutters, "Stupid hammer."
 At one point something hits Dug's shield and it rings with a loud gong heard
 throughout the castle.
 
-After they've cleared the room, they hear a deafening, terrible ringing from
+After they've cleared the room, they pause and look at each other and they're both
+like, hey, you know, we make a pretty good team. And that is called _foreshadowing._
+
+Suddenly they hear a deafening, terrible ringing from
 behind the door, and then hear someone fussing with the latch like they're
 about to open it.
 
@@ -118,9 +124,10 @@ hammer and prepares to smash whatever comes through the door.
 
 #### Fisty and Ducky
 
-Fisty and Ducky, Team Darkmagic, are still disguised as Froot the bugbear and
-Droot the goblin. They have just finished up selling Thagorith, drow agent of
-the Black Spider, a fake map with false directions to Rave Echo Cave.
+Fisty and Ducky, Team Darkmagic, soon to be Team _Fireball_ are still disguised
+as Froot the bugbear and
+Droot the goblin. They have just finished selling Thagorith, drow agent of
+the Black Spider, a fake map with false directions to [[Rave Echo Cave|Places#rave-echo-cave]].
 
 Thagorith nods, thanks them, stashes the map case, puts up her hood and leaves
 the room. Unseen by the two of them, her form wavers and warps and she suddenly
@@ -135,7 +142,7 @@ They hear a loud gong reverberating throughout the cave.
 **Fisty:** Yeah, let's go check that out. Maybe it's empanadas.
 
 **Ducky:** I'm so hungry I could eat a _double empanada!_ Wouldn't it be cool
-if that was a thing?
+if [[that was a thing|shadowrun-s01e02]]?
 
 They're like, Sweet, and exit the room.
 
@@ -155,17 +162,17 @@ beat him to the cave.
 
 Speaking of remembering..
 
-**Fisty:** Hey Ducky I mean Doot. The goblin. Do you feel like. Maybe we're
-forgetting something?
+**Fisty:** Hey Ducky I mean Doot. Doot the goblin, not Ducky the Gnome. Do you
+feel like. Maybe we're forgetting something?
 
-**Ducky:** I don't know Bugbear Fisty. There's kind of a lot going on at the
-moment.
+**Ducky:** I don't know Bugbear Fisty! There's kind of a lot going on at the
+moment, you know?
 
 **Fisty and Ducky, like that scene from Home Alone when the mom realizes
 they forgot Kevin:** GUNDREN!
 
-They scurry back to Grohl's chambers, and heal up Gundren and wake up Gundren,
-who freaks out to see a bugbear and a goblin hovering over him.
+They scurry back to Grohl's chambers, and heal up Gundren and wake him up,
+and he freaks out to see a bugbear and a goblin looming expectantly over him.
 
 **Fisty and Ducky:** Oh, right! Sorry about that! One second.. *They drop their disguises*
 
@@ -175,12 +182,12 @@ and they all leave the room together.
 ### Vengeance
 
 Fisty and Ducky and Gundren enter the hall from one side, and Dug and Tutmutch
-and Pankas enter from the other, just as Droop finally saws through the last of
+and Pankas enter from the other, all just in time to see Droop finally saw through the last of
 the bone and hoists Dave Grohl's head aloft.
 
-**Droop:** YES! I AM KING DROOP!
+**Droop:** YES! I AM KING DROOP! YESSSSS
 
-The Reserve tells Droop that the time for vengeance is now and tell him to lead
+The Reserve tells Droop that the time for vengeance is now and tells him to lead
 the way. Ducky gives him the _mask of several faces_ to help him with his
 intimidation factor.
 
@@ -190,30 +197,30 @@ They make their way through the kitchens. Ducky takes the time to try to
 befriend and hire Yeg, an improbably obese goblin chef, to work at the Stone
 Hill Inn. He declines and Ducky leaves him a business card.
 
-Droop dons the hideous face mask and wields the head of their dead king. Dug
+Droop dons the hideous face mask and wields the head of the goblins' dead king. Dug
 adds some thaumaturgy flair, rattling doors, booming voices, and flickering
 lights. All those present cower appropriately.
 
 **Gundren:** seriously wtf
 
-They continue into a study where Brute the one-eyed bugbear is sitting reading
+They continue on into a quiet, candle lit study where Brute the one-eyed bugbear is sitting reading
 a book of goblin poetry.
 
 Droop leaps forward in all his heinous glory.
 
 **Brute:** Oh my!
 
-**Droop:** *skewers Brute through his remaining eye, twists the blade, and
-leaves, cackling maniacally*
+Droop skewers Brute through his remaining eye, twists the blade, and
+runs away, cackling maniacally
 
 **Brute:** Oh no! No, not again! Oh, why does this keep happening?
 
-The Reserves takes the time to ridicule and chastise the ruined bugbear.
+The Reserve takes the time to ridicule and chastise the ruined bugbear.
 
 "Serves you right for killing his brother!"
 
 **Brute:** What are you talking about? Droop never had a brother! He's just a
-psychotic little goblin who likes hurting people
+psychotic little goblin who likes hurting people!
 
 **All:** ...
 
@@ -223,16 +230,19 @@ The Reserve decides to take their leave of Droop, having installed him as King
 of the Cragmaw. Ducky gets her mask back, and they say goodbye, never quite
 figuring out the truth.
 
+Just who _is_ Droop really?
+
 ### That Which Is Forged In Flame
 
-Exiting the castle and continuing on the path back to Pandelin, the team comes
-across a small gang of Cragmaw scouts coming their way down the trail.
+Exiting the castle and continuing on the path back to Pandelin, the team
+encounters a small gang of Cragmaw scouts coming their way down the trail.
 
 Both groups stop at the sight of each other.
 
 **Fisty:** Hey there, Cragmaws! You probably just want to continue on your way
 back to the castle and check out what's going on over there. We just killed
 Dave Grohl, freed this prisoner, and left Droop in charge. So, there's that.
+You best leave us alone and be on your way!
 
 **Ducky:** Yep! Step aside, boys!
 

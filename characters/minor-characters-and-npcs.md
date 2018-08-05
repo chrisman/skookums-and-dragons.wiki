@@ -117,6 +117,10 @@ disfigured Brute and cut out his eye. (Which is why he's on the run from Cragmaw
 All he needs to do now is finish the job. 
 With the help of some bigger and stronger allies.
 
+PLOT TWIST: [[Brute's story|17-vengeance#vengeance]] suggests that Droop made
+up that whole story and that he's just a weird little homocidal maniac. Who
+knows what the truth is!
+
 Knows the location of [[Cragmaw Castle|Places#cragmaw-castle]] and how to find
 [[Rave Echo Cave|Places#rave-echo-cave]].
 
