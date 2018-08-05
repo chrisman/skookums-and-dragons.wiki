@@ -124,7 +124,7 @@ hammer and prepares to smash whatever comes through the door.
 
 #### Fisty and Ducky
 
-Fisty and Ducky, Team Darkmagic, soon to be Team _Fireball_ are still disguised
+Fisty and Ducky, Team Darkmagic, soon to be Team _Fireball_, are still disguised
 as Froot the bugbear and
 Droot the goblin. They have just finished selling Thagorith, drow agent of
 the Black Spider, a fake map with false directions to [[Rave Echo Cave|Places#rave-echo-cave]].
