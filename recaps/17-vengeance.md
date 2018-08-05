@@ -58,7 +58,7 @@ saw off the bugbear's head.
 
 #### Pankas
 
-Pankas Dedas Catsup, master of disguise and deception, leader of the Bluebrand
+Pankas Dedas Katsewp, master of disguise and deception, leader of the Bluebrand
 Gang, and entertainer extraordinaire, is off in the woods somewhere, doing
 something.
 
