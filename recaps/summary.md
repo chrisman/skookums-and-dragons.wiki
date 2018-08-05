@@ -85,3 +85,7 @@ Here are all of the `tl;dr`s.
     the _Bloodshadow Tome_ and releases a few Shadows. They finally infiltrate
     the castle, kill Dave Grohl and a few henchgoblins, steal a map to Rave Echo
     Cave, and feed a false copy to Spiderman's toady. [[[...]|16-siege]]
+
+17. The team rescues Gundren from Cragmaw Castle and brings him safely to the
+    Stone Hill Inn. Droop gets his vengeance and is installed as king of the
+    Cragmaw. Dug and Tumutch start a cult?
