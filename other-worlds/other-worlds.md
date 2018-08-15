@@ -15,4 +15,6 @@ the "Keystone World" of [[Steel Reserve]].
 
 ## Tales From The Loop
 
-_coming soon_
+[[/files/tales-from-the-loop.png|relationships between the kids]]
+
+* [[S01E01|tftl-s01e01]]
