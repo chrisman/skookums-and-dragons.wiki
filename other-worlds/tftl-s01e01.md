@@ -1,6 +1,6 @@
 # episode one
 
-## Players
+## Kids
 
 * ziggy sanders - dug
 * Anders Skarsgärd - Eric
