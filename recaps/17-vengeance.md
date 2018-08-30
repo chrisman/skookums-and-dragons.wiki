@@ -297,4 +297,6 @@ pays the team a reward.
 
 This closes [#3](https://github.com/chrisman/skookums-and-dragons/issues/3).
 
+Got some potions from Glass Staff.
+
 _the end?_

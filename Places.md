@@ -30,6 +30,12 @@ is holding [[Gundren|minor-characters-and-npcs#gundren-rockseeker]].
 A cave in the woods full of goblins. The gang rescued
 [[Sildar|minor-characters-and-npcs#sildar-hallwinter]] from there.
 
+## Harpers Lodge
+
+An old hunting lodge in the middle of the woods.
+
+Every full moon, the Harpers meet there for presumably dark and nefarious culty reasons.
+
 ## Neverwinter
 
 That's where we started our quest.

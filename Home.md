@@ -34,7 +34,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 * [[Episode 14 - Dragon Paws|14-dragon-paws]]
 * [[Episode 15 - Buried Alive!|15-buried-alive]]
 * [[Episode 16 - Siege|16-siege]]
-* [[Episode 17 - Siege|17-vengeance]]
+* [[Episode 17 - Vengeance|17-vengeance]]
 
 ## Cliches
 

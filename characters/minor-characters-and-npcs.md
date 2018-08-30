@@ -34,6 +34,7 @@ Members:
 * Carl
 * Carl
 * Carl
+* Carl Johnson
 
 *DM's Note*: There were six of them, but you only learned the leader's name
 because he offered it up freely.
@@ -73,6 +74,13 @@ Work closely with bugbears and hobgoblins. Perhaps the Cragmaw is a
 multi-racial clan comprising all three groups?
 
 They have a thing for [[dire wolves|minor-characters-and-npcs#fab-four]].
+
+## Darin Ettermath
+
+Tree farmer. Told the gang about the blight at the
+[[Old Owl Well|Places#old-owl-well]].
+
+Reluctant participant in the heist at [[Harpers Lodge|Places#harpers-lodge]].
 
 ## Dendrar
 
@@ -140,6 +148,15 @@ A tribe of hooligan kobolds. They seem to worship or at least pay tribute to a
 green dragon that has been seen around Phandalin. They really roughed up Hiro's
 retainers and were caught [[pillaging The Gang's supplies|05-Dragons?-Dragons!#whisper-in-the-trees]]
 for dragon tribute.
+
+## Harpers
+
+probably cultists. (They check all the boxes.)
+
+They wear hooded robes and meet every full moon at the Lodge to do culty stuff.
+
+They were going to kill The Minstrel, and stole stuff from
+[[Darin Ettermath|minor-characters-and-npcs#darin-ettermath]].
 
 ## King Dave Grohl
 
@@ -225,6 +242,13 @@ his name :(
 *DM's Note*: His name was Klob, you monsters. He had a name - and a family.
 
 > *His name is Klobert Klobson. His name is Klobert Klobson.*
+
+## The Minstrel
+
+A red tiefling, bard, and very powerful mercenary currently working for the
+[[Zhentarim|minor-characters-and-npcs#zhentarim]].
+
+Was captured and about to be killed by the [[Harpers|minor-characters-and-npcs#harpers]]
 
 ## Nico and Franko
 Nico, half-orc, and Franko, son of Nico, were captured by the orcs at

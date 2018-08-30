@@ -5,11 +5,11 @@
 * yyyy.mm.dd
 * Present: [ players ]
 * Party:
-    * 🎸 Pankas, Wood Half-Elf Bard of Whispers
-    * 😈 Fisty, Tiefling Fiend Pact Warlock
-    * 🛠 Dug, Dwarf Forge Cleric
-    * 🛡 Tumutch, Human Vengence Paladin of the Silver Flame
-    * 🦆 Ducky, Gnome Wizard
+    * 🎸 Pankas Dedas, Wood Half-Elf Bard of Whispers
+    * 😈 Fisty McKnuckles, Tiefling Fiend Pact Warlock
+    * 🛠 Dug "Doorbane" Hammerhound, Dwarf Cleric of the Forge of the Silver Flame
+    * 🛡 Tumutch Dijon, Human Pallock of the Forge of the Silver Flame
+    * 🦆 Ducky, Gnome Necromancer
     * 🦎 Mayonez the Slav, Lizardfolk Drunken Master Monk
 
 ## Recap
