@@ -35,6 +35,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 * [[Episode 15 - Buried Alive!|15-buried-alive]]
 * [[Episode 16 - Siege|16-siege]]
 * [[Episode 17 - Vengeance|17-vengeance]]
+* [[Episode 18 - Shadow Run|18-shadowrun]]
 
 ## Cliches
 

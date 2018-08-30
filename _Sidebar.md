@@ -19,6 +19,7 @@ Recaps
   * [[Episode 15|15-buried-alive]]
   * [[Episode 16|16-siege]]
   * [[Episode 17|17-vengeance]]
+  * [[Episode 18|18-shadowrun]]
 
 Characters
   
@@ -34,4 +35,6 @@ Tactics
   * [[Shield Vault|team-tactic-shield-vault]]
 
 Other Worlds
-  * [[Shadowrun|other-worlds]]
+
+  * [[Shadowrun|other-worlds#shadowrun]]
+  * [[Tales From The Loop|other-worlds#tales-from-the-loop]]
