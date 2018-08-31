@@ -75,4 +75,4 @@ they determine a couple things.
 
 The cops show up ("EGG SALAD! EGG SALAD!") so the kids all run away and head
 back to the hideout to hang out before going to the library to research
-`IEC-4Z32`.
+`IEX-4Z32`.
