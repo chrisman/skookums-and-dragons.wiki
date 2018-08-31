@@ -1,10 +1,10 @@
 # episode one
 
-## Players
+## Kids
 
 * ziggy sanders - dug
-* onders - eric
-* ulrick - drey
+* Anders Skarsgärd - Eric
+* Ulric Skarsgärd - Drey
 * bobbi grey - mel
 * mickey truelove - chrisbrown
 
@@ -25,7 +25,7 @@ basically what happened was:
 - after the accident he became a recluse and no-one knows why
 - you all decide to visit him to either learn more about the birds or find out
   if hes the one that tampered with them
-- the gang leaves the hide out on their bikes and starts to make their way to
+- the gang leaves the hide out on their bikes (except Eric and Drey who are on skateboards; Eric is being pulled by Valkyrie, his German Shepherd) and starts to make their way to
   the "birdman's" house in the woods
 - on the way you get attacked by a gang of birds and Mel's character is injured
 - you notice that this gang of birds is made up of different birds than the
