@@ -23,7 +23,7 @@ Recaps
 
 Characters
   
-  * [[Player Characters|steel-reserve]]
+  * [[Player Characters|characters]]
   * [[Minor/Non-Player Characters|minor-characters-and-npcs]]
 
 Places
