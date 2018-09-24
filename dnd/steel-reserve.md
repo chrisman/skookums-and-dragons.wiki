@@ -45,7 +45,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 
 ## People and Places
 
-* [[Player Characters|steel-reserve]]
+* [[Player Characters|characters]]
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
 * [[Places]]
 
