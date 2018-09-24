@@ -4,11 +4,13 @@ This is the home for _Tabletop Thursday_ games.
 
 ## Schedule
 
-* 2018-09-20 - eberron
-
-* 2018-09-27 - tftl
+* 2018-09-27 - canceled
 
 * 2018-10-04 - dnd
+
+* 2018-10-11 - ???
+
+* 2018-10-18 - ???
 
 ## Our Games
 
