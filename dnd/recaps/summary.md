@@ -91,8 +91,8 @@ Here are all of the `tl;dr`s.
     Cragmaw. Dug and Tumutch start a cult? [[more|17-vengeance]]
 
 18. The gang infiltrates the [[secret hideout|Places#harpers-lodge]] of the
-    [[Harpers|minor-characters-and-npcs#harpers]], rescues [[The
-    Minstrel|minor-characters-and-npcs#the-minstrel]], and recovers some
+    [[Harpers|minor-characters-and-npcs#harpers]], rescues
+    [[The Minstrel|minor-characters-and-npcs#the-minstrel]], and recovers some
     powerful artifacts. [[more|18-shadowrun]]
 
 19. The gang descends into the underdark. [[more|19-descent]]
