@@ -46,7 +46,7 @@ After debating what to do and where to go they, once again, pick a random direct
 
 His name is Aysche. He says he knows his way around down here. Dug and Tumutch convince him to help them make their way out of his hell. He doesn't seem to have anything better to do, so he agrees.
 
-They follow the halfling's lead as he, blinded by the darkness, feels his way along the wall. Tumutch, also blind in the dark, struggles to follow. Dug, being able to see fine, walks casually behind them.
+They follow the halfling's lead as he, blinded by the darkness, feels his way along the wall. Tumutch, also blind in the dark, struggles to follow. Dug and Pankas, being able to see fine, walk casually behind them.
 
 # Double Ogre
 
