@@ -38,6 +38,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 * [[Episode 17 - Vengeance|17-vengeance]]
 * [[Episode 18 - Shadow Run|18-shadowrun]]
 * [[Episode 19 - Descent|19-descent]]
+* [[Episode 20 - Episode 20|20-episode-20]]
 
 ## Cliches
 
