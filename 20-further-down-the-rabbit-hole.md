@@ -1,4 +1,4 @@
-# 20: Episode 20: Further Down the Rabbit Hole
+# Episode 20: Further Down the Rabbit Hole
 
 ## Metadata
 
