@@ -12,7 +12,7 @@
 
 ## Recap
 
-**tl;dr:** The gang get's even more lost down in the underdark.
+**tl;dr:** The gang gets even more lost down in the underdark.
 
 ### From 5 to 3
 
