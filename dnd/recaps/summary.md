@@ -96,3 +96,5 @@ Here are all of the `tl;dr`s.
     powerful artifacts. [[more|18-shadowrun]]
 
 19. The gang descends into the underdark. [[more|19-descent]]
+
+20. The gang get's even more lost down in the underdark. [[more|20-further-down-the-rabbit-hole]]
