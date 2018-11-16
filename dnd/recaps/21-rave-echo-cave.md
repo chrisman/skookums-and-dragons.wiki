@@ -222,9 +222,9 @@ SURPRISE FIRE BALL and blasts them to pieces with with a flaming sphere of
 fiery destruction.
 
 A few survive. One bugbear climbs its way out of the chasm only for Tumutch to
-shove him back in to the inferno. Ducky fires a couple magic missiles into the
-drow who is somehow still standing, and then Yarno makes ready to fire a
-second, follow-up fireball.
+shove him back in to the inferno. "Nope! Get back in the flaming abyss!" Ducky
+fires a couple magic missiles into the drow who is somehow still standing, and
+then Yarno makes ready to fire a second, follow-up fireball.
 
 ### Glass Staff
 
