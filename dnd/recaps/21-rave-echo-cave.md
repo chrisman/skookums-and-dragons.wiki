@@ -82,6 +82,15 @@ back like that :(
 
 ### Chesendar Manor
 
+As they walk through the caves, Fisty shows Dug a trinket to identify, a dark
+nautilus shaped whistle kind of thing. Dug determines that it is a very magical
+item that when used at night will animate any dead nearby and bring them under
+the control of whoever blew the whistle for a period of time.
+
+Fisty's like, Oh that sounds cool! That sounds like something somebody else
+around here already does, and he gives a squinty eyed look at Ducky who doesn't
+notice it because she's too busy riding around on Thing-a-ma-jig.
+
 The gang winds and meanders through the tunnels until they emerge near the
 crevasse in the cave system under Chesendar Manor, near Yarno's hideout. Fancy
 that!
@@ -90,10 +99,10 @@ Tumutch blinks as he steps out into the light and as his eyes adjust he sees an
 animated skeleton with Ducky on its back, presumably mid-struggle and trying to
 choke it out or wrestle it down.
 
-With a cry (NECROMANCYYYYYYY!) Tumutch looses his sword and hacks at the
-skeleton. Ducky yells and tries to get him to stop but Tumutch just tells her
-to get out of the way. He's going to smite this skeleton and he doesn't want
-her to get in the way.
+With a cry ([NECROMANCYYYYYYY!](https://github.com/chrisman/skookums-and-dragons/wiki/cliches#necromancy))
+Tumutch looses his sword and hacks at the skeleton. Ducky yells and tries to
+get him to stop but Tumutch just tells her to get out of the way. He's going to
+smite this skeleton and he doesn't want her to get in the way.
 
 Basically a huge scuffle breaks out with both Ducky and Tumutch looking to the
 rest of the gang for support in getting Tumutch to settle down and in
@@ -188,16 +197,16 @@ much to the indifference of the zombie and the deep annoyance of Ducky.
 The boots Dug has procured from the zombie ("he doesn't need them any more!")
 turn out to be *Boots of Stridingn and Leaping* which is quite impressive. He
 gave them to Ducky to wear and she tried them on but didn't have the strength
-needed to get the most out of them, so she gave them back to Dug. And dug puts
-on the very fancy boots.
+needed to get the most out of them, so she gave them back to Dug. And Dug puts
+on the very [fancy boots](https://media.giphy.com/media/xv0zbNqjGkQzm/giphy.gif).
 
-![fancy-boots.gif](https://media.giphy.com/media/xv0zbNqjGkQzm/giphy.gif)
 
 On their walk through the caves they stumble across a room of five bugbears who
 seem to be reinforcing a barricade in the room and are "guarding against the
 undead". The group decides it doesn't need to fight 5 bugbears or a hoard of
 undead, so they expertly close the door again and walk away but not before
-Doorbane uses his doormancy to seal the door shut *forever.*
+Doorbane uses his [doormancy](https://github.com/chrisman/skookums-and-dragons/wiki/cliches#doorbane)
+to seal the door shut *forever* and seal them to their doom.
 
 The gang continued through the caverns with Thing-a-ma-jig the skeleton and
 Tippy Toes the zombie at the front of the pack. They continued across a weird
