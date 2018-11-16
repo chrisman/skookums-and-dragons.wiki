@@ -55,7 +55,7 @@ below. He's in another tunnel but there's no sign of the umberhulk. Tumutch
 soon crashes down on the ground beside him. Pankas lands lightly. The three of
 them begin to worry if they're ever going to make it out.
 
-# Double RIP
+### Double RIP
 
 They look for signs of Ducky for a while. There's none. They agree that they
 gave it a good effort and chalk it up as a loss. He's probably being eaten. RIP
@@ -63,7 +63,7 @@ Ducky.
 
 The Fisty book is probably being eaten along with him. RIP Fisty.
 
-# A helping, halfling hand
+### A helping, halfling hand
 
 After debating what to do and where to go they, once again, pick a random
 direction and start walking. They soon come up to a lit hole in the wall.
@@ -79,7 +79,7 @@ They follow the halfling's lead as he, blinded by the darkness, feels his way
 along the wall. Tumutch, also blind in the dark, struggles to follow. Dug and
 Pankas, being able to see fine, walk casually behind them.
 
-# Double Ogre
+### Double Ogre
 
 They emerge into a large cavern, the walls lined with 13 different tunnel
 entrances. In the middle is a giant ogre with the sniffles. They cautiously
@@ -106,7 +106,7 @@ Dug repeats that no, really, they should leave. Once again they disagree.
 
 Dug commands them both: "LEAVE". They agree and leave.
 
-# Behind door number 1
+### Behind door number 1
 
 The party continues their plan to get out out the underdark. Aysche says he
 knows the way, and leads them into one of the adjoined tunnels, still feeling
@@ -126,7 +126,7 @@ like the homeless monk is pretty good at fighting.
 Considering it's a dead end, they return to the main ogre room, and Aysche
 picks another tunnel. This time he's sure it's the one.
 
-# Behind door number 2
+### Behind door number 2
 
 They head down the second tunnel... it's going down hill, deeper underground.
 Dug and Tumutch aren't convinced it's the right one.
