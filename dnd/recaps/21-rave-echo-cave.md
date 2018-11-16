@@ -166,7 +166,7 @@ filled with feet which are presumably attached to some kind of human like
 person.
 
 He takes a deep breath and his voice booms and resonates and reverberates
-throughout the caves, HELLOOOO BOOOOOTS!
+throughout the caves, HELLOOOO FANCY BOOOOOTS!
 
 Fisty's jaw drops open.
 
@@ -188,7 +188,10 @@ much to the indifference of the zombie and the deep annoyance of Ducky.
 The boots Dug has procured from the zombie ("he doesn't need them any more!")
 turn out to be *Boots of Stridingn and Leaping* which is quite impressive. He
 gave them to Ducky to wear and she tried them on but didn't have the strength
-needed to get the most out of them, so she gave them back to Dug.
+needed to get the most out of them, so she gave them back to Dug. And dug puts
+on the very fancy boots.
+
+![fancy-boots.gif](https://media.giphy.com/media/xv0zbNqjGkQzm/giphy.gif)
 
 On their walk through the caves they stumble across a room of five bugbears who
 seem to be reinforcing a barricade in the room and are "guarding against the
@@ -225,6 +228,20 @@ things happen more or less at the same time.
 2. a dark, gnarled purple gem starts to appear at the end of the staff. It
    looks as though it has been there unseen and undetected for some time,
    twisting and working its way to the staff itself
+
+     Flashback!
+
+     >Yarno wakes up and is less than happy at his circumstances. He demands
+     >his staff back from Fisty and Fisty is like, "Ha, chump," and he flies
+     >away up into the air and out of reach and is all like, "Neener neener
+     >neener." Yarno makes some half-hearted threats but then is ultimately
+     >ready to just give up the staff and just go back home.
+
+     >Ducky and Dug convince Fisty--or they don't and he just decides on his
+     >own--to come back down and return the staff. Fisty
+     > [winks at Ducky and tosses Yarno his staff](https://www.youtube.com/watch?v=z5rRZdiu1UE).
+
+     [Ep. 15](https://github.com/chrisman/skookums-and-dragons/wiki/15-buried-alive#burial)
 
 3. Yarno's figure starts to warp and twist as he is pulled physically through
    the staff and perhaps into the purple gem at its tip, which then starts to

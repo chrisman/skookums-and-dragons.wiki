@@ -97,4 +97,9 @@ Here are all of the `tl;dr`s.
 
 19. The gang descends into the underdark. [[more|19-descent]]
 
-20. The gang gets even more lost down in the underdark. [[more|20-further-down-the-rabbit-hole]]
+20. The gang gets even more lost down in the underdark.
+    [[more|20-further-down-the-rabbit-hole]]
+
+21. The gang arrives in Rave Echo Cave. A couple undead creatures join the
+    party, and Yarno gets soul sucked into his staff.
+    [[more|21-rave-echo-cave]]
