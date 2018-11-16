@@ -125,6 +125,8 @@ to confront the Black Spider.
 The group travels for about two days and finally arrives the entrance to what
 can only be Rave Echo Cave.
 
+This closes [#13](https://github.com/chrisman/skookums-and-dragons/issues/13)
+
 When they enter the cave, they hear repeated rhythmic sounds at regular
 intervals similar to the sounds of a large body water of water approaching and
 then lapping up onto shore.
