@@ -6,13 +6,19 @@
 * Present:
 * Party:
     * 🎸 Pankas Dedas, Wood Half-Elf Bard of Whispers
-    * 😈 Fisty McKnuckles, Tiefling Fiend Pact Warlock
     * 🛠 Dug "Doorbane" Hammerhound, Dwarf Cleric of the Forge of the Silver Flame
     * 🛡 Tumutch Dijon, Human Pallock of the Forge of the Silver Flame
 
 ## Recap
 
 **tl;dr:** The gang gets even more lost down in the underdark.
+
+1. From 5 to 3
+2. Double RIP
+3. A helping, halfling hand
+4. Double Ogre
+5. Behind door number 1
+6. Behind door number 2
 
 ### From 5 to 3
 
