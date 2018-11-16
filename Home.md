@@ -20,3 +20,4 @@ This is the home for _Tabletop Thursday_ games.
 
 * [[Shadowrun]] - Cyberpunk Noir. Schemes and heists.
 
+* [[Other]] - one-shots
