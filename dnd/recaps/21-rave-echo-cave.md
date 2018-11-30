@@ -33,8 +33,8 @@ book as she has seen Fisty do. *Fisty, are you in there?*
 
 Elsewhere, in the Sunken Place, Fisty stands alone in the swirling shadows, and
 he hears Ducky's voice drift down from above. As he cries out in answer, Ducky
-cannot hear him, but sees the swirling ink on the pages resolve into the words
-he speaks. *I'm here!*
+cannot hear him, but sees the swirling ink on the pages begin to form his words.
+*I'm here!*
 
 She turns the book upside down and starts to shake it out, and then the book
 starts to jump and jolt in her hands as though it is shaking itself, and soon
@@ -53,19 +53,22 @@ there, poured from the pages of the book.
 ### Thing-a-ma-jig
 
 The gang starts to catch Fisty up as has become routine now when he reappears
-after having mysteriously disappeared, and Ducky looks around the cavern and
-notices all the bones of the bugbears' victims, bleached white and picked
-clean.
+after having mysteriously/violently disappeared into his book, and Ducky looks
+around the cavern and notices all the bones of the bugbears' victims, bleached
+white and picked clean.
 
 There's not any one full intact skeleton available, so Ducky starts to assemble
 a hodge-podge assortment of mismatched bones into a shape that is pretty much
 passable as human. There are a couple of extra gnome bits in there, and some
 dwarf bones. Several of the pieces probably came from actual humans. The
-overall effect is pretty patchwork and piecemeal. She starts to wave her hands
-over the bones and hum to herself.
+overall effect is pretty patchwork and piecemeal but Ducky feels proud of her
+work. She starts to wave her hands over the bones and hum to herself.
 
 The rest of the Reserve stops and looks over as the skeleton sits up in the
 dark and turns to regard Ducky.
+
+**Achievement!** After 21 sessions of dungeons and dragons, the party
+necromancer manages to do her first real bit of necromancy 🧟‍♂️
 
 > **Ducky (to the skeleton):** HELLO! Oh my goodness I am so happy you're here!
 > I'm Ducky and these are my friends Dug and Fisty and Pankas and Tumutch.
