@@ -2,14 +2,6 @@
 
 This is the home for _Tabletop Thursday_ games.
 
-## Schedule
-
-* 2018-10-04 - dnd
-
-* 2018-10-11 - tftl
-
-* 2018-10-18 - skookeron
-
 ## Our Games
 
 * [[Steel Reserve|steel-reserve]] - Our main DND game
