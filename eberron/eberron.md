@@ -5,6 +5,8 @@ technologies such as trains, skyships, and mechanical beings
 
 *heists!*
 
+our shadowrun campaign turned into our eberron campaign when we determined that shadowrun is *way too complicated* and we all already know how to play dnd.
+
 ## Cast
 
 - Allistar von Goldsworth
