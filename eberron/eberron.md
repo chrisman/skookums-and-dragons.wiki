@@ -20,7 +20,6 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 - 001: ???
 
-- 002: something something burned down a tent?
+- 002: [Chaos Is Our God](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes) something something burned down a tent?
 
-- 003: the gang catches the octopus ferry to the Mourning and heists the Sword
-  of Blades from the Lord of Blades
+- 003: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
