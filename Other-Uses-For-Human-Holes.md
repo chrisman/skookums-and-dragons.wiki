@@ -1,1 +1,1 @@
-placeholder
+TLDR; the gang catches the octopus ferry to the Mourning and heists the Sword of Blades from the Lord of Blades in the Kingdom of Blades
