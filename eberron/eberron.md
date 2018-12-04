@@ -9,12 +9,12 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 ## Cast
 
-- Allistar von Goldsworth
-- Bones
-- Glitch
-- w01f-0005
-- Rusty Spades
-- Yeet
+- 🤦‍♂️ Allistar von Goldsworth
+- 🤖 Bones
+- 🤖 Glitch
+- 🤖 w01f-0005
+- 🤖 Rusty Spades
+- 🤖 Yeet
 
 ## Episodes
 
