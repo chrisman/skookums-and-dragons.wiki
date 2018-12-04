@@ -18,8 +18,6 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 ## Episodes
 
-- 001: ???
+- 001: [Chaos Is Our God](https://github.com/chrisman/skookums-and-dragons/wiki/Chaos-Is-Our-God)
 
-- 002: [Chaos Is Our God](https://github.com/chrisman/skookums-and-dragons/wiki/Chaos-Is-Our-God)
-
-- 003: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
+- 002: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
