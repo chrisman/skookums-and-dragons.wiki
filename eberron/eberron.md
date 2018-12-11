@@ -27,4 +27,4 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 * Places
 * Events
 * Houses
-* Kingdoms
+* [Kingdoms](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Kingdoms)
