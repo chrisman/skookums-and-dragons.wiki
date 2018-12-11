@@ -24,3 +24,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
+* Places
+* Events
+* Houses
+* Kingdoms
