@@ -29,8 +29,6 @@ They ~fight~ do crime!
 
 - 002: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
 
-- 003: the gang catches the octopus ferry to the Mourning, kind of kidnaps their own handler thrusting w01f into the spotlight, and heists the Sword of Blades from the Lord of Blades
-
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
 * Places
