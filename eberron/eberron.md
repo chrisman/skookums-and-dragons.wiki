@@ -9,7 +9,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 ## Cast
 
-- 🤦‍♂️ Allistar von Goldsworth: He's a very wealthy socialite with a fractured personality!
+- 🤦‍♂️ Allistar von Goldsworth: He claims to be a very wealthy socialite with a fractured personality!
 
 - 🤖 Bones: He's a food service bot who doesn't really understand human food!
 
