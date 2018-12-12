@@ -1,1 +1,1 @@
-TLDR; the gang catches the octopus ferry to the Mourning and octopus-heists the Sword of Blades from the Lord of Blades in the Kingdom of Blades
+TLDR; the gang catches the octopus ferry to the Mourning, kind of kidnaps their own handler thrusting w01f into the spotlight, and octopus-heists the Sword of Blades from the Lord of Blades in the Kingdom of Blades 🐙
