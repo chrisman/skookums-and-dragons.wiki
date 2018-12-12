@@ -9,12 +9,17 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 ## Cast
 
-- Allistar von Goldsworth
-- Bones
-- Glitch
-- w01f-0005
-- Rusty Spades
-- Yeet
+- Allistar von Goldsworth: He's a very wealthy socialite with a fractured personality!
+
+- Bones: He's a food service bot who doesn't really understand human food!
+
+- Glitch: He has bagpipe nipples!
+
+- w01f-0005: He's a sniper! *target acquired*
+
+- Rusty: He's a rusted out, moss covered transformer!
+
+They ~fight~ do crime!
 
 ## Episodes
 
@@ -22,5 +27,4 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 - 002: something something burned down a tent?
 
-- 003: the gang catches the octopus ferry to the Mourning and heists the Sword
-  of Blades from the Lord of Blades
+- 003: the gang catches the octopus ferry to the Mourning, kind of kidnaps their own handler thrusting w01f into the spotlight, and heists the Sword of Blades from the Lord of Blades
