@@ -1,0 +1,1 @@
+TLDR; The gang crashes a celebration hosted by the survivors of Cyre. They immediately split up, attempt to rob them, and end up destroying a tent. Somehow they came out the other side as heroes 🤷‍♂️ 
