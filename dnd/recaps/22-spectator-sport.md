@@ -46,7 +46,7 @@ Dagger Eyes sees a room full of dead bodies and a floating skull wreathed in fla
 
 So everybody decides to go visit the skull!
 
-First though they send Thing-a-ma-jig as an enjoy because he too is a skull, with a skeleton body, and maybe they'll get along great. But they don't. Thing-a-ma-jig gets in there and the skull just ignores him and he doesn't have any further instructions so he just stands there, and a whole lot of nothing ensues.
+First though they send Thing-a-ma-jig as an envoy because he too is a skull, with a skeleton body, and maybe they'll get along great. But they don't. Thing-a-ma-jig gets in there and the skull just ignores him and he doesn't have any further instructions so he just stands there, and a whole lot of nothing ensues.
 
 So everybody heads in and the skull goes friggin nuts and raises eight of the bodies up so now there's a bunch of angry zombies *and* a flaming skull and so now it's clobbering time.
 
