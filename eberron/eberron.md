@@ -17,7 +17,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 - 🤖 w01f-0005: He's a sniper! *target acquired*
 
-- 🐙  Rusty Spades: He's a rusted out, moss covered transformer!
+- 🐙  [[Rusty Spades]]: He's a rusted out, moss covered transformer!
 
 - 🤖 Yeet: He's also a robot!
 
