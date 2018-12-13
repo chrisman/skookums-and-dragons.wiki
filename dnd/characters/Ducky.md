@@ -1,36 +1,29 @@
 # Ducky
 
+The lovable lich
+
 > All my friends call me Ducky!
+>
+> -Ducky
 
--Ducky
-
-* <https://www.dndbeyond.com/profile/actualcannibalchrisbrown/characters/1769708>
-* [[character sheet|/files/ducky.pdf]]
+- Loves: people, breakfast, knowledge
+- Hates: secrets, authority, meanies
 
 ## Appearance
 
-Ducky is small. About three feet tall. Huge nose. Dark skin. Frizzy,
-straw-colored hair that sticks out in all directions.
+Ducky is small. About three feet tall. Huge nose. Dark skin. Frizzy, straw-colored hair that sticks out in all directions.
 
-She wears a long, white lab coat over blue surgical scrubs. She grips a wand in
-one hand and in the other clutches a patient file. She's in her prime, about
-300 years old.
+~She wears a long, white lab coat over blue surgical scrubs. She grips a wand in one hand and in the other clutches a patient file.~ She wears dark, dusty robes. In one hand she clutches a dark wood staff that seems to be oozing a dark red viscous fluid. In the other she grips a thick tome that seems to be bound in human flesh and which emenates a dark energy. Around her neck she wears one severed finger on a string. She smile warmly at you.
+
+She's in her prime, about 300 years old.
 
 She's got a tattoo:
 
-On the back of her left hand curls a serpent's tongue, flicking forth from the
-gaping mouth of a large black snake. The body of the snake, covered by the
-sleeve of her coat, curls up and around, encircling the entire length of her
-arm before terminating in a thin tendril of a tail which curls around her left
-collarbone. The huge snake is a [symbol of
-healing](https://en.wikipedia.org/wiki/Rod_of_Asclepius) that she got early on
-during her days as a student at [insert learning institution here].
+On the back of her left hand curls a serpent's tongue, flicking forth from the gaping mouth of a large black snake. The body of the snake, covered by the sleeve of her coat, curls up and around, encircling the entire length of her arm before terminating in a thin tendril of a tail which curls around her left collarbone. The huge snake is a [symbol of healing](https://en.wikipedia.org/wiki/Rod_of_Asclepius) that she got early on during her days as a student at [insert learning institution here].
 
 ## Backstory
 
 <details>
-
-<summary>click to expand</summary>
 
 Ducky used to be a gifted surgeon.
 
@@ -153,14 +146,3 @@ Ducky is chaotic good.
   oppressed people than allow them continue to be exploited by an overlord.
   Possibly this world view was shaped by the rigid and unfair taboos and
   societal rules of that lead to her expulsion from [insert learning institution here].
-
-## Ducky's Wand
-
-It looks like a scalpel.
-
-## Ducky's Spellbook
-
-A doctor's clipboard with prepared spells clipped to the board, and it has one
-of those little metal file boxes on the backside of the clipboard to hold files
-and other spells that haven't been prepared yet, in addition to cantrips and
-rituals that she knows pretty well but may need to refer to from time to time.
