@@ -13,7 +13,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 - 🤖 Bones: He's a food service bot who doesn't really understand human food!
 
-- 🤖 Glitch: He has bagpipe nipples!
+- 🤖 Glitch: He has bagpipe nipples and a fancy purple hat!
 
 - 🤖 w01f-0005: He's a sniper! *target acquired*
 
