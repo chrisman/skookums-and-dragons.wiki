@@ -103,3 +103,7 @@ Here are all of the `tl;dr`s.
 21. The gang arrives in Rave Echo Cave. A couple undead creatures join the
     party, and Yarno gets soul sucked into his staff.
     [[more|21-rave-echo-cave]]
+
+22. The gang fights a bunch of undead and aberrations and finally comes face
+    to face with the *la araña negra*
+    [[more|22-spectator-sport]]

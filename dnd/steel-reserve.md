@@ -40,6 +40,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 * [[Episode 19 - Descent|19-descent]]
 * [[Episode 20 - Further Down The Rabbit Hole|20-further-down-the-rabbit-hole]]
 * [[Episode 21 - Rave Echo Cave|21-rave-echo-cave]]
+* [[Episode 22 - Spectator Sport|22-spectator-sport]]
 
 ## Cliches
 
