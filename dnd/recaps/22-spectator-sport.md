@@ -1,4 +1,4 @@
-# Episode 22: title
+# Episode 22: Spectator Sport
 
 ## Metadata
 
