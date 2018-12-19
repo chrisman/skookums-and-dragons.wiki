@@ -233,7 +233,7 @@ Ducky rushes forward and joins Dug and Tumutch in the Sildar/undead fray as the 
 
 Tumutch continues to be some new kind of unholy terror. Something wicked happens and arcane flame shoots from Tumutch's hand, into Sildar's helmet. Screams and foul acrid smoke start to pour out of his armor. And it just doesn't stop. Tumutch continues to pin him down. The flames continue to pour from Tumutch into Sildar. And Sildar continues to roast inside his own armor until he stops screaming and stops moving, and starts to dissolve into friggin dust.
 
-Tumutch isn't done. He starts commanding the undead around him to attack each other. As they swarm and move around him, he lops off their heads. But as he moves through the crowd of them they don't seem to notice he's there. Ducky looks at him with awe and open admiration, still stupified, but still able to appreciate his command of the undead.
+Tumutch isn't done. He starts commanding the undead around him to attack each other. As they swarm and move around him, he lops off their heads. But as he moves through the crowd of them they don't seem to notice he's there. Ducky looks at him with awe and open admiration, still stupefied, but still able to appreciate his command of the undead.
 
 Meanwhile, Fisty and the Spider are still facing off and they've just seen Tumutch immolate Sildar into ash and wade through a river of undead like its nothing.
 
