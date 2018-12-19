@@ -88,17 +88,17 @@ He walks up and caresses the door lovingly, and then hauls back and thwaks the d
 Tumutch stomps over to Ducky.
 
 >**Tumutch:** You need to put the glass staff up there in that thing.
-
+>
 >**Ducky:** Hmm, that feels like a "no" to me, big buddy. I don't know what you've got going on over there with your "Let me stick my face down in the fires" thing, but I need this staff for my research.
 >
 >I'm pretty much over Yarno. I already know everything that he could teach me. But this *staff* represents very powerful magic that I *don't* understand yet. I need to keep it and research phylacteries and capturing souls and stuff. This could be a huge breakthrough for me. All I've managed to do so far is animate meat puppets. But manipulating *the soul*, well this could be what I finally need to conquer death itself. To vanquish *death*, Tumutch. The last thing holding humanity back! Imagine it!
-
+>
 >**Tumutch:** ... yeah, you need to put the glass staff up there in that thing.
-
+>
 >**Ducky:** 😐
-
+>
 >**Flame:** 🤦🏽‍♂️
-
+>
 >**Flame (revealing itself to Ducky):** omg look. okay here's the deal...
 
 ## Town Master
@@ -129,37 +129,37 @@ Plan A:
 ```
 
 >**Dug:** I'm Dug Hammerhound, and this is my Metal Militia! You should work for us.
-
+>
 >**Black spider:** Ha, yeah no that's not going to happen. Is it, Sildar?
-
+>
 >**Steel Reserve (all in unison):** S-s-sildar?
 
 The one-armed giant reaches up and removes his mask, revealing the face of [Sildar Hallwinter](https://github.com/chrisman/skookums-and-dragons/wiki/minor-characters-and-npcs#sildar-hallwinter)
 
 >**Pankas:** Booooo, you suck!
-
+>
 >**Ducky:** Wow, Sildar, you look great! We've been looking for you! How have you been?
-
+>
 >**Sildar:** 🙄
-
+>
 >**Fisty (paralyzed):** ...
-
->**Tumutch:** He still has one arm.
+>
+>**Tumutch:** He still only has one arm.
 
 Dug repeats his offer to the black spider.
 
 >**Dug:** Look, we've been one step ahead of you the entire time. We took out Dave Grohl. We took out the Red Brand and Glass Staff. We have our own replacement gang, the Blue Brand. We stole the map to the caves right out from under you and found our way here. We killed all the undead protecting the forge. We're obviously better at all of this than you. Why don't you join us and maybe we can teach you a few things?
-
+>
 >**Black spider:** Yeah, how about no?
-
+>
 >**Dug:** I'm pretty sure we can all get what we want here without anybody having to die. Tumutch and I can figure out how to work the forge, and-
-
+>
 >**Black spider:** Your idiot friend over there? The one who thinks he can talk to fire?
-
+>
 >**Tumutch:** *smiles and waves*
-
+>
 >**Ducky:** His *name* is *Tumutch!* Oh! But you're right! We should do introductions! Okay, you can call me Ducky. (All my friends call me Ducky.) You met Dug. This is Pank-
-
+>
 >**Black spider:** Oh my god, you're all idiots. Sildar, kill them all.
 
 Sildar unsheathes his longsword, holding it in a reverse grip, and lunges forward.
@@ -206,7 +206,7 @@ Ducky is having second thoughts about all this and reaches up with her blood ooz
 Ducky extends her staff to Tumutch for him to climb down, the same way that he extended his glaive for her. He doesn't need it though because he's massive, and he just steps down onto the edge of the forge and back down onto the ground.
 
 >**Tumutch (to Ducky):** Don't. Do. That.
-
+>
 >**Ducky:** Okay.
 
 Fisty and Dug and Pankas are pretty much fighting off the spiders, more of which continue to drop from the ceiling. They've all been webbed and poisoned a couple times, but it's not that bad. Even Fisty is able to flex his tiny muscles and break out of the webs.
@@ -220,7 +220,7 @@ Black Spider blinks. "Oh."
 Fisty grabs him by the collar and gets out his fireball finger.
 
 >**Black Spider:** Fool! You'll destroy us both!
-
+>
 >**Fisty:** Yippee ki-yay
 
 And Fisty hurls a fireball at their feet, engulfing them both in flame. Fisty dodges to the side at the last minute, avoiding most of the blast. And the little bit of fire that does touch him--while it does set him aflame--doesn't really seem to harm him or bother him that much. In fact he just grins and laughs as we watches the Spider burn.
@@ -237,23 +237,23 @@ Tumutch isn't done. He starts commanding the undead around him to attack each ot
 
 Meanwhile, Fisty and the Spider are still facing off and they've just seen Tumutch immolate Sildar into ash and wade through a river of undead like its nothing.
 
-**Black Spider:** Seriously wtf, who are you people? Okay, okay. Yeah maybe we can work together. Just. Just finish off those undead since it looks like they just bounce off your paladin. And then we can talk.
-
-**Fisty:** 🖕😈🖕
+>**Black Spider:** Seriously wtf, who are you people? Okay, okay. Yeah maybe we can work together. Just. Just finish off those undead since it looks like they just bounce off your paladin. And then we can talk.
+>
+>**Fisty:** 🖕😈🖕
 
 Fisty gives him a couple of eldritch blasts to the face.
 
-**Black Spider:** Arrrgh, dammit! I hate you people!
+>**Black Spider:** Arrrgh, dammit! I hate you people!
 
 He slams his staff into the ground and his limbs grow strange and spindly and oddly jointed, and he sprints up the nearest column like a spider, trying to escape.
 
-**Fisty (flexing his wings):** Worst criminal mastermind ever.
+>**Fisty (flexing his wings):** Worst criminal mastermind ever.
 
 He flies up next to the spider.
 
-**Black Spider:** Riiight. Wings. I knew you had wings. Shoot.
-
-**Fisty:** 🖕😈🖕
+>**Black Spider:** Riiight. Wings. I knew you had wings. Shoot.
+>
+>**Fisty:** 🖕😈🖕
 
 A couple more blasts at the spider's feet, and he loses his grip and falls.
 
@@ -286,17 +286,17 @@ The Reserve gathers around the forge. The entity which the Black Spider had no h
 >Until, that is, Elhorn tricked me and sacrificed my body to the forge and captured my soul here. Now my powers augment the forge.
 >
 >Look, I'll tell you what. See that vault over there?
-
+>
 >**Dug:** Yes.
-
+>
 >**Flame:** You can have whatever is in there and then I'm really going to ask that you leave-
-
+>
 >**Dug:** That's my vault. Whatever is behind that door is already mine.
-
+>
 >**Flame:** What? You can't possibly-
-
+>
 >**Dug:** *swings Lockpick at the vault and the door swings open*
-
+>
 >**All:** That's so Doorbane!
 
 The team recovers Lightbringer, the hammer of the god of dawn. And Dragonguard, the magical golden breast plate. And some other trinkets and treasures. They find some papers and documents that hint at potential future endeavors and possible additional adventures.
