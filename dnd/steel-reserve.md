@@ -41,6 +41,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 * [[Episode 20 - Further Down The Rabbit Hole|20-further-down-the-rabbit-hole]]
 * [[Episode 21 - Rave Echo Cave|21-rave-echo-cave]]
 * [[Episode 22 - Spectator Sport|22-spectator-sport]]
+* [[Episode 23 - The End|23-the-end]]
 
 ## Cliches
 
