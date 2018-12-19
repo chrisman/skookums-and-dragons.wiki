@@ -13,6 +13,8 @@
 
 **tldr:** Several storylines come together during the epic final fight against the Black Spider
 
+## Slow clap
+
 The gang stands over the body of the spectator and behind them they hear a slow ominous clap.
 
 They all turn and see a huge armored figure, mostly obscured by an even larger shield, plodding slowly and deliberately toward them. The figure itself is not clapping, but the clapping seems to be coming from it. It stops a few feet away and the giant shield slowly pivots open to the side to reveal a giant one-armed behemoth of a man. The single arm is not, as one might expect, holding the giant shield, but is instead resting on the pummel of an enormous longsword that had until now been obscured by the shield. The shield is held aloft _as though_ held by the creature's other arm. But again, there is no arm there to hold it up. Instead, there is a large, glowing, pulsing gem embedded into the giant's shoulder socket. And it seems that whenever the creature needs to or wishes to move the shield, a crackle of edritch energy erupts from the gem, and then the shield moves as though attached to an invisible arm attached to its shoulder.
