@@ -1,1 +1,1 @@
-![Breland and Cyre area map](https://imgur.com/g78toRj)
+![Breland and Cyre area map](https://s3.amazonaws.com/betterdndtimer/BrelandAndCyre.png)
