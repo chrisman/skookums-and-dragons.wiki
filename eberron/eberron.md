@@ -31,7 +31,7 @@ They ~fight~ do crime!
 
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
-* Places
+* []Places]()
 * Events
 * Houses
 * [Kingdoms](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Kingdoms)
