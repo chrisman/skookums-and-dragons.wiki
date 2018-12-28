@@ -7,7 +7,7 @@ The largest and most powerful nation after the Last War. They have allowed the s
 
 ## Zilargo
 ### Capital: Korranberg
-Home nation of the gnomes. Their capital city is built into the southern face of Mt. Waremange in the Zil Hills. The primary currency used on the continent finds it's root here.
+Home nation of the gnomes. Their capital city is built into the southern face of Mt. Waremange in the Zil Hills. The primary currency used on the continent finds it's roots here.
 
 ## Darguun
 ### Capital: Rhukaan Draal
