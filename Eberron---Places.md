@@ -19,7 +19,7 @@ Formerly, this large piece of land belonged to the nation of Cyre, and as far as
 
 ## Valenar
 ### Capital: Taer Valaestas
-Ruled by an army of warrior elves, this former Cyrian land remains relatively untouched by the chaos of the Last War. Settlers from all nations are welcome, but are subject to searches and inspection by unchecked elf warbands. Anyone caught flying the Cyrian colors is quickly disappeared.
+Ruled by an army of warrior elves, this former Cyrian land remains relatively untouched by the chaos of the Last War. Settlers from all nations are welcome, but are subject to searches and inspection by unchecked elven warbands. Anyone caught flying the Cyrian colors is quickly disappeared.
 
 ## Droaam
 ### Capital: The Great Crag
