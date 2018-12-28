@@ -11,11 +11,11 @@ Home nation of the gnomes. Their capital city is built into the southern face of
 
 ## Darguun
 ### Capital: Rhukaan Draal
-Often referred to as the "Goblin Nation". This land was taken by from Cyre late in the Last War by the Ghaal'dar clan and remains under hobgoblin rule to this day.
+Often referred to as the "Goblin Nation". This land was taken from Cyre in the Last War by the Ghaal'dar clan and remains under hobgoblin rule to this day.
 
 ## The Mournland
 ### Capital: None
-Formerly, this large piece of land belonged to the nation of Cyre, and as far as anyone is concerned, they can keep it. Today, it sits a ruined wasteland of corpses that refuse to rot, warforged raiding parties, and monstrosities that wander through it's empty towns and petrified forests.
+Formerly, this large piece of land belonged to the nation of Cyre, and as far as anyone is concerned, they can keep it. Today it sits a ruined wasteland of corpses that refuse to rot, warforged raiding parties, and monstrosities that wander through it's empty towns and petrified forests.
 
 ## Valenar
 ### Capital: Taer Valaestas
