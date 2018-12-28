@@ -23,6 +23,6 @@ Ruled by an army of warrior elves, this former Cyrian land remains relatively un
 
 ## Droaam
 ### Capital: The Great Crag
-Late in the Last War, the Daughters of Sora Kell united the monsters of the realm and claimed the wasteland to the west of The Fence (also known as the Graywall Mts). Theses hags seemed to have accomplished the impossible, but few people think this monstrous alliance will last. One can only hope The Fence will contain it's fallout.
+Late in the Last War, the Daughters of Sora Kell united the monsters of the realm and claimed the wasteland to the west of The Fence (also known as the Graywall Mts.) Theses hags seem to have accomplished the impossible, but few people think this monstrous alliance will last. One can only hope The Fence will contain it's fallout.
 
 Droaam's second largest city, Graywall, acts as a neutral zone for all people to meet for trade as well as a haven for both organized and extremely disorganized crime.
