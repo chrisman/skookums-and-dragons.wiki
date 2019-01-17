@@ -29,6 +29,8 @@ They ~fight~ do crime!
 
 - 002: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
 
+- 003: [Working Title](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
+
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
 * [Places](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Places)
