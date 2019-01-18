@@ -19,7 +19,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 - 🐙  [[Rusty Spades]]: He's a rusted out, moss covered transformer!
 
-- 🤖 Yeet: He's also a robot!
+- 🤖 Yeet: He's a robot with anger issues!
 
 They ~fight~ do crime!
 
@@ -28,6 +28,8 @@ They ~fight~ do crime!
 - 001: [Chaos Is Our God](https://github.com/chrisman/skookums-and-dragons/wiki/Chaos-Is-Our-God)
 
 - 002: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
+
+- 003: 
 
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
