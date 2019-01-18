@@ -4,7 +4,7 @@
 
 The river runs North to South, so therefore the small creek runs into the castle and flows gently West to East.
 
-[Edited map layout with party location](https://docs.google.com/drawings/d/1f4k0XWVkpCa0y5vy1F0mWvFmUayxXd6mO45ctIaKF-k/edit)
+[Edited map layout with party location](https://docs.google.com/drawings/d/1N263P5y52P3WjT_LBiMUpC6rOF3ao2CHf_SQnlLebks/edit?usp=sharing)
 
 w01f drops prone and uses his advanced military training to crawl desperately in the direction of the hole that Rusty used to exit the room.
 
