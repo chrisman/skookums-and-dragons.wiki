@@ -46,11 +46,15 @@ Glitch tells Juggernaut to go protect Hat Guy at all costs. So Juggernaut runs o
 
 After a few rounds, Hat Guy wasn’t looking good but Juggs was still quite untouched. A group of Warforged burst out from the castle and started investigating the Human Hole. Given Juggs’ new order to protect Hat Guy like a turtle, the team decided that further combat wasn’t necessary and fled north. w01f dropped a smoke grenade to assist the escape, like a boss.
 
-Hut shingles are blades. White-painted Warforged are in huts sharpening small swords.
+## City of Blades
+
+They cross the bridge and approach the city with the shimmering glittering rooftops.
+
+Hut shingles are blades. White-painted Warforged are in huts sharpening small swords, chanting
 “We are the blade. You are the fist.” Nope, not weird. This is fine.
 Bones covered everyone with “powdered sugar” in hopes of making the team look like allies to those warforged.
 
-Rusty cast Talk with Animals to investigate our chances of success, but there is mostly carcasses of wildlife. He buries the badger he finds using his Shovel of Spades.
+Rusty cast Talk with Animals to investigate our chances of success, but there is mostly carcasses of wildlife. He buries the badger he finds using his Shovel of Spades and gains one _Depression Point_ over the fact that there is no plant life or animal life in this cursed land.
 
 Allistar/Gud begins leading the group through town. Near the end of the village, the group began getting questioned about their intentions. Apparently the current warforged do not enter the City of Metrol (rickety castle) out of fear. (Of what?)
 
@@ -58,7 +62,7 @@ Rusty sneaks the Sword of Blades to Allistar, who then tries to convince the nat
 
 Sword of blades appears like a normal long sword but also has 2 one inch spikes on the handle. While waving it like a child with a rattler, he inadvertently cast … something. This startled everyone in the area. There was lots of blood. One poor soul decided to join the group. He was lovingly dubbed Tiny Sword.
 
-They entered the town. There was a weird man standing near a statue with a tattered glamor-weave, which is a common material in this town. While Allistar/Gud tried to convince Tiny Sword to chat with the weird man, Rusty approaches him (Dora).
+They entered the town. There was a weird man with a huge beard standing near a statue with a tattered glamor-weave, which is a common material in this town. While Allistar/Gud tried to convince Tiny Sword to chat with the weird man, Rusty approaches him (Dora).
 
 While chatting with him, Bones notices 
 Several dog-like man-beasts appear and surround the group.
