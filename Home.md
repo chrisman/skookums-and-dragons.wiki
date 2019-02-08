@@ -1,4 +1,4 @@
-# 🎲 Welcome to the skookums-and-dragons wiki! 🎲
+# 🎲🎲 Welcome to the skookums-and-dragons wiki!
 
 This is the home for _Tabletop Thursday_ games.
 
