@@ -1,26 +1,26 @@
-# 🎲🎲 Welcome to the skookums-and-dragons wiki!
+# 🎲 Welcome to the skookums-and-dragons wiki! 🎲
 
 This is the home for _Tabletop Thursday_ games.
 
 ## Schedule
 
-First draft of the 2019 schedule:
+Current draft of the 2019 schedule:
 
-- Regular D&D on the 1st thursday
-- Eberron on the 2nd
-- ~TFTL on the 3rd~
-- TTT on the last
-- For weeks with 5 thursdays (May, Aug & Oct) we can either move one of the campaigns to the 4th week for optimal attendance or have that week off
-- Sessions that fall on or around major holidays (there are 5) move to Tuesday (placeholder day until after the planning meeting)
+### <abbr title="table top role playing games">TTRPG</abbr>
+- Eberron on the 1st thursday
+- War Most Cold/Dragon Heist on the 2nd
+- One shots/mini-campaigns on the 3rd?
 
-## Our Games
+### Table Top Tuesday
+- Last Tuesday of the month
 
-* [[Steel Reserve|steel-reserve]] - Our main DND game
+## Current Games
 
-* [[Tales From The Loop]] - kids solving mysteries!
+- [[Eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
 
-* [[Eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
+## Archived Games: complete, retired, or abandoned
 
-* [[Shadowrun]] - Cyberpunk Noir. Schemes and heists.
-
-* [[Other]] - one-shots
+- [[Steel Reserve|steel-reserve]] - Our first D&D campaign
+- [[Tales From The Loop]] - kids solving mysteries!
+- [[Shadowrun]] - Cyberpunk Noir. Schemes and heists.
+- [[Other]] - one-shots
