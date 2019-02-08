@@ -1,4 +1,4 @@
-# eberron
+# Whispers In The Dark
 
 fantasy with pulp and dark adventure elements, and some non-traditional fantasy
 technologies such as trains, skyships, and mechanical beings
