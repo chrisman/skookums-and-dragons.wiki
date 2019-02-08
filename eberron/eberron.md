@@ -31,7 +31,7 @@ They ~fight~ do crime!
 
 - 003: [City of Blades](https://github.com/chrisman/skookums-and-dragons/wiki/City-Of-Blades)
 
-- 004: ???
+- 004: [[Metrol]]
 
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
