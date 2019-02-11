@@ -2,7 +2,7 @@
 
 Our main DND game
 
-* Current Team: [[Steel Reserve|characters]]
+* Current Team: [Steel Reserve](https://github.com/chrisman/skookums-and-dragons/wiki/characters)
 * Current campaign: [Lost Mine of Phandelver][campaign]
 * [Theme Song](https://www.youtube.com/watch?v=dCK_7hrgQwU)
 
@@ -49,7 +49,7 @@ The story so far: [[a brief summary|summary]] of the entire adventure.
 
 ## People and Places
 
-* [[Player Characters|characters]]
+* [Player Characters](https://github.com/chrisman/skookums-and-dragons/wiki/characters)
 * [[Minor and Non-Player Characters|minor-characters-and-npcs]]
 * [[Places]]
 
