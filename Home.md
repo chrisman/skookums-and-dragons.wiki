@@ -17,8 +17,8 @@ Current draft of the 2019 schedule:
 ## Current Games
 
 - [[Eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
-- [[A War Most Cold|war-most-cold]]
-- [[Waterdeep: Dragon Heist|dragon-heist]]
+- [[A War Most Cold|war-most-cold]] - Five years after a tenuous cease fire agreement in the decade long Civil War, tensions are high across all of Erandria
+- [[Waterdeep: Dragon Heist|dragon-heist]] - Half a million gold coins are hidden somewhere in Waterdeep.
 
 ## Archived Games: complete, retired, or abandoned
 
