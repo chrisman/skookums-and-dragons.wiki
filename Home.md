@@ -7,10 +7,10 @@ This is the home for _Tabletop Thursday_ games.
 Current draft of the 2019 schedule:
 
 ### <abbr title="table top role playing games">TTRPG</abbr>
-1. Eberron
-2. Waterdeep Dragon Heist / War Most Cold
-3. Shenanigans
-4. Waterdeep Dragon Heist / War Most Cold
+1. Waterdeep Dragon Heist / War Most Cold
+2. Eberron
+3. Waterdeep Dragon Heist / War Most Cold
+4. Shenanigans (and also Table Top Tuesday)
 5. Double Shenanigans
 
 ### Table Top Tuesday
