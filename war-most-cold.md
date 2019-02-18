@@ -13,7 +13,7 @@
 
 ## Who
 
-- **Sully**: a moldy, trippy dude
+- **Sully**: a hippie swamp human who's into mushrooms
 - **Gronk**: a strong, angry half-orc
 - **Raahnubs**: a criminal counterfeiter goblin
 - **Dash**: a speedy, sneaky catperson
