@@ -18,6 +18,10 @@
 - **Raahnubs**: a criminal counterfeiter goblin
 - **Dash**: a speedy, sneaky catperson
 
-## Sessions
+## What
+
+See what the gang is [currently working on](https://github.com/chrisman/skookums-and-dragons/projects/5).
+
+## Recaps
 
 1. [Mugged in the Alley](https://github.com/chrisman/skookums-and-dragons/issues/32)
