@@ -20,4 +20,4 @@
 
 ## Sessions
 
-1. [[A War Most Cold]]
+1. [Mugged in the Alley](https://github.com/chrisman/skookums-and-dragons/issues/32)
