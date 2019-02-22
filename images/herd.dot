@@ -1,0 +1,12 @@
+digraph migration {
+  graph [pad="0.5", nodesep="1", ranksep="1"]
+  node [shape=plain]
+  edge [penwidth=0.75]
+  rankdir=LR
+
+  telvyn   [label="Telvyn"]
+  vault    [label="Vault"]
+  valkstad [label="Valkstad"]
+
+  telvyn->vault->valkstad->vault->telvyn
+}
