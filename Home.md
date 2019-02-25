@@ -4,7 +4,7 @@ This is the home for _Tabletop Thursday_ games.
 
 ## Schedule
 
-Current draft of the 2019 schedule:
+Below is an outline. [[Click here|schedule]] for a schedule with dates.
 
 ### <abbr title="table top role playing games">TTRPG</abbr>
 1. Waterdeep Dragon Heist / War Most Cold
