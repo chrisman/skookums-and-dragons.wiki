@@ -10,8 +10,9 @@ Confirmed sessions are checkmarked
 - [x] February 21: A War Most Cold
 - [x] February 21: Waterdeep Dragon Heist
 - [x] 🎉 February 22: One Year Skookums & Dragons Anniversary 🎉
-- [x] February 26: Table Top Tuesday!
+- [x] ~~February 26: Table Top Tuesday!~~
 - [x] February 28: [[One Shot|oneshot]] with Alex B.
+- [x] February 28: Waterdeep Dragon Heist
  
     >You have traveled to the small town of Graymoor with Oswald the Coroner to investigate (and tax) the death of a respected knight. Upon arriving, you discover the knight wasn't the only mysterious death in this town
 
