@@ -14,5 +14,6 @@
 
 ## Podcasts/playlists
 
+* [Not Another D&D Podcast](https://www.naddpod.com/)
 * [Critical role](https://www.youtube.com/playlist?list=PL7atuZxmT954bCkC062rKwXTvJtcqFB8i)
 * [Aquititions Inc](https://www.youtube.com/playlist?list=PLjZRIC6PMEFkWSAyAcwsiqCIbKXe9lMoF)
