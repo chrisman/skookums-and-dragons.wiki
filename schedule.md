@@ -16,7 +16,7 @@ Confirmed sessions are checkmarked
     >You have traveled to the small town of Graymoor with Oswald the Coroner to investigate (and tax) the death of a respected knight. Upon arriving, you discover the knight wasn't the only mysterious death in this town
 
 ## March
-- [x] 🎉 March 4: Happy Dungeon Masters Day! *March Forth!* 🎉
+- [x] 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
 - [x] March 7: A War Most Cold
 - [x] March 14: Eberron: Whispers in the Dark
 - [ ] March 21: A War Most Cold
