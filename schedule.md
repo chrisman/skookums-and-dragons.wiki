@@ -28,8 +28,8 @@ Confirmed sessions are checkmarked
 - [ ] April 4: A War Most Cold
 - [ ] April 4: Waterdeep Dragon Heist
 - [ ] April 11: Eberron: Whispers in the Dark
-- [ ] April 1: A War Most Cold
-- [ ] April 1: Waterdeep Dragon Heist8
+- [ ] April 18: A War Most Cold
+- [ ] April 18: Waterdeep Dragon Heist8
 - [ ] April 25: [[Oneshot|other]]
 - [ ] April 30: Table Top Tuesday!
 
