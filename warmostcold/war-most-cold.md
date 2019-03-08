@@ -20,8 +20,9 @@
 
 ## What
 
-See what the gang is [currently working on](https://github.com/chrisman/skookums-and-dragons/projects/5).
+Visit the [Project Board](https://github.com/chrisman/skookums-and-dragons/projects/5) to see what the gang is working on.
 
 ## Recaps
 
 1. [Mugged in the Alley](https://github.com/chrisman/skookums-and-dragons/issues/32)
+2. [Where's Gronk's Axe?](https://github.com/chrisman/skookums-and-dragons/issues/33)
