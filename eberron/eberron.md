@@ -18,6 +18,10 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 
 They ~fight~ do crime!
 
+## Project Board
+
+[https://github.com/chrisman/skookums-and-dragons/projects/4](https://github.com/chrisman/skookums-and-dragons/projects/4)
+
 ## Episodes
 
 - 001: [Chaos Is Our God](https://github.com/chrisman/skookums-and-dragons/wiki/Chaos-Is-Our-God)
