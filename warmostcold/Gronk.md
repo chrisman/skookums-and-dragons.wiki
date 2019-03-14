@@ -1,3 +1,5 @@
+He's a legendary pit fighter with a legendary temper. And a low tolerance for alcohol.
+
 ## Badges
 
 ### Axe Get
