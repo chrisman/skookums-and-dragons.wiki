@@ -6,7 +6,7 @@ This is the home for _Tabletop Thursday_ games.
 
 Below is an outline. [[Click here|schedule]] for a schedule with dates.
 
-### <abbr title="table top role playing games">TTRPG</abbr>
+### <abbr title="table top role playing games">TTRPG</abbr> Thursdays
 1. Waterdeep Dragon Heist / War Most Cold
 2. Eberron
 3. Waterdeep Dragon Heist / War Most Cold
