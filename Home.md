@@ -18,7 +18,7 @@ Below is an outline. [[Click here|schedule]] for a schedule with dates.
 
 ## Current Games
 
-- [[Eberron: Whispers in the Dark|eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
+- [[Whispers in the Dark|eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
 - [[A War Most Cold|war-most-cold]] - Five years after a tenuous cease fire agreement in the decade long Civil War, tensions are high across all of Erandria
 - [[Waterdeep: Dragon Heist|dragon-heist]] - Half a million gold coins are hidden somewhere in Waterdeep.
 
