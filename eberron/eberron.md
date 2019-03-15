@@ -28,6 +28,7 @@ They ~fight~ do crime!
 - 002: [Other Uses For Human Holes](https://github.com/chrisman/skookums-and-dragons/wiki/Other-Uses-For-Human-Holes)
 - 003: [City of Blades](https://github.com/chrisman/skookums-and-dragons/wiki/City-Of-Blades)
 - 004: [[Metrol]]
+- 005: [[Sticks]]
 
 ## Glossary
 * [People](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Glossary:-People)
