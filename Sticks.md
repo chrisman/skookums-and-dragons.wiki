@@ -65,20 +65,22 @@ Glitch explores some scorch marks by some alchemists’ desks. One is small like
 
 Everybody leaves the vault and Crazy Lady screams and turns into a tentacled Monstrosity with Many Mouths! Everybody bravely runs away!
 
-## Swords of Kenran
-A whole bunch of werewolves are fighting 4 red and yellow-tan warforged who are miraculously fending off the crowd. And there’s an archer. One has shield with a crest featuring a bear, the crest of Breland. These are the renowned Swords of Kenran! 
+## Swords of Kennrun
+A whole bunch of werewolves are fighting 4 red and yellow-tan warforged who are miraculously fending off the crowd. And there’s an archer. One has shield with a crest featuring a bear, the crest of Breland. These are the renowned Swords of Kennrun! 
 
-1. Bringer
-2. Breaker
-3. Three
-4. Prize
-5. Shepherd
+1. Bringer (leader) - Armed w/ an ornately decorated longsword
+2. Reckoner - Armed w/ one handed warpick & a shield w/ the crest of Breland painted on the face
+3. Three - Armed w/ a shortsword on either hip and a greatsword on his back
+4. Sir Prize - Armed w/ forearm mounted, magazine fed crossbows & built in, retractible wrist daggers
+5. Shepherd - Armed w/ a longbow, a quiver that seems to be the source of a blue flickering mist, and a dagger
 
 They are soooooo cool.
 
-Also they have a chained elf, a “Child of Khyber” with a weird, green and black flickering dragonmark. (His name is Tobar, not Mark.)
+Also they have a chained elf, a “Child of Khyber” with a weird, green and black flickering dragonmark. (His name is Talbo, not Mark.)
 
-Glitch and Rusty accidentally befriend the elf with really good berries and charming words. He’s from House Tarkinan, which is in cahoots with Prince Oargev. “Trevor” sent him across the Mournland and into Valenar to retrieve an Item (a pin?), and he was successful, but was captured by the Swords on the way back. The item is a dragonmark focus, which is a small brooch shaped like a badger.
+Glitch and Rusty accidentally befriend the elf with really good berries and charming words. He’s from House Tarkanan, which is in cahoots with Prince Oargev. “Trevor” sent him across the Mournland and into Valenar to retrieve an Item (a pin?), and he was successful, but was captured by the Swords on the way back. The the Swords slashed the dragonmark on his face to temporarily keep him from taking advantage of it's power. 
+
+Tablo claims that his dragonmark allows him to open an extra-planar rift in his chest in which things can be stored (think bag of holding). This is where he hid the results of his errand. He tells the group that the item is a dragonmark focus, which is a small brooch shaped like a badger's face.
 
 Remember: TREVOR. We know him. (No we don’t) He wants the badger pin.
 
@@ -86,14 +88,14 @@ Alistar starts a distraction, along with Glitch. Dancing and piping like crazy. 
 
 Here’s the plan and it happens so very fast. Great execution!
 
-1. FEED! Bones shoves a berry in Topar’s mouth and his cheek heals up.
-2. PORTAL! Topar quickly opens a yawning portal in the middle of his chest, and….
+1. FEED! Bones shoves a berry in Talbo’s mouth and his cheek heals up.
+2. PORTAL! Talbo quickly opens a yawning portal in the middle of his chest, and….
 3. GRAB! Snatches up the pendant!
 4. PASS! He hot potatoes to Rusty.
 5. SLASH! Bones slices his cheek back open with a meat cleaver!
 
-Topar suicides himself on Three: death by Warforged.
+Talbo suicides himself on Three: death by Warforged.
 
 ## Crossroads
 
-The Swords of Kanar turn left. "See ya never, losers!" The Team turns right, north, toward New Cyre, population: 40,243.
+The Swords of Kennrun turn left. "See ya never, losers!" The Team turns right, north, toward New Cyre, population: 3,243.
