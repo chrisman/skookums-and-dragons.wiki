@@ -14,7 +14,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 - 🤖 Glitch: He has bagpipe nipples and a fancy purple hat!
 - 🤖 w01f-0005: He's a sniper! *target acquired*
 - 🐙 [[Rusty Spades]]: He's a rusted out, moss covered transformer!
-- 🤖 Yeet: He's a robot with anger issues!
+- 🤖 Yeet (retired): He's a robot with anger issues!
 
 They ~fight~ do crime!
 
@@ -36,3 +36,9 @@ They ~fight~ do crime!
 * Events
 * Houses
 * [Kingdoms](https://github.com/chrisman/skookums-and-dragons/wiki/Eberron---Kingdoms)
+
+## Further reading
+External links where you can learn more about the world of Eberron. 
+- [Wikipedia](https://en.wikipedia.org/wiki/Eberron) has a surprising amount of content about Eberron, which actually isn't that surprising because wikipedia is mostly edited and maintained by a bunch of nerdy white dudes. 
+- [tvtropes](https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/Eberron) is kind of a funny summary of the setting.
+- [fandom](https://eberron.fandom.com/wiki/Eberron_Wiki): here's way too much info. 
