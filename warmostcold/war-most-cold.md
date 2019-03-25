@@ -13,10 +13,10 @@
 
 ## Who
 
-- **Sully**: a hippie swamp human who's into mushrooms
+- **[[Sully]]**: a hippie swamp human who's into mushrooms
 - **[[Gronk]]**: a strong, angry half-orc
-- **Raahnubs**: a criminal counterfeiter goblin
-- **Dash**: a speedy, sneaky catperson
+- **[[Raahnubs]]**: a criminal counterfeiter goblin
+- **[[Dash]]**: a speedy, sneaky catperson
 
 ## What
 
@@ -26,3 +26,4 @@ Visit the [Project Board](https://github.com/chrisman/skookums-and-dragons/proje
 
 1. [Mugged in the Alley](https://github.com/chrisman/skookums-and-dragons/issues/32)
 2. [Where's Gronk's Axe?](https://github.com/chrisman/skookums-and-dragons/issues/33)
+3. [Like Cats and Dogs](https://github.com/chrisman/skookums-and-dragons/issues/34)
