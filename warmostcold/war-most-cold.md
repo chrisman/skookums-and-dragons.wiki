@@ -24,6 +24,7 @@ Visit the [Project Board](https://github.com/chrisman/skookums-and-dragons/proje
 
 ## Recaps
 
-1. [Mugged in the Alley](https://github.com/chrisman/skookums-and-dragons/issues/32)
-2. [Where's Gronk's Axe?](https://github.com/chrisman/skookums-and-dragons/issues/33)
-3. [Like Cats and Dogs](https://github.com/chrisman/skookums-and-dragons/issues/34)
+1. [[Mugged in the Alley]]
+2. [[Where's Gronk's Axe?]]
+3. [[Like Cats and Dogs]]
+4. [[A Firm Handshake]]
