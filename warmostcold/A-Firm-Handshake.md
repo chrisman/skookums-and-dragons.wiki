@@ -1,3 +1,7 @@
+## Achievements
+- First time all 4 characters played together
+- First time Gronk hit somebody
+
 ## Ambush
 
 Raahnubs and Sully and Dash went back to Nubs' Hut to collect Gronk. When they got there they found 1.2 dead bodies that Gronk had hacked up and left on the ground after somebody interrupted his sleep. It was the mercenaries from the Huntsman, their rivals in the search for the Wolf's Pouch.
