@@ -1,6 +1,0 @@
-Business goblin
-
-## Badges
-
-### Buckets
-
