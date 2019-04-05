@@ -2,7 +2,8 @@
 - First time all 4 characters played together
 - First time Gronk hit somebody
 
-## Ambush
+## Recap
+### Ambush
 
 Raahnubs and Sully and Dash went back to Nubs' Hut to collect Gronk. When they got there they found 1.2 dead bodies that Gronk had hacked up and left on the ground after somebody interrupted his sleep. It was the mercenaries from the Huntsman, their rivals in the search for the Wolf's Pouch.
 
@@ -12,7 +13,7 @@ Gronk chopped up two dudes right on the spot. Dash sprinted away outside and sta
 
 They dragged all the bodies back inside and woke up Ropeburn and talked for a while. Sully tried to make friends. Nubs offered him a job. And then Raahnubs squeezed his hand so hard that he died again.
 
-## Bonus
+### Bonus
 
 So they went to The Fish and the Flask to collect Raldus to take over to Kiriel's (because One Arm said that they were offered a bonus to deliver the gnome along with the contents of the pouch) and they all went together to Kiriel's. I think Raldus did a bump of cocaine on the way.
 
