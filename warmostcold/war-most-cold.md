@@ -28,4 +28,4 @@ Visit the [Project Board](https://github.com/chrisman/skookums-and-dragons/proje
 2. [[Where's Gronk's Axe?]]
 3. [[Like Cats and Dogs]]
 4. [[A Firm Handshake]]
-5. [[Westside Wayside]]
+5. [[Broken Shield]]
