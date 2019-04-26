@@ -1,4 +1,4 @@
-# Westside Wayside
+# Broken Shield
 
 The gang goes back to Gronk's Hovel to sleep it off.
 
