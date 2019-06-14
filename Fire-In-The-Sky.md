@@ -1,5 +1,5 @@
 ## Impromptu Bribery
-The gang--plus Mud Tree, plus Ninja Addy--decides to head back to Nub's Hub. As they walk through Westside, the streets and empty and the square is empty and the town bell rings 2 AM: it is early morning, Armistice Eve.
+The gang--plus Mud Tree, plus Ninja Addy--decides to head back to Nub's Hub. As they walk through Westside, the streets are empty and the square is empty, and the town bell rings 2 AM: it is early morning, Armistice Eve.
 
 As they approach the Hub, they see 3 guards stationed outside. They were summoned by complaints lodged by Nub's neighbors about the piles of bodies inside the place of business. Two of the guards maintain professional disinterest, but one engages with the gang and tells them they cannot go inside due to the ongoing investigation into the bodies (+12) and unsanitary conditions (37 buckets).
 
