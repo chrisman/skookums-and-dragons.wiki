@@ -4,7 +4,7 @@
 
 *A Wild Sheep Chase* is one of the most popular one-shots out there for D&D. It's meant to be run for ~5th level adventurers. This game was adapted for a trio of 1st level adventurers.
 
-https://winghornpress.com/adventures/a-wild-sheep-chase/
+Spoilers here: https://winghornpress.com/adventures/a-wild-sheep-chase/
 
 ## Characters and players
 
