@@ -18,12 +18,13 @@ https://winghornpress.com/adventures/a-wild-sheep-chase/
 - First game! This was Linda's first time at the table
 - Breaking the DM: Klick Klack (Alex) almost ended the game before it started by deciding to be sheep-phobic, and killed the main plot hook.
 - Continuity: game started at Enrique's Empanada Emporium, local shadowrunner hangout, but in the idyllic seaside town of Blue Harbor
+- wtf: the team named itself **Dirty Bloody Viscera**
 
 ## DM Notes
 
 <details>
 
-<summary>Spoilers lie behind the screen</summary>
+<summary>Spoilers/Behind the Screen</summary>
 
 - Inspiration: give it early and often to encourage RP and "good behavior"
 - everybody gets a custom magic item at the beginning
