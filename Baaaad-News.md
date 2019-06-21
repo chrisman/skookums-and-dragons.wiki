@@ -23,6 +23,8 @@ https://winghornpress.com/adventures/a-wild-sheep-chase/
 
 <details>
 
+<summary>Spoilers lie behind the screen</summary>
+
 - Inspiration: give it early and often to encourage RP and "good behavior"
 - everybody gets a custom magic item at the beginning
     - ranger gets a grey Bag of Tricks: this was surprisingly unbalancing, having two extra "pets" (wild boars) who can actually attack
