@@ -23,6 +23,7 @@ https://winghornpress.com/adventures/a-wild-sheep-chase/
 
 <details>
 
+- Inspiration: give it early and often to encourage RP and "good behavior"
 - everybody gets a custom magic item at the beginning
     - ranger gets a grey Bag of Tricks: this was surprisingly unbalancing, having two extra "pets" (wild boars) who can actually attack
     - goggles of Dancing Lights (at will) and Faerie Fire (1 charge) for the rogue
