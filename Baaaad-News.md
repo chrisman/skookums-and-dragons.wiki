@@ -39,5 +39,6 @@ https://winghornpress.com/adventures/a-wild-sheep-chase/
         - minor illusion door: sturdy door, no handle, no keyhole, no nothing; large button set into the wall next to it. Pressing the button makes it sound like the door is opening, but the door doesn't budge. Repeat as necessary. Solution: each button press does actually open or close the door. it just doesn't look like it because there is a minor illusion of a closed door _over_ the actual door. pressing, leaning, knocking on it, etc while it's open will reveal this.
         - dark stairway: stairs continue infinitely up and down (after entering the stairway) so long as there is any light whatsoever. Runes and etchings carved into the wall in various languages give hints. (turn away from the light. Let the blind lead the blind. Embrace the dark. etc)
     - had a whole plot-driving expository Horror Scene planned for a forest outpost that the players decided to walk past instead of investigating. Lesson learned: allow them to decide to walk by, but then make them encounter it anyway later.
+- NPC dialog: learn a few more things to say as NPCs in combat. dm kept repeating the same in-combat lines over and over
 
 </details>
