@@ -19,36 +19,26 @@ Confirmed sessions are checkmarked
 - [x] 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
 - [x] March 7: A War Most Cold
 - [x] March 14: Eberron: Whispers in the Dark
-- [ ] March 21: A War Most Cold
-- [ ] March 21: Waterdeep Dragon Heist
-- [ ] March 28: [[Oneshot|other]]
-- [ ] March 26: Table Top Tuesday!
+- [x] March 21: A War Most Cold
+- [x] March 21: Waterdeep Dragon Heist
 
 ## April
-- [ ] April 4: A War Most Cold
-- [ ] April 4: Waterdeep Dragon Heist
-- [ ] April 11: Eberron: Whispers in the Dark
-- [ ] April 18: A War Most Cold
-- [ ] April 18: Waterdeep Dragon Heist8
-- [ ] April 25: [[Oneshot|other]]
-- [ ] April 30: Table Top Tuesday!
+- [x] April 4: A War Most Cold
+- [x] April 25: A War Most Cold
 
 ## May
-- [ ] May 2: A War Most Cold
-- [ ] May 2: Waterdeep Dragon Heist
-- [ ] May 9: Eberron: Whispers in the Dark
-- [ ] May 16: A War Most Cold
-- [ ] May 16: Waterdeep Dragon Heist
-- [ ] May 23: [[Oneshot|other]]
-- [ ] May 28: Table Top Tuesday!
-- [ ] May 30: Double Shenanagins!
+- [x] May 23: A War Most Cold
+- [x] ~May 28: Table Top Tuesday!~
+- [x] ~May 30: Double Shenanagins!~
 
 ## June
-- [ ] June 6: A War Most Cold
-- [ ] June 6: Waterdeep Dragon Heist
-- [ ] June 13: Eberron: Whispers in the Dark
-- [ ] June 20: A War Most Cold
-- [ ] June 20: Waterdeep Dragon Heist
+- [x] ~June 6: A War Most Cold~
+- [x] ~June 6: Waterdeep Dragon Heist~
+- [x] ~June 13: Eberron: Whispers in the Dark~
+- [x] June 13: A War Most Cold
+- [x] ~June 20: A War Most Cold~
+- [x] ~June 20: Waterdeep Dragon Heist~
+- [x] June 20: [[Oneshot: "Baaaad News"|other]]
 - [ ] June 25: Table Top Tuesday!
 - [ ] June 27: [[Oneshot|other]]
 
