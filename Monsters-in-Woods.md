@@ -21,9 +21,13 @@ a 5e D&D one-shot
 
 <summary>Spoilers</summary>
 
-Town locals have been seeing monsters in the woods late at night. It is suspected that somebody is poisoning drinks at the local taverns and causing these hallucinations. The gang is hired to investigate, interview the locals, and investigate the drinks.
+There have been strange accounts from several of the heavier drinkers in Hillsfar; all are reports of monsters plaguing the woods near the city.  Are these simply the ravings of those who have overindulged… or is there a more sinister plot to uncover? Your party is hired to go on a pub crawl and uncover any mischievous mixologists or spiteful servers in order to get to the bottom of these claims.
 
-The monsters turn out to be traveling actors rehearsing their parts. Depending on how many drinks the player has "investigated," they believe the monsters to be real. Eventually, real monsters appear for the players to fight. If the monsters are defeated, the players win.
+There is no better drink than that of justice served!
+
+But adventurers should probably try them all, just to be sure... this is a pub crawl after all!
+
+source: [An Adventuring Party Walks Into a Bar..](https://www.dmsguild.com/product/263415/CCCELF02-An-Adventuring-Party-Walks-Into-A-Bar)
 
 </details>
 
@@ -37,3 +41,4 @@ The monsters turn out to be traveling actors rehearsing their parts. Depending o
     - Mr. Business farts a fresh minty fragrence
     - Colorful bubbles come out of Banjo's mouth
 - Banjo's demise: wild magic surge turned his skin bright blue, and the next turn when he dropped to 0 hit points, he reverted to an inanimate object: a bright blue banjo. After defeating the monsters, Mr. Business, down to 1 hit point himself, picks the blue banjo and walks off into the sunset, plucking a tune
+- drinks: neat signature drinks at each location, and novel intoxication checks and alcohol effects
