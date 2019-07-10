@@ -12,7 +12,7 @@ our shadowrun campaign turned into our eberron campaign when we determined that 
 - 🤦‍♂️ Allistar von Goldsworth: He claims to be a very wealthy socialite with a fractured personality!
 - 🤖 Bones: He's a food service bot who doesn't really understand human food!
 - 🤖 Glitch: He has bagpipe nipples and a fancy purple hat!
-- 🤖 w01f-0005: He's a sniper! *target acquired*
+- 🤖 [[w01f-0005|w01f]]: He's a sniper! *target acquired*
 - 🐙 [[Rusty Spades]]: He's a rusted out, moss covered transformer!
 - 🤖 Yeet (retired): He's a robot with anger issues!
 
