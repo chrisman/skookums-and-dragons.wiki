@@ -40,11 +40,10 @@ Confirmed sessions are checkmarked
 - [x] ~June 20: Waterdeep Dragon Heist~
 - [x] June 20: [[Oneshot: "Baaaad News"|other]]
 - [ ] June 25: Table Top Tuesday!
-- [ ] June 27: [[Oneshot|other]]
+- [ ] June 27: [[Oneshot|monsters in woods]]
 
 ## July
-- [ ] July 4: cancelled because freedom
-- [ ] July 11: Eberron: Whispers in the Dark
+- [x] July 11: [[oneshot|other]]
 - [ ] July 18: A War Most Cold
 - [ ] July 18: Waterdeep Dragon Heist
 - [ ] July 25 : [[Oneshot|other]]
@@ -53,7 +52,6 @@ Confirmed sessions are checkmarked
 ## August
 - [ ] August 1: A War Most Cold
 - [ ] August 1: Waterdeep Dragon Heist
-- [ ] August 8: Eberron: Whispers in the Dark
 - [ ] August 15: A War Most Cold
 - [ ] August 15: Waterdeep Dragon Heist
 - [ ] August 22: [[Oneshot|other]]
@@ -63,7 +61,6 @@ Confirmed sessions are checkmarked
 ## September
 - [ ] September 5: A War Most Cold
 - [ ] September 5: Waterdeep Dragon Heist
-- [ ] September 12: Eberron: Whispers in the Dark
 - [ ] September 19: A War Most Cold
 - [ ] September 19: Waterdeep Dragon Heist
 - [ ] September 24: Table Top Tuesday!
@@ -72,7 +69,6 @@ Confirmed sessions are checkmarked
 ## October
 - [ ] October 3: A War Most Cold
 - [ ] October 3: Waterdeep Dragon Heist
-- [ ] October 10: Eberron: Whispers in the Dark
 - [ ] October 17: A War Most Cold
 - [ ] October 17: Waterdeep Dragon Heist
 - [ ] October 24: [[Oneshot|other]]
@@ -82,13 +78,11 @@ Confirmed sessions are checkmarked
 ## November
 - [ ] November 7: A War Most Cold
 - [ ] November 7: Waterdeep Dragon Heist
-- [ ] November 14: Eberron: Whispers in the Dark
 - [ ] November 21: A War Most Cold
 - [ ] November 21: Waterdeep Dragon Heist
 
 ## December
 - [ ] December 5: A War Most Cold
 - [ ] December 5: Waterdeep Dragon Heist
-- [ ] December 12: Eberron: Whispers in the Dark
 - [ ] December 19: A War Most Cold
 - [ ] December 19: Waterdeep Dragon Heist
