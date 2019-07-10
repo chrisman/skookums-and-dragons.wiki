@@ -1,5 +1,7 @@
 Business goblin
 
+<img src="/chrisman/skookums-and-dragons/wiki/images/nubs.png">
+
 ## Badges
 
 ### Buckets
