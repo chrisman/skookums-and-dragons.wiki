@@ -1,6 +1,6 @@
 Business goblin
 
-<img src="/chrisman/skookums-and-dragons/wiki/images/nubs.png">
+<img src="/chrisman/skookums-and-dragons/wiki/images/nubs.png" width="300">
 
 ## Badges
 
