@@ -39,8 +39,7 @@ Confirmed sessions are checkmarked
 - [x] ~June 20: A War Most Cold~
 - [x] ~June 20: Waterdeep Dragon Heist~
 - [x] June 20: [[Oneshot: "Baaaad News"|other]]
-- [ ] June 25: Table Top Tuesday!
-- [ ] June 27: [[Oneshot|monsters in woods]]
+- [x] June 27: [[Oneshot: Monsters in the Woods|monsters in woods]]
 
 ## July
 - [x] July 11: [[oneshot|other]]
