@@ -87,6 +87,8 @@ The cave releases spores and the duo begins to trip balls again.
 fish people and their ability to create gods via belief and shows them the lighthouse
 sprouting legs and walking into the sea.
 
+Spacebar picks up a red crab and whispers to it, "Go tell Billy we're gonna get him a lighthouse," and it scurries off up the cliffside.
+
 The two march out into the sea to slay the false god.
 
 **EXT. Middle of the harbor**
