@@ -18,3 +18,4 @@ Just let us know in #tabletop so we can get a headcount and plan accordingly.
 - [[Baaaad News]]: (dnd 5e oneshot)
 - [[Irregulars]]: (dnd 5e oneshot) A group of adventurers stumble across a dark occult ritual.
 - [[Moon Over Graymoor]]: (dnd 5e oneshot)
+- [[Lighthouse Frighthouse]]: (dnd 5e oneshot)
