@@ -14,8 +14,8 @@ No experience or materials necessary.
 
 Just let us know in #tabletop so we can get a headcount and plan accordingly.
 
-- [[Monsters in Woods]]
-- [[Baaaad News]]: (dnd 5e oneshot)
-- [[Irregulars]]: (dnd 5e oneshot) A group of adventurers stumble across a dark occult ritual.
-- [[Moon Over Graymoor]]: (dnd 5e oneshot)
-- [[Lighthouse Frighthouse]]: (dnd 5e oneshot)
+1. [[Irregulars]]
+2. [[Moon Over Graymoor]]
+3. [[Baaaad News]]
+4. [[Monsters in Woods]]
+5. [[Lighthouse Frighthouse]]
