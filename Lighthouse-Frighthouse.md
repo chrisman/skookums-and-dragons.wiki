@@ -62,6 +62,8 @@ He refers to it as Talos for the rest of the session.
 
 The mushroom convinces the duo to climb down the cliffs to the rocky beach below.
 
+**EXT. Tide Pools, Harborside**
+
 A hooded figure
 beckons them to a cave under the cliffs, as a ship is destroyed by the alleged "cyclops."
 
