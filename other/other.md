@@ -14,6 +14,8 @@ No experience or materials necessary.
 
 Just let us know in #tabletop so we can get a headcount and plan accordingly.
 
+## Summaries
+
 1. [[Irregulars]]
 2. [[Moon Over Graymoor]]
 3. [[Baaaad News]]
