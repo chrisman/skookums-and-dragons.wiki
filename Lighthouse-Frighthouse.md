@@ -25,6 +25,8 @@ The locals reveal that their Lighthouse has been stolen, but a fat, raving halfl
 dancing madly with his fire poi as a replacement lighthouse of sorts. One asserts that a cyclops
 took it so that it can destroy the ships in the harbor.
 
+**EXT. The Point**
+
 The pair notice a large hole in the ground and some gouges in the earth and rock around it.
 
 A bit away from the Point, there are some footprints and strange, unusual mushrooms.
@@ -58,7 +60,9 @@ He is amazed when the mushroom speaks to him and assumes it is Talos.
 
 He refers to it as Talos for the rest of the session.
 
-The mushroom convinces the duo to climb down the cliffs to the rocky beach below. A hooded figure
+The mushroom convinces the duo to climb down the cliffs to the rocky beach below.
+
+A hooded figure
 beckons them to a cave under the cliffs, as a ship is destroyed by the alleged "cyclops."
 
 Both dragonborn are stricken with sanity-breaking fear, Spacebar breaks into laughter and Thundaarn calls down lightning
@@ -73,6 +77,8 @@ thunder stuff and manages to kill a few of the creatures and scare away the rest
 They are lead into a strange, breathing phosphorescent cave by the cloaked figure, who looks like
 a zombified fish person with the same phosphorescent tendrils growing out of him.
 
+**INT. Fungal Cave**
+
 The cave releases spores and the duo begins to trip balls again.
 
 "Talos" (the fungal collective entity) gives the duo intense visions of the history of the
@@ -80,6 +86,8 @@ fish people and their ability to create gods via belief and shows them the light
 sprouting legs and walking into the sea.
 
 The two march out into the sea to slay the false god.
+
+**EXT. Middle of the harbor**
 
 Thundaarn calls the false god from the depths of the sea and a battle ensues. Spacebar flings a massive
 shard of ice from the whirling waters into the lighthouse and Thundaarn takes control of the storm and
