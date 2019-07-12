@@ -1,12 +1,25 @@
-Enrique's Empanada Emporium
+## Meta
 
-Thundaarn bursts into the Enrique's Extraplanar Empanada Emporium proclaiming,
+- date: 7/11/2019
+- players: 
+    - Spezbar: L5 White Dragonborn Arctic Land Druid (Alex B.)
+    - Thundaarn: L5 Bronze Dragonborn Tempest Cleric (Eric)
+
+## Intro
+
+The trade routes coming out of [[Blue Harbor]] have dried up. Rumors include stories of monsters in the harbor destroying ships, and also of the residents of Blue Harbor succumbing to madness. What exactly is true, nobody's sure. You've been sent to investigate and restore the trade routes to the region.
+
+## Recap
+
+**INT. Enrique's Empanada Emporium**
+
+Thundaarn bursts into the [[Enrique's Extraplanar Empanada Emporium|enriques]] proclaiming, 
 "Talos will save you if you come with me."
 
 Spacebar makes Thundaarn's non-existent hair billow dramatically, and then approaches the bar
 after everyone ignores Thundaarn and orders flavored water.
 
-Enrique gives Spacebar a beer and he chills it with Frostbite.
+Enrique gives Spacebar a beer and he chills it with [Frostbite](https://www.dndbeyond.com/spells/frostbite).
 
 The locals reveal that their Lighthouse has been stolen, but a fat, raving halfling named Billy is
 dancing madly with his fire poi as a replacement lighthouse of sorts. One asserts that a cyclops
@@ -21,7 +34,7 @@ ability to so beautifully express himself through the art of dance.
 
 Spacebar reaches for a mushroom and it moves. He grabs for it and the mushroom scoots 10ft away.
 
-Intrigued, he chases it and snatches it up, plucking it's tendrils from the earth. As he goes to smell it,
+Intrigued, he chases it and snatches it up, plucking its tendrils from the earth. As he goes to smell it,
 the mushroom swells up as though it was breathing and then snaps closed, shooting a cloud of spores into
 Spacebar's face.
 
@@ -63,7 +76,7 @@ a zombified fish person with the same phosphorescent tendrils growing out of him
 The cave releases spores and the duo begins to trip balls again.
 
 "Talos" (the fungal collective entity) gives the duo intense visions of the history of the
-fish people and their ability to create gods via belief and shows them the lighthouses
+fish people and their ability to create gods via belief and shows them the lighthouse
 sprouting legs and walking into the sea.
 
 The two march out into the sea to slay the false god.
