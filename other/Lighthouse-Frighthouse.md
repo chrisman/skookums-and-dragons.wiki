@@ -132,7 +132,7 @@ This game makes use of the [optional Sanity rules](https://www.dndbeyond.com/sou
 
 - Tables (Short Term, Long Term, Indefinite): https://www.dndbeyond.com/sources/dmg/running-the-game#Madness
 
-    See the *Madness Table* in the Appendix below for alternate Short Term/Long Term madness options. 
+    See the [*Madness Table*](https://github.com/chrisman/skookums-and-dragons/wiki/Lighthouse-Frighthouse#madness-table) in the Appendix below for alternate Short Term/Long Term madness options. 
 
 - counter-madness
 
