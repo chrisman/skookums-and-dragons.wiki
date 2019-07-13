@@ -136,7 +136,7 @@ This game makes use of the [optional Sanity rules](https://www.dndbeyond.com/sou
 
 - counter-madness
 
-    - calm emotions: https://www.dndbeyond.com/spells/calm-emotions -- ocarina of calm emotions -- 2 charges?
+    - Don't want them to go *too* crazy. Let's make a [soothing ocarina](https://www.dndbeyond.com/magic-items/783426-soothing-ocarina)
 
 ### Example Sanity DC
 
