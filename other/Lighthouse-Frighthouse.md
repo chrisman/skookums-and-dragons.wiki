@@ -150,6 +150,9 @@ This game makes use of the [optional Sanity rules](https://www.dndbeyond.com/sou
 ## Scenes
 
 1. Arrival in town, hanging at Enrique's
+    - "Somebody *stole* our lighthouse!"
+    - "What'd it do grow legs and walk off?"
+    - "I heard there's a cyclops monster out in the harbor smashing ships!"
 2. Investigating the Point
     - the cliffs crumble down to the sea like the lighthouse was dragged into the harbor
     - webbed footprints, odd clumps of seaweed, leading town to the tidepools
@@ -202,6 +205,8 @@ Use the [spectator stat block](https://www.dndbeyond.com/monsters/spectator) wit
 
 ### Kuo-Toa
 
+They don't know what they're doing. They buzz with insane energy and never stop moving. They've never been to the surface before and everything is brand new. They claim the tidepools as their new territory and will defend it. They worship the lighthouse in hopes it will drive out the aboleth so they can return home.
+
 - Kloggnooktikook, Archpriest: https://www.dndbeyond.com/monsters/kuo-toa-archpriest
 
     A fledgling leader of the refugee kuo-toa. Trying to find and recruit more kuo-toa into his Lighthouse cult to bolster the new god's strength.
@@ -213,6 +218,8 @@ Use the [spectator stat block](https://www.dndbeyond.com/monsters/spectator) wit
 
 
 ### Myconid
+
+Passive, peaceful, mostly non-interventionist. They want to show the players what happened so that they can maybe fix things so they can go back below.
 
 Use the standard stat blocks: https://www.dndbeyond.com/sources/mm/monsters-m#Myconids
 
