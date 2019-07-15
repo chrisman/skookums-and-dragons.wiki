@@ -9,6 +9,36 @@
 
 The trade routes coming out of [[Blue Harbor]] have dried up. Rumors include stories of monsters in the harbor destroying ships, and also of the residents of Blue Harbor succumbing to madness. What exactly is true, nobody's sure. You've been sent to investigate and restore the trade routes to the region.
 
+## TLDR Recap
+
+<details>
+
+<summary>What is context exactly?</summary>
+
+* Trade has stopped out of blue harbor
+* Water Monsters?
+* Craziness?
+* Enrique’s Empanada Emporium
+* They use windows in this town
+* Billy is really into to Dave Mathews Band
+* Spezbahr fingerguns
+* No one sweats like Billy
+* Spezbahr & Thundaarn experience ego death and unity with the world mind
+* Limp mushrooms 
+* Spezbahr surpassed the mushroom
+* The mushrooms can perceive 
+* Spezbahr caught in a net by fish?
+* Spezbahr turns into a shark. The fish’s natural predator
+* Talos is a fungus
+* Fish worship shoes
+* Fish don’t want your god
+* Billy is promised a lighthouse
+* Lighthouses are scary 
+* Potatoes might be gods
+* Potatoes are definitely gods
+
+</details>
+
 ## Recap
 
 **INT. Enrique's Empanada Emporium**
