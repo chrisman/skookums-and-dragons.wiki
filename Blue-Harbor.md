@@ -9,5 +9,5 @@ Blue Harbor is an idyllic seaside town.
 ## Notable Residents
 
 - Enrique
-- Billy the Fire Twirler
-- Spezbar and Thundaarn, demigods and local heroes
+- Billy the Bard, a fat, sweaty halfling who was *born to dance*.
+- Spezbar and Thundaarn, dragon brothers, demigods and local heroes
