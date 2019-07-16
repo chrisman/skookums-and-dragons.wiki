@@ -11,3 +11,4 @@ Blue Harbor is an idyllic seaside town.
 - Enrique
 - Billy the Bard, a fat, sweaty halfling who was *born to dance*.
 - Spezbar and Thundaarn, dragon brothers, demigods and local heroes
+- Finethir Shinebright, powerful transmuter and also a sheep
