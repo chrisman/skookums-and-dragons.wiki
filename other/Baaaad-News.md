@@ -17,7 +17,7 @@ Spoilers here: https://winghornpress.com/adventures/a-wild-sheep-chase/
 
 - First game! This was Linda's first time at the table
 - Breaking the DM: Klick Klack (Alex) almost ended the game before it started by deciding to be sheep-phobic, and killed the main plot hook.
-- Continuity: game started at Enrique's Empanada Emporium, local shadowrunner hangout, but in the idyllic seaside town of Blue Harbor
+- Continuity: game started at Enrique's Empanada Emporium, local shadowrunner hangout, but in the idyllic seaside town of [[Blue Harbor]]
 - wtf: the team named itself **Dirty Bloody Viscera**
     - DBV also stands for Devil, Bird, and Vine-swinger?
 - 🔥🔥🔥 Halfrek notices that the California King beddragon is mostly made of wood, [pulls a Fisty](https://github.com/chrisman/skookums-and-dragons/wiki/23-the-end#big-fight), and sets it friggin on fire with themself in the middle of the blaze!
