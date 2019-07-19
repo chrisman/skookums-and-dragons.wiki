@@ -8,6 +8,7 @@ Business goblin
 
 <img src="/chrisman/skookums-and-dragons/wiki/images/buckets.png" alt="axe get" width="200">
 <img src="/chrisman/skookums-and-dragons/wiki/images/buckets.png" alt="axe get" width="200">
+<img src="/chrisman/skookums-and-dragons/wiki/images/buckets.png" alt="other uses for buckets" title="climbing on buckets during combat" width="200">
 
 Src:
 [003](https://github.com/chrisman/skookums-and-dragons/wiki/Like-Cats-and-Dogs)
