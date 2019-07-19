@@ -31,4 +31,4 @@ Visit the [Project Board](https://github.com/chrisman/skookums-and-dragons/proje
 5. [[Broken Shield]]
 6. [[Mud Tree]]
 7. [[Fire In The Sky]]
-8. [[Eastside]]
+8. [[Explodey Town and the Boom Boom Room]]
