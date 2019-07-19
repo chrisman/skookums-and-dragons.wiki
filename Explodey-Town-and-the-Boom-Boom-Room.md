@@ -12,7 +12,7 @@ Dash tries to move the bookcase but it is too heavy for his puny little arms, so
 
 Behind the bookshelf are a few steps leading down into the earth and at the bottom of the steps is a huge, thick steel door.
 
-> **Dash**: He has a bomb shelter.
+> **Dash**: He has a bomb shelter?
 >
 > **Gronk**: He has a Boom Boom Room.
 
