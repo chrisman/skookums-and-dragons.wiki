@@ -28,16 +28,9 @@ Confirmed sessions are checkmarked
 
 ## May
 - [x] May 23: A War Most Cold
-- [x] ~May 28: Table Top Tuesday!~
-- [x] ~May 30: Double Shenanagins!~
 
 ## June
-- [x] ~June 6: A War Most Cold~
-- [x] ~June 6: Waterdeep Dragon Heist~
-- [x] ~June 13: Eberron: Whispers in the Dark~
 - [x] June 13: A War Most Cold
-- [x] ~June 20: A War Most Cold~
-- [x] ~June 20: Waterdeep Dragon Heist~
 - [x] June 20: [[Oneshot: "Baaaad News"|other]]
 - [x] June 27: [[Oneshot: Monsters in the Woods|monsters in woods]]
 
