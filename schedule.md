@@ -43,10 +43,9 @@ Confirmed sessions are checkmarked
 
 ## July
 - [x] July 11: [[oneshot|other]]
-- [ ] July 18: A War Most Cold
-- [ ] July 18: Waterdeep Dragon Heist
+- [x] July 18: A War Most Cold
 - [ ] July 25 : [[Oneshot|other]]
-- [ ] June 30: Table Top Tuesday!
+- [ ] July 30: Table Top Tuesday!
 
 ## August
 - [ ] August 1: A War Most Cold
