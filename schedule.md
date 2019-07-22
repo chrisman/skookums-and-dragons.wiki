@@ -35,7 +35,7 @@ Confirmed sessions are checkmarked
 - [x] June 27: [[Oneshot: Monsters in the Woods|monsters in woods]]
 
 ## July
-- [x] July 11: [[oneshot|other]]
+- [x] July 11: [[Oneshot: Lighthouse Frighthouse|other]]
 - [x] July 18: A War Most Cold
 - [ ] July 25 : [[Oneshot|other]]
 - [ ] July 30: Table Top Tuesday!
