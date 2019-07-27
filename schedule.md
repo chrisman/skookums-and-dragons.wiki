@@ -38,6 +38,7 @@ Confirmed sessions are checkmarked
 - [x] July 11: [[Oneshot: Lighthouse Frighthouse|other]]
 - [x] July 18: A War Most Cold
 - [ ] July 25 : [[Oneshot|other]]
+- [ ] July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
 - [ ] July 30: Table Top Tuesday!
 
 ## August
