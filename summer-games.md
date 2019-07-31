@@ -1,0 +1,1 @@
+It's time for the Summer Games in Blue Harbor! You'll be competing for the Gold Cup in a series of games against your rivals from Beartown. Surely nothing unexpected or nefarious will happen during the competition!
