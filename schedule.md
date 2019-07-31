@@ -37,10 +37,10 @@ Confirmed sessions are checkmarked
 ## July
 - [x] July 11: [[Oneshot: Lighthouse Frighthouse|other]]
 - [x] July 18: A War Most Cold
-- [ ] July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
+- [x] July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
 
 ## August
-- [ ] August 1: A War Most Cold
+- [x] August 1: Oneshot
 - [ ] August 1: Waterdeep Dragon Heist
 - [ ] August 15: A War Most Cold
 - [ ] August 15: Waterdeep Dragon Heist
