@@ -21,3 +21,4 @@ Just let us know in #tabletop so we can get a headcount and plan accordingly.
 3. [[Baaaad News]]
 4. [[Monsters in Woods]]
 5. [[Lighthouse Frighthouse]]
+6. [[Summer Games]]
