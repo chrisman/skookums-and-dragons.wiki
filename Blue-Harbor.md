@@ -1,4 +1,4 @@
-Blue Harbor is an idyllic seaside town.
+Blue Harbor is an idyllic seaside town, where not everything is as it seems.
 
 ## Notable Features
 
