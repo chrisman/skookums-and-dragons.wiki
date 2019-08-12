@@ -40,7 +40,6 @@ Confirmed sessions are checkmarked
 - [x] July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
 
 ## August
-- [ ] August 1: Waterdeep Dragon Heist
 - [x] August 15: A War Most Cold
 - [ ] August 15: Waterdeep Dragon Heist
 - [ ] August 22: [[Oneshot|other]]
