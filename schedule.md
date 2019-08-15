@@ -41,7 +41,6 @@ Confirmed sessions are checkmarked
 
 ## August
 - [x] August 15: A War Most Cold
-- [ ] August 15: Waterdeep Dragon Heist
 - [ ] August 22: [[Oneshot|other]]
 - [ ] August 27: Table Top Tuesday!
 - [ ] August 29: Double Shenanagins!
