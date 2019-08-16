@@ -40,10 +40,7 @@ Confirmed sessions are checkmarked
 - [x] July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
 
 ## August
-- [x] August 1: Oneshot
-- [ ] August 1: Waterdeep Dragon Heist
-- [ ] August 15: A War Most Cold
-- [ ] August 15: Waterdeep Dragon Heist
+- [x] August 15: A War Most Cold
 - [ ] August 22: [[Oneshot|other]]
 - [ ] August 27: Table Top Tuesday!
 - [ ] August 29: Double Shenanagins!
