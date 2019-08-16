@@ -3,6 +3,14 @@
 ## Impromptu Foot Races
 As the gang continues south along the top of the wall, they notice an owl circling over head. That's weird.
 
+<details>
+
+<summary>map of wayside</summary>
+
+[[/files/wayside.jpg|sketch of wayside]]
+
+</details>
+
 They approach the next guard, who reveals that the guards are just citizens doing community service, and that Eastside is under the surveillance and under the thumb of the Lord Commander and his undermages, whose spy familiars include rats and owls... like the ones circling overhead.
 
 The gang continues on their way.
