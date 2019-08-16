@@ -7,7 +7,7 @@ As the gang continues south along the top of the wall, they notice an owl circli
 
 <summary>map of wayside</summary>
 
-[[/files/wayside.jpg|sketch of wayside]]
+<img src="/chrisman/skookums-and-dragons/wiki/images/wayside.jpg">
 
 </details>
 
