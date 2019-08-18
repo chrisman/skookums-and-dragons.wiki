@@ -300,6 +300,13 @@ If the players somehow manage to summon Blibdoolpoolp, use the [Kraken stat bloc
 
 **How**: Didn't quite get to 20. To use, roll a D6 and a D8 together. D6 is effectively a coin toss: evens, roll on the first 8, odds roll on the second 8.
 
+**Edit**: also see these madness tables:
+
+1. [d100_insanity_effects](https://www.reddit.com/r/d100/comments/7hjhkj/d100_insanity_effects/)
+2. [Alternative Indefinite Madness Table](https://www.reddit.com/r/DnDBehindTheScreen/comments/4q9fwv/alternative_indefinite_madness_table_5e/)
+
+Table:
+
 1. You hear somebody whisper your voice and giggle.
 2. You're afraid your teeth are going to fall out and bees will swarm from your empty gum sockets
 3. This is not your skin. Whose skin is this? Where is your skin?
