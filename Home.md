@@ -6,7 +6,7 @@ This is the home for _Tabletop Thursday_ games.
 
 ~Below is an outline. [[Click here|schedule]] for a schedule with dates.~
 
-There are no currently schedule games.
+There are no currently scheduled games.
 
 ### <abbr title="table top role playing games">TTRPG</abbr> Thursdays
 
