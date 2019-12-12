@@ -2,7 +2,7 @@ An all female, all goblinoid, anarchist jazz/funk/soul band.
 
 Members:
 
-- 🎸 Joblin the Goobleen: Goblin. Small and green. Band leader. Just here for the music. Guitar/lute, keys, etc.
+- 🎸 "Janice" Joblin the Goobleen: Goblin. Small and green. Band leader. Just here for the music. Guitar/lute, keys, etc.
 
 - 🎻 Nails. Hobgoblin. Bass. Wears army fatigues, a beret, and tinted round beatnik "John Lennon" glasses. The political agitator and brains of the group.
 
