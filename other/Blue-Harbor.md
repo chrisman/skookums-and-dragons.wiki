@@ -1,10 +1,10 @@
-Blue Harbor is an idyllic seaside town, where not everything is as it seems.
+> Welcome to Blue Harbor, an idyllic seaside town where not everything is as it seems.
 
 ## Notable Features
 
 - [[Enrique's Empanada Emporium|enriques]]
 - a notable lack of a lighthouse / a crumbling desecrated lighthouse in the harbor
-- an entrance to the Underdark under the harbor
+- an entrance to the Underdark under the harbor?
 
 ## Notable Residents
 
