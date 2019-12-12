@@ -12,5 +12,5 @@
 - [[Billy the Bard|Lighthouse Frighthouse]], a fat, sweaty halfling who was *born to dance*.
 - [[Spezbar and Thundaarn|Lighthouse Frighthouse]], dragon brothers, demigods and local heroes
 - [[Finethir Shinebright|Baaaad News]], powerful transmuter and also a sheep
-- the [[Goblinist Manifesto]] 🎸🎹🎺🥁
+- the [[Goblinist Manifesto]] 🎸🎹🎻🥁
 - [[Barnabus Teach]]
