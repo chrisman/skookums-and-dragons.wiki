@@ -13,3 +13,4 @@
 - [[Spezbar and Thundaarn|Lighthouse Frighthouse]], dragon brothers, demigods and local heroes
 - [[Finethir Shinebright|Baaaad News]], powerful transmuter and also a sheep
 - the [[Goblinist Manifesto]] 🎸🎹🎺🥁
+- [[Barnabus Teach]]
