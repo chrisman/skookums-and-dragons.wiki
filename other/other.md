@@ -22,3 +22,4 @@ Just let us know in #tabletop so we can get a headcount and plan accordingly.
 4. [[Monsters in Woods]]
 5. [[Lighthouse Frighthouse]]
 6. [[Summer Games]]
+7. [[Winter Splendor]]
