@@ -41,35 +41,6 @@ Confirmed sessions are checkmarked
 
 ## August
 - [x] August 15: A War Most Cold
-- [ ] August 22: [[Oneshot|other]]
-- [ ] August 27: Table Top Tuesday!
-- [ ] August 29: Double Shenanagins!
-
-## September
-- [ ] September 5: A War Most Cold
-- [ ] September 5: Waterdeep Dragon Heist
-- [ ] September 19: A War Most Cold
-- [ ] September 19: Waterdeep Dragon Heist
-- [ ] September 24: Table Top Tuesday!
-- [ ] September 26: [[Oneshot|other]]
-
-## October
-- [ ] October 3: A War Most Cold
-- [ ] October 3: Waterdeep Dragon Heist
-- [ ] October 17: A War Most Cold
-- [ ] October 17: Waterdeep Dragon Heist
-- [ ] October 24: [[Oneshot|other]]
-- [ ] October 29: Table Top Tuesday!
-- [ ] October 31: SPOOOOOKY D&D
-
-## November
-- [ ] November 7: A War Most Cold
-- [ ] November 7: Waterdeep Dragon Heist
-- [ ] November 21: A War Most Cold
-- [ ] November 21: Waterdeep Dragon Heist
 
 ## December
-- [ ] December 5: A War Most Cold
-- [ ] December 5: Waterdeep Dragon Heist
-- [ ] December 19: A War Most Cold
-- [ ] December 19: Waterdeep Dragon Heist
+- [x] December 12: [[Oneshot: winters splendor|other]]
