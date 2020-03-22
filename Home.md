@@ -4,23 +4,17 @@ This is the home for _Tabletop Thursday_ games.
 
 ## Schedule
 
-~Below is an outline. [[Click here|schedule]] for a schedule with dates.~
+We have two activities:
 
-There are no currently scheduled games.
+1. TTRPG Thursdays: our weekly D&D game
 
-### <abbr title="table top role playing games">TTRPG</abbr> Thursdays
+2. Tabletop Tuesdays: Last Tuesday of the month = boardgames and whatnot
 
-```
-🚧 under construction 🚧
-👷‍♀️ pardon our dust 👷‍♀️
-```
-
-### Table Top Tuesday
-- Last Tuesday of the month
+see: [[schedule]]
 
 ## Current Games
 
-None 😭
+- [[Storm King's Thunder]] - the giants are going crazy! what's going on!
 
 ## Archived Games: complete, retired, or abandoned
 
