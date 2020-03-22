@@ -29,14 +29,16 @@ Thursdays at 5:30 eastern. They will last ~4 hours, until 9:30 eastern.
 
 It happens. You won't be penalized or anything. Give notice, and then the game goes on!
 
-- Notice: Let the DM know ahead of time.
+- Give notice: Let the DM know at least a day ahead of time if you can.
 
 - The game goes on: Games are not canceled. As long as 2 people (or even 1 person) wants to play, we will play. We will either NPC the missing players PC (with permission) or will have one-shots (non-canon side quests, flash back episodes, etc).
 
 ### 1.3 What's the tech stack?
 
-1. zoom: Pretty much all in-game communication
-2. slack: discussion and planning outside the game.
+1. Zoom: Pretty much all in-game communication
+
+2. Slack: discussion and planning outside the game.
+
 3. dndbeyond: character sheets, inventory, leveling up, etc
 
 We can experiment with collaborative whiteboarding for battlemaps as needed.
@@ -56,7 +58,9 @@ Details about the world, and what's going on inside it.
 
 ### 2.3 What's the tone?
 
-I don't want it to be Game Of Thrones serious, but I also don't want it to be Monty Python madcap either. Shooting for somewhere right in the middle.
+Less serious than Game of Thrones.
+
+More serious than Monty Python.
 
 ### 2.4 What's off limits?
 
