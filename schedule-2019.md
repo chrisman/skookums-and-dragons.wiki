@@ -1,4 +1,4 @@
-# 2019 Schedule
+# Schedule
 
 Confirmed sessions are checkmarked
 
