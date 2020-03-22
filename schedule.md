@@ -1,4 +1,6 @@
-# Schedule
+<details>
+
+<summary>2019 schedule</summary>
 
 Confirmed sessions are checkmarked
 
@@ -44,3 +46,5 @@ Confirmed sessions are checkmarked
 
 ## December
 - [x] December 12: [[Oneshot: winters splendor|other]]
+
+</details>
