@@ -14,7 +14,7 @@ see: [[schedule]]
 
 ## Current Games
 
-- [[Storm King's Thunder]] - the giants are going crazy! what's going on!
+- [[Storm King's Thunder|storm-kings-thunder]] - the giants are going crazy! what's going on!
 
 ## Archived Games: complete, retired, or abandoned
 
