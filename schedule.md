@@ -1,3 +1,19 @@
+2020 Schedule
+
+## February
+- [ ] 🎉 February 22: Two Year Skookums & Dragons Anniversary 🎉
+
+## March
+- [ ] 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
+- [x] March 24: SKT Session 0
+- [x] March 26: SKT Session 1
+
+## July
+- [ ] July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
+
+## December
+- [ ] December xx: Holiday One-shot
+
 <details>
 
 <summary>2019 schedule</summary>
