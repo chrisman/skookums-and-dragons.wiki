@@ -1,1 +1,1 @@
-https://www.dndbeyond.com/campaigns/947597
+the campaign: https://www.dndbeyond.com/campaigns/947597
