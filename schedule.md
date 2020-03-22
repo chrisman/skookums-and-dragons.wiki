@@ -7,18 +7,18 @@
 - ✅ complete / successful
 
 ## February
-- 🚫 🎉 February 22: Two Year Skookums & Dragons Anniversary 🎉
+- 🚫 February 22: Two Year Skookums & Dragons Anniversary 🎉
 
 ## March
-- 🚫 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
+- 🚫 March 4: March Forth for [[Game Masters Day]]! 🎉
 - 📅 March 24: SKT Session 0
 - 📅 March 26: SKT Session 1
 
 ## July
-- 👀 July 27: 🎉 [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
+- 👀 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
 
 ## December
-- 👀 December xx: Holiday One-shot
+- 👀 Holiday One-shot
 
 <details>
 
