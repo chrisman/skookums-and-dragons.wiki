@@ -4,11 +4,7 @@ This is the home for _Tabletop Thursday_ games.
 
 ## Schedule
 
-We have two activities:
-
-1. TTRPG Thursdays: our weekly D&D game
-
-2. Tabletop Tuesdays: Last Tuesday of the month = boardgames and whatnot
+We are currently practicing good social distancing and keeping each other sane during the quarantine with a remote campaign.
 
 see: [[schedule]]
 
