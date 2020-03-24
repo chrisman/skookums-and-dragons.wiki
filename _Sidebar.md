@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Schedule]]
-- [[Storm Kings Thunder]]
+- [[Storm King's Thunder]]
