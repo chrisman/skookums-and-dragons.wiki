@@ -4,4 +4,4 @@
 
 - [[session zero document|skt-session-zero]]
 
-- [[The Crew|Storm King's Thunder Cast]]
+- [[The Crew|Storm Kings Thunder Cast]]
