@@ -11,8 +11,15 @@
 
 ## March
 - 🚫 March 4: March Forth for [[Game Masters Day]]! 🎉
-- 📅 March 24: SKT Session 0
-- 📅 March 26: SKT Session 1
+- ✅ March 24: SKT Session 0
+- ✅ March 26: SKT Session 1
+
+## April
+- 📅 April 2: SKT Session 2
+- 📅 April 9: SKT Session 3
+- 📅 April 16: SKT Session 4
+- 📅 April 23: SKT Session 5
+- 📅 April 30: SKT Session 6
 
 ## July
 - 👀 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
