@@ -1,5 +1,7 @@
 ### Entry 1 _(Pre-Session 1)_:
-Hey me, sorry for not journaling more before this. It's just that I've been busy meeting people and I didn't want them thinking I was taking notes on them when all I would really be doing is entirely recording our every interaction.
+Hey Me, 
+
+Sorry for not journaling more before this. It's just that I've been busy meeting people and I didn't want them thinking I was taking notes on them when all I would really be doing is entirely recording our every interaction.
 
 Let me catch you up:
 
