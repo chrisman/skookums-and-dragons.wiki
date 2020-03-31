@@ -22,7 +22,7 @@ I've got to get this one down while the memory is fresh!
 
 As we approached the town of Nightstone, we heard the church bell ringing persistently as if someone was in trouble or it was 9,000,000 o'clock. Upon reaching the gates, I helped Agent Cooper identify some tracks that led into town. Cooper wasn't sure, but I cleared up any confusion and asserted that they were left by goblins, people and wolves or dogs... or something with paw shaped feet or regular feet shaped feet. 
 
-As we stormed into town, Bull slammed his totem into the ground. The ground shook. He should really get a cart to carry that thing around. It can't be good for his back to be lugging it around like he does.
+As we stormed into town, Bull slammed his totem into the ground. The earth around us shook. He should really get a cart to carry that thing around. It can't be good for his back to be lugging it around like he does.
 
 Anywho, there were large stones strewn about the town. It doesn't appear that these were purposeful decoration as many buildings seemed to be damaged as if they had been struck by the boulders. I stood on a boulder. It was pretty great. Looking past this, we spotted some man-faced wolves that were eating a pig. We killed them. The wolves. The pig was already dead.
 
