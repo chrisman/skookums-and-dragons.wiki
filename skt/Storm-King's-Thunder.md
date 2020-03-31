@@ -6,4 +6,4 @@
 
 - [[The Crew|Storm Kings Thunder Cast]]
 
-- Oscar's Journal
+- [[The Journal of Oscar Del Pinto|The-Journal-of-Oscar-Del-Pinto]]
