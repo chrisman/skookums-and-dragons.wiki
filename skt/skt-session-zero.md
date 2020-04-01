@@ -1,4 +1,4 @@
-This is a social contract for our game.
+This is a social contract for our game. It's our Playing Together Agreement.
 
 Outline:
 
@@ -19,7 +19,7 @@ Outline:
 
 ## 1. Coordination: How games happen
 
-Before we can even talk about the game, we need to know logistics about sceduling, and how games happen.
+Before we can even talk about the game, we need to know logistics about scheduling, and how games happen.
 
 ### 1.1 When are games?
 
