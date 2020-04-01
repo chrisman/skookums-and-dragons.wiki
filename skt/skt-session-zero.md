@@ -23,7 +23,9 @@ Before we can even talk about the game, we need to know logistics about scedulin
 
 ### 1.1 When are games?
 
-Thursdays at 5:30 eastern. They will last ~4 hours, until 9:30 eastern.
+- When: Thursdays at 5:30 PM eastern.
+
+- How long: We aim for a 3 hour timebox, ending at 8:30 PM eastern, plus or minus 15 minutes
 
 ### 1.2 What if I miss a game?
 
