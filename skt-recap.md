@@ -1,5 +1,7 @@
 ## 00001: Welcome to Nightstone
 
+tldr: Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
+
 Our heroes accepted a summons from Lady Nandar to help mediate a seemingly irreconcilable dispute between the settlement of Nightstone and their neighbors to the north, the wild elves of Ardeep Forest.
 
 Upon arriving at Nightstone, however, they found the town laid to waste, destroyed by large boulders dropped from above. The town was furthermore currently being ransacked by the Pinback Goblins, a mischievous clan named for their distinctive way of pinning their ears back behind their heads.
