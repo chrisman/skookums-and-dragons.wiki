@@ -15,3 +15,11 @@ The villagers fled the town to seek refuge in the network of bat caves to the no
 After the interrogation, Bigly went on a solo adventure to the Nightstone Keep where he discovered the body of the team's benefactor, Lady Nandar, laid out in the great hall being watched over by four guards.
 
 Agent Cooper discovered that the Pinbacks are not quite so harmless when not outnumbered when five of them ambushed him, filled him with arrows, and knocked him right out. Chef worked to stabilize him before he succumbed to his wounds while Coruthu, Bull, and Milkboy provided cover.
+
+## 00002 New Friends
+
+Our heroes finally rid Nightstone of the Pinback incursion. Along the way, they picked up some loot and befriended Skrillex the winged cat.
+
+At the Nightstone Inn they captured Kella Darkhope, a spy working for the Black Network, and also Mister Wiggles the flying snake. And Yum-yum and the goblin chef apprenticed herself to Chef.
+
+
