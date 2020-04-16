@@ -16,10 +16,8 @@ After the interrogation, Bigly went on a solo adventure to the Nightstone Keep w
 
 Agent Cooper discovered that the Pinbacks are not quite so harmless when not outnumbered when five of them ambushed him, filled him with arrows, and knocked him right out. Chef worked to stabilize him before he succumbed to his wounds while Coruthu, Bull, and Milkboy provided cover.
 
-## 00002 New Friends
+## 00002 Friendquest
 
 Our heroes finally rid Nightstone of the Pinback incursion. Along the way, they picked up some loot and befriended Skrillex the winged cat.
 
 At the Nightstone Inn they captured Kella Darkhope, a spy working for the Black Network, and also Mister Wiggles the flying snake. And Yum-yum and the goblin chef apprenticed herself to Chef.
-
-
