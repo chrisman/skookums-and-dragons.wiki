@@ -13,3 +13,13 @@
 - [[The Journal of Oscar Del Pinto|The-Journal-of-Oscar-Del-Pinto]]
 
 - [[DM Recaps|skt-recap]]
+
+## maps
+
+<details>
+
+<summary>Nightstone</summary>
+
+![nightstone](images/nightstone.png)
+
+</details>
