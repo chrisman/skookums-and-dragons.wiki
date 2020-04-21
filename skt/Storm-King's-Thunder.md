@@ -20,7 +20,7 @@
 
 <summary>The Savage Frontier</summary>
 
-![the savage frontier](images/fronties.png)
+![the savage frontier](images/frontier.jpg)
 
 </details>
 
