@@ -21,3 +21,25 @@ Agent Cooper discovered that the Pinbacks are not quite so harmless when not out
 Our heroes finally rid Nightstone of the Pinback incursion. Along the way, they picked up some loot and befriended Skrillex the winged cat.
 
 At the Nightstone Inn they captured Kella Darkhope, a spy working for the Black Network, and also Mister Wiggles the flying snake. (Bigly struggled mightily to shove the snake into his bag.) And Yum-yum the goblin chef apprenticed herself to Chef.
+
+New Friend Roll Call!
+
+1. Yum Yum: Chef's mentee
+
+2. Mister Wiggles: Bigly's buddy
+
+3. Skrillex: Coruthu's companion
+
+4. Kella: Cooper's object of suspicion
+
+## 00003 Ear Takers
+
+The gang wakes up the next morning at Nightstone Inn and magnanimously decides not to kill Kella. To celebrate, they all enjoy a smashing eggs benedict breakfast prepared by Chef and Yum Yum.
+
+A bunch of Kella's Zhentarim teammates show up, lead by Xolkin Alassander. They aim to restore the town in the wake of the giant attack and establish Nightstone as a Zhentarim base of operations.
+
+Before the gang can proceed to Drip Drop Caves to rescue the villagers, they hear war drums in the distance. The Ear Takers--a clan of orcs named for their gruesome tradition of wearing elf ear medallions around their necks--have been displaced from their usual territory by encroaching hill giants. They approach Nightstone and try to take the town.
+
+Bigly flies out into the fray and teams up with Mister Wiggles to punch out some orcs. Milk Boy and the Zhents pick orcs off from atop the wall. Coruthu, Chef, Bull, and Cooper defend the breach in the wall after the orcs discover it and start slowly pouring into the town.
+
+The orcs lose over half their number without gaining a foothold in the city and flee into the surrounding hills.
