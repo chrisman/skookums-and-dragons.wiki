@@ -18,6 +18,14 @@
 
 <details>
 
+<summary>The Savage Frontier</summary>
+
+![the savage frontier](images/fronties.png)
+
+</details>
+
+<details>
+
 <summary>Nightstone</summary>
 
 ![nightstone](images/nightstone.png)
