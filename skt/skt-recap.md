@@ -43,3 +43,13 @@ Before the gang can proceed to Drip Drop Caves to rescue the villagers, they hea
 Bigly flies out into the fray and teams up with Mister Wiggles to punch out some orcs. Milk Boy and the Zhents pick orcs off from atop the wall. Coruthu, Chef, Bull, and Cooper defend the breach in the wall after the orcs discover it and start slowly pouring into the town.
 
 The orcs lose over half their number without gaining a foothold in the city and flee into the surrounding hills.
+
+## 00004 Black Ooze
+
+The gang finally leaves Nightstone and heads toward the Drip Drop Caves to rescue the villagers.
+
+They approach the cave with Yum Yum who is ecstatic to pass on some cookin knowledge to her goblin family
+
+The team sneaks around to the side of the hill and finds a side entrance. They head in and confront a black pudding ooze. It sucks, but they defeat it.
+
+Continuing through the network of tunnels, they find the main cavern which--surprise!--is not, as expected, overrun by goblins, but instead teeming with kuo-toa who are in the process of disposing of goblin bodies.
