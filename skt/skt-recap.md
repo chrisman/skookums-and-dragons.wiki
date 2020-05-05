@@ -53,3 +53,23 @@ They approach the cave with Yum Yum who is ecstatic to pass on some cookin knowl
 The team sneaks around to the side of the hill and finds a side entrance. They head in and confront a black pudding ooze. It sucks, but they defeat it.
 
 Continuing through the network of tunnels, they find the main cavern which--surprise!--is not, as expected, overrun by goblins, but instead teeming with kuo-toa who are in the process of disposing of goblin bodies.
+
+## 00005 Fishy Cult
+
+So some little Danny DeVito looking fishy boys are being ordered around by some spooky hooded figures, clearing the cave of dead goblins.
+
+The gang sees one squad of bad guys bring a captured Yum Yum in from the south entrance, lead her off into one of the tunnels branching off the main cavern, and then leave without her.
+
+Bigly decides they've waited for action long enough and tries to sneak up on one of the cultists. His plan is pull its hood back so they can see what is hidden beneath the cloak.
+
+Unfortunately, one of the kuo-toa spots him mid-sneak and does a burble gurble glub glub and alerts everybody. So a big fight commences between the gang, a couple of cultists, some small fish boys with nets and spears and shields, and two magical big fish boys with pincer staffs.
+
+Some of the kuo-toa manage to net Bull and start to drag him away while poking him with spears. But Bull manages to do some crazy lightning and thunder stuff even while fully restrained, and obliterates a bunch of them, and then frees himself like no big deal.
+
+Bigly goes toe to toe with the Big Fishes and gets beat up a little bit, but also holds his own and stands his ground.
+
+Cooper goes and hides amongst some dead cultists and pops up now and then to shoot a fire arrow and do some sneak attacks.
+
+Chef throws his cleaver and does some truly vicious mockery of one of the big fish who seems to suddenly question his life choices.
+
+Coruthu moves across the battlefield and ultimately captures the one remaining cultist through an impressive and fortuitious display of intimidation. He sprouts wavering tentacles and roars at the hooded figure, who immediately starts to grovel and beg, and then calls off the remaining kuo-toa.
