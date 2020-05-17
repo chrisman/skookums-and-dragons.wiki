@@ -1,4 +1,4 @@
-## 00001: Welcome to Nightstone
+## 00001: Welcome to Nightstone (The Nightstone Saga)
 
 tldr: Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
 
@@ -16,7 +16,9 @@ After the interrogation, Bigly went on a solo adventure to the Nightstone Keep w
 
 Agent Cooper discovered that the Pinbacks are not quite so harmless when not outnumbered when five of them ambushed him, filled him with arrows, and knocked him right out. Chef worked to stabilize him before he succumbed to his wounds while Coruthu, Bull, and Milkboy provided cover.
 
-## 00002 Friendquest
+## 00002 Friendquest (The Nightstone Saga)
+
+tldr: Meeting lots of NPCs
 
 Our heroes finally rid Nightstone of the Pinback incursion. Along the way, they picked up some loot and befriended Skrillex the winged cat.
 
@@ -32,7 +34,9 @@ New Friend Roll Call!
 
 4. Kella: Cooper's object of suspicion
 
-## 00003 Ear Takers
+## 00003 Ear Takers (The Nightstone Saga)
+
+tldr: a tribe of orcs decends on Nightstone
 
 The gang wakes up the next morning at Nightstone Inn and magnanimously decides not to kill Kella. To celebrate, they all enjoy a smashing eggs benedict breakfast prepared by Chef and Yum Yum.
 
@@ -44,7 +48,9 @@ Bigly flies out into the fray and teams up with Mister Wiggles to punch out some
 
 The orcs lose over half their number without gaining a foothold in the city and flee into the surrounding hills.
 
-## 00004 Black Ooze
+## 00004 Black Ooze (The Nightstone Saga)
+
+tldr: Finally head to the Drip Drop Caves. Encounter a black ooze and a lack of goblins.
 
 The gang finally leaves Nightstone and heads toward the Drip Drop Caves to rescue the villagers.
 
@@ -54,7 +60,9 @@ The team sneaks around to the side of the hill and finds a side entrance. They h
 
 Continuing through the network of tunnels, they find the main cavern which--surprise!--is not, as expected, overrun by goblins, but instead teeming with kuo-toa who are in the process of disposing of goblin bodies.
 
-## 00005 Fishy Cult
+## 00005 Fishy Cult (The Nightstone Saga)
+
+tldr: Wage battle with cultists and fish people
 
 So some little Danny DeVito looking fishy boys are being ordered around by some spooky hooded figures, clearing the cave of dead goblins.
 
@@ -74,7 +82,9 @@ Chef throws his cleaver and does some truly vicious mockery of one of the big fi
 
 Coruthu moves across the battlefield and ultimately captures the one remaining cultist through an impressive and fortuitious display of intimidation. He sprouts wavering tentacles and roars at the hooded figure, who immediately starts to grovel and beg, and then calls off the remaining kuo-toa.
 
-## 00006 The Rescue
+## 00006 The Rescue (The Nightstone Saga)
+
+tldr: Rescue the villagers. The Big Bad escapes.
 
 Our heroes entreat the cultist Shure to take them to the holding pen where the Nightstone villagers are. He eagerly complies and leads them to and through the northeast tunnel.
 
