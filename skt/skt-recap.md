@@ -73,3 +73,67 @@ Cooper goes and hides amongst some dead cultists and pops up now and then to sho
 Chef throws his cleaver and does some truly vicious mockery of one of the big fish who seems to suddenly question his life choices.
 
 Coruthu moves across the battlefield and ultimately captures the one remaining cultist through an impressive and fortuitious display of intimidation. He sprouts wavering tentacles and roars at the hooded figure, who immediately starts to grovel and beg, and then calls off the remaining kuo-toa.
+
+## 00006 The Rescue
+
+Our heroes entreat the cultist Shure to take them to the holding pen where the Nightstone villagers are. He eagerly complies and leads them to and through the northeast tunnel.
+
+He cautions them to stay quiet because of the bats as he leads them into a holding area guarded by one lone, nervous looking kuo-toa, who jumps at the sight of them, and then holds one long finger to its wide lips and shushes at them.
+
+There's a large conical hole in the center of the room receding deep down into the ground, farther than the eye can see. Around the edges of the room are three 10 foot high ledges atop which huddle small groups of terrified villagers. They are not restrained or enclosed in any way. It seems the natural features of the room are sufficient to hold them in place.
+
+Bigly approaches the hole and bellows down into it, "Hello, bats!" The villagers immediately drop to the ground and curl up and cover their heads and the backs of their necks with their arms and hands.
+
+A wall of air rushes up hits Bigly as hundreds of thousands of bats are startled into action. They beat their leathery wings and start screeching, and then fly up into the cave. Visibility is reduced to less than an arm's length. Everybody is cut and scratched by wings, teeth, and claws as the bats whirlwind in a panicked fury.
+
+Coruthu uses his animal sense to try to plead and reason with them, but they are too many and too crazed. Milk Boy flails about with a dagger and kills a couple bats but makes no dent in the swarm.
+
+Eventually the bats calm down on their own and start receding back into the hole.
+
+As they do, Cooper takes advantage of the situation to rush the kuo-toa, who is still cowering from the attack, and kick him into the big ball of bats, which, as a single mass, somehow manages to support his weight for a brief second before descending with him down into the depths.
+
+Our heroes help the villagers down from their ledges. Among them is the stout dwarf Morak ur Gray, proprietor of the Nightstone Inn and acting leader of the townsfolk in the absence of Lady Nandar.
+
+He tells them that the cultists had just recently taken Teela, a beloved neighbor. And that if they hurry, they might be able to rescue her from whatever dark fate they have in store for her.
+
+Also among the captives is Yum Yum, who fears that the cultists may have captured and killed her children. She runs off to the sleeping caves to look for them.
+
+Shure, still enthralled by Coruthu and mistaking him for a high level operative of his own cult, tells him nearly everything he knows about nearly everything, including the caves and the cult. He calls his lord The Lurker in the Deep, and The Bringer of Storms. The gang decides he's been just about as useful as he's ever going to be (and also he's kind of creepy) so Bigly kicks him into the hole, and everybody runs away as the bats go into another frenzy.
+
+In the main cavern, Morak leads the townsfolk out of the cave and back to Nightstone. One somewhat competent but ultimately expendable town guard remains behind with the heroes to guide them through the cave network. (He doesn't even get a name besides "Guardsman #2," and in about 3 seconds the players and the DM will all forget he's even there.)
+
+Milk Boy and Cooper find some kuo-toa tracks exiting the holding cave and heading into tunnel to the north, and the gang ventures forth to find the cultists and rescue Teela.
+
+The tunnel is much longer than any they've been in yet, and recedes steadily down into the earth. Eventually it opens up to reveal an enormous underground lake. The shore stretches out to either side farther than can be seen, and the water stretches away in the same way. No walls or features can be seen beyond it. With no tides or waves acting on the water, the surface is eerily still.
+
+Just past the shore, waist deep in the water, four cultists are supporting what appears to be a human form wrapped in thick cloth and bound with thick cords at the ankles, knees, hips, shoulders, and neck.
+
+On the shore are three more such bundles in a heap, soaking wet, carelessly discarded. They don't move.
+
+Our heroes interrupt the ritual and catch the cultists by surprise. Their ranged attacks make quick work of three of them, and the final remaining one throws back their hood to reveal the corpse-like face of the High Priestess.
+
+Her skin is translucent and pale, blue veins clearly visible beneath, spider-webbing across her face and throat. Her eyes are dark orbs of swirling, inky blackness. Her hair is long dark braids which writhe like tentacles.
+
+She channels some unknown power and a booming voice emerges from her, from the water, from the walls of the cave. It thunders in some unknown language, and half the group halts in fear.
+
+Cooper starts raining down arrows on the priestess, while Chef takes turns inspiring his teammates and mocking their opponents, driving one of the cultists mad with the discordant whispers in its head, and at one point--perhaps inspired by the recent encounter with the bats--engulfing the cultists in a horrifying cloud of swirling cleavers and slashing chefs knives.
+
+Bull holds back and focuses his efforts on sending a spectral, glowing greataxe around the battlefield, hacking and slashing as it goes.
+
+Coruthu uses illusion magic to brand himself with the mark of his patron, a mass of tentacles reaching out from a black cloud--the same mark the cultists wear--and wades out into the water admonishing and berating them like an angry dad on behalf of their shared patron. The priestess talks to Coruthu out in the water, calling him "little brother" and assuring him that her fight is not with him.
+
+While all this is going on, Milk Boy fires his prized blink arrow into the water near the floating body which had started to sink below the surface. Once the arrow hits the bottom of the lake, he is instantly pulled through a small planar rift and is immediately ejected again at the arrow's location. Snatching the arrow with one hand, he pushes off the lake bottom, swims upward, and hauls the bound form back up to the surface, and then back to the shore. He cuts open the cords and unwraps the bundle to reveal a mostly dead--but slightly alive!--Teela.
+
+Out gunned and outclassed, the priestess summons forth a writing mass of tentacles much like Coruthu's and uses it as cover to retreat further back into the water and disappear under its still surface.
+
+This one got away. But the heroes saved Teela from becoming a human sacrifice, and they freed all the villagers who were lucky enough to survive the combined efforts of the giants, the goblins, and the cultists.
+
+Back in the village, the Zhenterim make good on their promise to help rebuild. They supply food, aide, and medicine to the Nightstonians, who start the long, slow process of putting their town and their lives back together.
+
+Most of the town is living and operating out of the Nightstone Inn at this point. The rooms inside are reserved for Morak and our heroes, now hailed as Heroes of the Town, and a few select others. Many tents and temporary structures surround the inn and fill the town square.
+
+Our heroes spend about two weeks in the town helping with repairs while resting and recovering themselves.
+
+Eventually Morak gathers them all and tells them that the townsfolk now have the resources and the resolve to finish restoring Nightstone on their own. Heroes of their might and skill must be of more use elsewhere. News has arrived of giant attacks in other places, on other towns. They will always be welcome as saviors of the town whenever they come back, but they should feel free to leave now and continue their adventure.
+
+Finally, he mentions one last way they might help Nightstone. The elderly couple who owned Skrillex and who perished in the giant attack had a grown son named Markham who is the sheriff of Bryn Shander, far to the north. Morak asks that the heroes travel to Icewind Dale and deliver Skrillex safely to Markham, and tell him the sad news of his parents' passing.
