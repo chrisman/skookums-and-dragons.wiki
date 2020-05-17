@@ -134,6 +134,12 @@ Most of the town is living and operating out of the Nightstone Inn at this point
 
 Our heroes spend about two weeks in the town helping with repairs while resting and recovering themselves.
 
-Eventually Morak gathers them all and tells them that the townsfolk now have the resources and the resolve to finish restoring Nightstone on their own. Heroes of their might and skill must be of more use elsewhere. News has arrived of giant attacks in other places, on other towns. They will always be welcome as saviors of the town whenever they come back, but they should feel free to leave now and continue their adventure.
+They finally put together all the pieces of the tragedy of Nightstone: unknown to anybody here, a clan of hill giants started rampaging through the hills past the Ardeep Forest, displacing the Pinback goblins and the Ear-Taker orcs. By the time the cloud giants attacked the town, the Pinbacks had already settled in the Drip Drop caves. The Ear-Takers were severly depleted after fighting back against the giants and then clashing with the elves of Ardeep Forest.
+
+With all that in place, when the townspeople fled the cloud giant attack, the gobins and orcs just happened to be in position to hold the cave and converge on the town.
+
+The part of the story that continues to be mysterious is the role of the cult of the deep: where they came from and what their goal is. How they managed to sieze control of the cave from the Pinbacks. One consequence of their appearance is that Coruthu can now be seen for the first time without his steadfast hook at his side.
+
+Eventually Morak gathers our heroes and tells them that the townsfolk now have the resources and the resolve to finish restoring Nightstone on their own. Heroes of their might and skill must be of more use elsewhere. News has arrived of giant attacks in other places, on other towns. They will always be welcome as saviors of the town whenever they come back, but they should feel free to leave now and continue their adventure.
 
 Finally, he mentions one last way they might help Nightstone. The elderly couple who owned Skrillex and who perished in the giant attack had a grown son named Markham who is the sheriff of Bryn Shander, far to the north. Morak asks that the heroes travel to Icewind Dale and deliver Skrillex safely to Markham, and tell him the sad news of his parents' passing.
