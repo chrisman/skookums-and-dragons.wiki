@@ -1,5 +1,7 @@
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
+- date: 2020-04-02
+
 tldr: Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
 
 Our heroes accept a summons from Lady Nandar to help mediate a seemingly irreconcilable dispute between the settlement of Nightstone and their neighbors to the north, the wild wood elves of Ardeep Forest.
@@ -17,6 +19,8 @@ After the interrogation, Bigly goes on a solo adventure to the Nightstone Keep w
 Agent Cooper discovers that the Pinbacks are not quite so harmless when not outnumbered as he is ambushed by five of them, filled him with arrows, and knocked right out. Chef works to stabilize him before he succumbs to his wounds while Coruthu, Bull, and Milkboy provide cover.
 
 ## 00002: Friendquest (The Nightstone Saga)
+
+- date: 2020-04-09?
 
 tldr: Meeting lots of NPCs
 
@@ -36,6 +40,8 @@ New Friend Roll Call!
 
 ## 00003: Ear Takers (The Nightstone Saga)
 
+- date: 2020-04-16
+
 tldr: a tribe of orcs decends on Nightstone
 
 The gang wakes up the next morning at the Nightstone Inn and graciously decides not to kill Kella. To celebrate, they all enjoy a smashing eggs benedict breakfast prepared by Chef and Yum Yum.
@@ -50,6 +56,8 @@ The orcs lose over half their number without gaining a foothold in the city and 
 
 ## 00004: Black Ooze (The Nightstone Saga)
 
+date: 2020-04-30
+
 tldr: Finally head to the Drip Drop Caves. Encounter a black ooze and a lack of goblins.
 
 The gang finally leaves Nightstone and heads toward the Drip Drop Caves to rescue the villagers.
@@ -61,6 +69,8 @@ The team sneaks around to the side of the hill and finds a side entrance. They h
 Continuing through the network of tunnels, they find the main cavern which--surprise!--is not, as expected, overrun by goblins, but instead teeming with kuo-toa who are in the process of disposing of goblin bodies.
 
 ## 00005: Fishy Cult (The Nightstone Saga)
+
+- date: 2020-05-07
 
 tldr: Wage battle with cultists and fish people
 
@@ -83,6 +93,9 @@ Chef throws his cleaver and does some truly vicious mockery of one of the big fi
 Coruthu moves across the battlefield and ultimately captures the one remaining cultist through an impressive and fortuitious display of intimidation. He sprouts wavering tentacles and roars at the hooded figure, who immediately starts to grovel and beg, and then calls off the remaining kuo-toa.
 
 ## 00006: The Rescue (The Nightstone Saga)
+
+- date: 2020-05-14
+- present: Bigly, Milk Boy, Chef, Cooper, Coruthu
 
 tldr: Rescue the villagers. The Big Bad escapes.
 
@@ -153,3 +166,32 @@ The part of the story that continues to be mysterious is the role of the cult of
 Eventually Morak gathers our heroes and tells them that the townsfolk now have the resources and the resolve to finish restoring Nightstone on their own. Heroes of their might and skill must be of more use elsewhere. News has arrived of giant attacks in other places, on other towns. They will always be welcome as saviors of the town whenever they come back, but they should feel free to leave now and continue their adventure.
 
 Finally, he mentions one last way they might help Nightstone. The elderly couple who owned Skrillex and who perished in the giant attack had a grown son named Markham who is the sheriff of Bryn Shander, far to the north. Morak asks that the heroes travel to Icewind Dale and deliver Skrillex safely to Markham, and tell him the sad news of his parents' passing.
+
+## 00007: Mushroom Foraging 
+
+- date: 2020-05-28
+- present: Bull, Coruthu, Bigly, Milk Boy
+
+Our heroes venture out into the Ardeep Forest to gather some mushrooms that Chef wants for a recipe they're working on. When they got to the clearing where the mushrooms grow in the shade of a giant toadstool, they encountered two giant toads sitting half buried in a mud nest.
+
+As they drew near, they drew the toads out of their nest, revealing a large egg with a large crack in the top.
+
+As our heroes engaged with the toads, Milk Boy positioned himself by the egg so that whatever hatched would imprint on him as its mother. What eventually hatched was a small eight legged lizard with spine frills and a small eggtooth. Recalling that the villagers said this part of the forest was full of "strange statues" and also drawing on his own knowledge of exotic beasts, Milk Boy guessed that this was a basilisk, and started trying to lead an organized retreat.
+
+Bull, never one to back down from a fight, directly engaged the toads and the basilisk, getting near petrified and half eaten in the process.
+
+At this point, a curious owlbear cub stumbled into the clearing, soon followed by its two protective owl parents, blocking our heroes' retreat.
+
+Coruthu laid down some most excellent crowd control, spawning some tentacles of the deep, hurling repelling blasts at the basilisk to knock it away from Bull, and conjuring a thick fog cloud to bamboozle the owl bears.
+
+Bigly successfully used some food from his pack to lure the basilisk into the fog cloud with the owlbears, and with the toads already dispatched, this provided the opportunity the heroes needed to flee the battle.
+
+Back in the village, our heroes make final preparations, planning to leave by High Harvesttide, traditionally the last day that one can embark on a journey and still hope to avoid the harshest parts of winter.
+
+Milk Boy achieves new unheard of levels of efficiency while milking cows by using his blink arrow to zip around from place to place. He once again meets the widow of the halfling whose locket he found upon first arriving in Nightstone, and she gifts him her dead husband's well worn archery bracers, which seem to hum with some kind of magic energy.
+
+Bigly discovers some new properties of the stein he took with him when he left the monastary. By concentrating on it, the mug produces large quantities of almost any kind of liquid. He proceeds to deepen his bond with the owlbear cub (which they took with them when they fled the basilisk) by producing large amounts of honey on demand.
+
+Bull notices that the "Frosthoof" rune, the emblem of his clan, has started to fade from his totem. One evening while performing a ritualistic axe dance, a bolt of lightning strikes the earth near him and he discovers a javelin crackling with lightning energy.
+
+Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthus's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Ishtisia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
