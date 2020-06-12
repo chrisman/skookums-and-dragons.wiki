@@ -1,8 +1,12 @@
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
-- date: 2020-04-02
+<details>
 
-tldr: Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
+<summary>
+Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
+</summary>
+
+- date: 2020-04-02
 
 Our heroes accept a summons from Lady Nandar to help mediate a seemingly irreconcilable dispute between the settlement of Nightstone and their neighbors to the north, the wild wood elves of Ardeep Forest.
 
@@ -18,11 +22,15 @@ After the interrogation, Bigly goes on a solo adventure to the Nightstone Keep w
 
 Agent Cooper discovers that the Pinbacks are not quite so harmless when not outnumbered as he is ambushed by five of them, filled him with arrows, and knocked right out. Chef works to stabilize him before he succumbs to his wounds while Coruthu, Bull, and Milkboy provide cover.
 
+</details>
+
 ## 00002: Friendquest (The Nightstone Saga)
 
-- date: 2020-04-09?
+<details>
 
-tldr: Meeting lots of NPCs
+<summary>Meeting lots of NPCs</summary>
+
+- date: 2020-04-09?
 
 Our heroes finally rid Nightstone of the Pinback incursion. Along the way, they pick up some loot and befriend Skrillex the winged cat.
 
@@ -38,11 +46,17 @@ New Friend Roll Call!
 
 4. Kella: Cooper's object of suspicion
 
+</details>
+
 ## 00003: Ear Takers (The Nightstone Saga)
 
-- date: 2020-04-16
+<details>
 
-tldr: a tribe of orcs decends on Nightstone
+<summary>
+a tribe of orcs decends on Nightstone
+</summary>
+
+- date: 2020-04-16
 
 The gang wakes up the next morning at the Nightstone Inn and graciously decides not to kill Kella. To celebrate, they all enjoy a smashing eggs benedict breakfast prepared by Chef and Yum Yum.
 
@@ -54,11 +68,17 @@ Bigly flies out into the fray and teams up with Mister Wiggles to punch out some
 
 The orcs lose over half their number without gaining a foothold in the city and flee into the surrounding hills.
 
+</details>
+
 ## 00004: Black Ooze (The Nightstone Saga)
 
-date: 2020-04-30
+<details>
 
-tldr: Finally head to the Drip Drop Caves. Encounter a black ooze and a lack of goblins.
+<summary>
+Finally head to the Drip Drop Caves. Encounter a black ooze and a lack of goblins.
+</summary>
+
+date: 2020-04-30
 
 The gang finally leaves Nightstone and heads toward the Drip Drop Caves to rescue the villagers.
 
@@ -68,11 +88,17 @@ The team sneaks around to the side of the hill and finds a side entrance. They h
 
 Continuing through the network of tunnels, they find the main cavern which--surprise!--is not, as expected, overrun by goblins, but instead teeming with kuo-toa who are in the process of disposing of goblin bodies.
 
+</details>
+
 ## 00005: Fishy Cult (The Nightstone Saga)
 
-- date: 2020-05-07
+<details>
 
-tldr: Wage battle with cultists and fish people
+<summary>
+Wage battle with cultists and fish people
+</summary>
+
+- date: 2020-05-07
 
 So some little Danny DeVito looking fishy boys are being ordered around by some spooky hooded figures, clearing the cave of dead goblins.
 
@@ -92,12 +118,18 @@ Chef throws his cleaver and does some truly vicious mockery of one of the big fi
 
 Coruthu moves across the battlefield and ultimately captures the one remaining cultist through an impressive and fortuitious display of intimidation. He sprouts wavering tentacles and roars at the hooded figure, who immediately starts to grovel and beg, and then calls off the remaining kuo-toa.
 
+</details>
+
 ## 00006: The Rescue (The Nightstone Saga)
+
+<details>
+
+<summary>
+Rescue the villagers. The Big Bad escapes.
+</summary>
 
 - date: 2020-05-14
 - present: Bigly, Milk Boy, Chef, Cooper, Coruthu
-
-tldr: Rescue the villagers. The Big Bad escapes.
 
 Our heroes entreat the cultist Shure to take them to the holding pen where the Nightstone villagers are. He eagerly complies and leads them to and through the northeast tunnel.
 
@@ -167,7 +199,13 @@ Eventually Morak gathers our heroes and tells them that the townsfolk now have t
 
 Finally, he mentions one last way they might help Nightstone. The elderly couple who owned Skrillex and who perished in the giant attack had a grown son named Markham who is the sheriff of Bryn Shander, far to the north. Morak asks that the heroes travel to Icewind Dale and deliver Skrillex safely to Markham, and tell him the sad news of his parents' passing.
 
+</details>
+
 ## 00007: Mushroom Foraging 
+
+<details>
+
+<summary>Our heroes go mushroom foraging and encounter giant toads, a basilisk, and some owlbears</summary>
 
 - date: 2020-05-28
 - present: Bull, Coruthu, Bigly, Milk Boy
@@ -195,3 +233,41 @@ Bigly discovers some new properties of the stein he took with him when he left t
 Bull notices that the "Frosthoof" rune, the emblem of his clan, has started to fade from his totem. One evening while performing a ritualistic axe dance, a bolt of lightning strikes the earth near him and he discovers a javelin crackling with lightning energy.
 
 Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthus's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Ishtisia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
+
+</details>
+
+## 00008: On The Road (The Goldenfields Saga)
+
+<details>
+
+<summary>Strike out on the road toward Goldenfields. Encounter some displacer beasts.</summary>
+
+### 1. Final preparations ###
+
+#### 1.1. Chef
+
+Chef is relentlessly running a chef brigade back at the tavern, trying to achieve the breakthrough in food preservation and nutrition needed to revolutionize the emergency food ration. This will be a game changer for survivalists and for disaster relief efforts.
+
+Supplied with dried mushroom flakes from their foray into the Ardeep Forest, Chef succeeds in motivating and inspiring their brigade, and they succeed in perfecting the process.
+
+Chef gains the ability to use all the charges of their spice pouch to cast Goodberry.
+
+#### 1.2. Cooper
+
+1. Cooper discovers that they accidentally recorded the High Priestess of the mysterious cult in the Drip Drop Caves when they cried out in an unknown, inhuman tongue. Perhaps now there might be a way to decode the message somehow.
+
+2. Morak presents Cooper with half ownership of the Nightstone Costco, and a list of supplies, and asks them to to stop by Goldenfields "as long as your on your way" and have the local Costco send the needed items to Nightstone.
+
+3. Cooper finds a *Bracer of Flying Daggers*
+
+### 2. The Road
+
+Our heroes decide to stick to the road instead of venturing into the Ardeep Forest.
+
+It takes two days to get back to Waterdeep. On the third day, they turn up the Northfurrow road toward Goldenfields. Toward the end of the 3rd day, they are ambushed by two displacer beasts.
+
+Cooper throws flaming ball bearings and flaming arrows. Chef and Coruthu deal psychic damage. Bull hurls a lightning javelin and flails with his axe. Coruthu and Bull conjure spiritual weapons and tentacles of the deep. Bigly uses his pincer staff to pin one of the beasts to the ground as Milk Boy finishes it off with a well placed arrow.
+
+They defeat the one and recover its pelt. The other runs away.
+
+</details>
