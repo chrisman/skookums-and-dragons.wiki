@@ -14,6 +14,8 @@
 
 - [[DM Recaps|skt-recap]]
 
+- [[Bestiary]]
+
 ## maps
 
 <details>
