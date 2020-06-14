@@ -23,9 +23,9 @@ Before we can even talk about the game, we need to know logistics about scheduli
 
 ### 1.1 When are games?
 
-- When: Thursdays at 5:30 PM eastern.
+- When: Thursdays at 6 PM eastern.
 
-- How long: We aim for a 3 hour timebox, ending at 8:30 PM eastern, plus or minus 15 minutes
+- How long: We aim for a 2 hour timebox, ending at 8 PM eastern, sometimes spilling 15 minutes or so into the 3rd hour.
 
 ### 1.2 What if I miss a game?
 
@@ -39,7 +39,7 @@ It happens. You won't be penalized or anything. Give notice, and then the game g
 
 1. Zoom: Pretty much all in-game communication
 
-2. Slack: discussion and planning outside the game.
+2. Discord: discussion and planning outside the game. Text chat, DMs, and dice rolls in game. Invite: discord.gg/K5m2gyK
 
 3. dndbeyond: character sheets, inventory, leveling up, etc
 
