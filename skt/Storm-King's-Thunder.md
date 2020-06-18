@@ -14,6 +14,7 @@
 
 - [[DM Recaps|skt-recap]]
 
+<!--
 ## maps
 
 <details>
@@ -31,3 +32,4 @@
 ![nightstone](images/nightstone.png)
 
 </details>
+//-->
