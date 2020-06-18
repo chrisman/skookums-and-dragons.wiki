@@ -2,9 +2,11 @@
 
 This is the home for _Tabletop Thursday_ games.
 
+Join our discord: discord.gg/K5m2gyK
+
 ## Schedule
 
-We are currently practicing good social distancing and keeping each other sane during the quarantine with a remote campaign.
+We are currently practicing good social distancing and keeping each other sane, safe, and healthy during the quarantine with fully remote play.
 
 see: [[schedule]]
 

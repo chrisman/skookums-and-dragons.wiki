@@ -14,7 +14,8 @@
 
 - [[DM Recaps|skt-recap]]
 
-<!--
+- [[Bestiary]]
+
 ## maps
 
 <details>
@@ -32,4 +33,3 @@
 ![nightstone](images/nightstone.png)
 
 </details>
-//-->
