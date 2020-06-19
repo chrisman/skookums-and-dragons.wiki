@@ -12,7 +12,7 @@ Try to mix up the encounters and include monsters/creatures, npcs, traps/puzzles
  n|  % | description
 --|----|--------------------
 02|1.04| deck of many things
-03|2.08| displacer beasts
+03|2.08| sticks
 04|3.13| temple
 05|4.17| zentarim caravan
 06|5.21| satyr revelry
@@ -38,9 +38,10 @@ encounter ideas for putting into tables
 - goblin ambush
 - kobolds!
 - chesterfield (mimic sidequest)
-- a pile of sticks
 - pack of direwolves
 - orcs
+- sticks: https://www.reddit.com/r/DnDBehindTheScreen/comments/9x8lfc/grobnaks_store_of_sticks/
+- displacer beasts
 
 ## Wants and Complications
 
