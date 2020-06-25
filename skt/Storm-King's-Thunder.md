@@ -10,6 +10,8 @@
 
 ## content
 
+- [[House rules]]
+
 - [[The Journal of Oscar Del Pinto|The-Journal-of-Oscar-Del-Pinto]]
 
 - [[DM Recaps|skt-recap]]
