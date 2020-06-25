@@ -1,5 +1,6 @@
+## Inspiration
+
 <details open>
-<summary>Inspiration</summary>
 
 ### Inspiration
 
