@@ -21,5 +21,5 @@ Variant Human Horizon Walker Ranger w/ Sharpshooter & Alert Feats
 - [ddb](https://www.dndbeyond.com/characters/8853494)
 
 ### Cooper
-Half-Elf Assassin Rogue w/ Observant Feat
+Half-Elf Thief Rogue w/ Observant Feat
 - [ddb](https://www.dndbeyond.com/characters/25371346)
