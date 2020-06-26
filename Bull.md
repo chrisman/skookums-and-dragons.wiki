@@ -6,4 +6,4 @@ Thrym only occasionally communes with Bull, and usually only via visions he rece
 
 Below are some of the visions Bull has received from Thrym.
 
-- The Gift of Life
+- [[Bull's-Vision:-The-Gift-of-Life]]
