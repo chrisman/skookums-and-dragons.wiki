@@ -271,3 +271,19 @@ Cooper throws flaming ball bearings and flaming arrows. Chef and Coruthu deal ps
 They defeat the one and recover its pelt. The other runs away.
 
 </details>
+
+## 00009: Snail Fail (The Goldenfields Saga)
+
+<details>
+
+<summary>
+Milkboy heals a frog person, and the gang beats up a snail.
+</summary>
+
+Still on the road, the gang makes camp for the night. Milkboy takes first watch, and encounters a lone bullywug who beckons him away from the fire. When he follows, the bullywug takes him to an injured companion of his. Milkboy makes a leaf compress and stabilizes the injured frog person. As a gesture of gratitude, the bullywug gives Milkboy a bloodstone.
+
+The next day, they Cooper and Bigly spot the telltale signs of a flail snail having recently crossed the path. They follow the trail and find the snail. Bigly immediately jumps up on the thing and rides it, and the snail promptly whomps him real good. Bigly subsequently hops down and runs away. The gang whiddles away at the snail until it dies, and they collect the shell.
+
+They continue their trek and make it to the outter walls of Goldenfields by sundown.
+
+</details>

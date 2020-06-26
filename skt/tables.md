@@ -16,14 +16,14 @@ Try to mix up the encounters and include monsters/creatures, npcs, traps/puzzles
 04|3.13| temple
 05|4.17| zentarim caravan
 06|5.21| satyr revelry
-07|6.25| xorn
-08|7.29| adventurers
-09|8.33| ruins
-10|8.33| zombies
-11|8.33| stirge swarm
-12|8.33| bullywugs
-13|8.33| potion seller
-14|7.29| bards
+07|6.25| flail snail (monster)
+08|7.29| adventurers (npc)
+09|8.33| ruins or cairn (location)
+10|8.33| zombies (monster)
+11|8.33| stirge swarm (monster)
+12|8.33| bullywugs (monster) 
+13|8.33| potion seller (npc)
+14|7.29| bards (npc)
 15|6.25| scarecrows
 16|5.21| shambling mound
 17|4.17| lizardmen
@@ -37,6 +37,7 @@ encounter ideas for putting into tables
 
 - goblin ambush
 - kobolds!
+- xorn
 - chesterfield (mimic sidequest)
 - pack of direwolves
 - orcs
