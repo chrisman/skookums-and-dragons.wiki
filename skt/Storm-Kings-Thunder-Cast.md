@@ -4,7 +4,7 @@
 Goliath (Drunken Master?) Monk w/ Mobile Feat
 - [ddb](https://www.dndbeyond.com/characters/25388739)
 
-### Bull
+### [[Bull]]
 Minotaur Tempest Cleric w/ Warcaster Feat
 - [ddb](https://ddb.ac/characters/25024890/pmb8Eh)
 
