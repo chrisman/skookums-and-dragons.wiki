@@ -1,8 +1,20 @@
+## Starting Feats
+
+All races start with one feat
+
+## Brutal Crits
+
+On a crit, apply maximum damage from all your attack dice, and then roll again.
+
+e.g. my attack is 2d6 + 3. On a crit, I do `15 + 2d6 + 3` damage
+
+## Called Shots
+
+See: <https://www.5esrd.com/gamemastering/alternative-rules-other-publishers/called-shots/>
+
 ## Inspiration
 
-<details open>
-
-### Inspiration
+<details>
 
 Inspiration is a rule the Dungeon Master can use to reward Players for playing their characters in a way that's true to their personality traits, ideals, bonds, and flaws. You either have inspiration or you don't—you can't stockpile multiple "inspirations" for later use. 
 
