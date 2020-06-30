@@ -41,3 +41,7 @@ If you feel a hard roll coming your way, feel free to call upon your character's
 
 For example, "As the goblin wizard casts his enchantment on me, I stare him down without flinching (invoke the trait "I can stare down a hellhound without flinching"), and I'm spending my inspiration to gain advantage on this Wisdom saving throw..."
 </details>
+
+## Class Specific
+
+- **Rangers**: can change their favored terrain and favored enemy on level up.
