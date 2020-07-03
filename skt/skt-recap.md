@@ -311,7 +311,7 @@ The rest of the gang wakes up and everybody heads toward the gates of Goldenfiel
 
 Inside the gates, they meet a couple locals:
 
-- Zi Liang, a acolyte from the local abbey who is incredibly underwhelmed by the town's security and preparedness after recent hill giant attacks on the town walls.
+- Zi Liang, a young acolyte from the local abbey who is incredibly underwhelmed by the town's security and preparedness after recent hill giant attacks on the town walls.
 
 - Strog Thunderblade, the aloof and dismissive captain of the guard
 
