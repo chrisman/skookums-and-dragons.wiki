@@ -309,7 +309,7 @@ Milkboy and Cooper investigate the bloodstones given to him by the Bullywugs who
 
 The rest of the gang wakes up and everybody heads toward the gates of Goldenfields. After a cursory search, during which Coruthu magicks Bull's battle axe to look like a large candy cane and Milkboy passes his bow off as a one-string guitar / lute / plucked instrument, they are ushered inside through the gatehouse, despite the fact that Bigly looks comically suspicious / dangerous at 8 feet tall and 300 pounds, armed with a wicked pincer staff and a second "snake staff", carrying a huge psychedelic, iridescent snail shell, and accompanied by a young owlbear.
 
-Inside the gates, the meet a couple locals:
+Inside the gates, they meet a couple locals:
 
 - Zi Liang, a acolyte from the local abbey who is incredibly underwhelmed by the town's security and preparedness after recent hill giant attacks on the town walls.
 
