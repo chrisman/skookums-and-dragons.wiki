@@ -307,7 +307,7 @@ The gang heads into town, meets some locals, and does some shopping at Costco.
 
 Milkboy and Cooper investigate the bloodstones given to him by the Bullywugs who came in the night, and discover that they have magical properties and are in fact Sending Stones.
 
-The rest of the gang wakes up and everybody heads toward the gates of Goldenfields. After a cursory search, during which Coruthu magicks Bull's battle axe to look like a large candy cane and Milkboy passes his bow off as a one-string guitar / lute / plucked instrument, they are ushered inside through the gatehouse, despite the fact that Bigly looks comically suspicious / dangerous at 8 feet tall and 300 pounds, armed with a wicked pincer staff and a second staff "snake staff", carrying a huge psychedelic, iridescent snail shell, and accompanied by a young owlbear.
+The rest of the gang wakes up and everybody heads toward the gates of Goldenfields. After a cursory search, during which Coruthu magicks Bull's battle axe to look like a large candy cane and Milkboy passes his bow off as a one-string guitar / lute / plucked instrument, they are ushered inside through the gatehouse, despite the fact that Bigly looks comically suspicious / dangerous at 8 feet tall and 300 pounds, armed with a wicked pincer staff and a second "snake staff", carrying a huge psychedelic, iridescent snail shell, and accompanied by a young owlbear.
 
 Inside the gates, the meet a couple locals:
 
