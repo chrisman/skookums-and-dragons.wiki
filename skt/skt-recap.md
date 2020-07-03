@@ -242,6 +242,9 @@ Coruthu dreams of an encroaching doom in the depths of the sea and is transporte
 
 <summary>Strike out on the road toward Goldenfields. Encounter some displacer beasts.</summary>
 
+- date: 2020-06-11
+- present: Bull, Coruthu, Cooper, Chef, Milkboy
+
 ### 1. Final preparations ###
 
 #### 1.1. Chef
@@ -280,10 +283,54 @@ They defeat the one and recover its pelt. The other runs away.
 Milkboy heals a frog person, and the gang beats up a snail.
 </summary>
 
+- date: 2020-06-25
+- present: Bull, Coruthu, Cooper, Bigly, Milkboy
+
 Still on the road, the gang makes camp for the night. Milkboy takes first watch, and encounters a lone bullywug who beckons him away from the fire. When he follows, the bullywug takes him to an injured companion of his. Milkboy makes a leaf compress and stabilizes the injured frog person. As a gesture of gratitude, the bullywug gives Milkboy a bloodstone.
 
 The next day, they Cooper and Bigly spot the telltale signs of a flail snail having recently crossed the path. They follow the trail and find the snail. Bigly immediately jumps up on the thing and rides it, and the snail promptly whomps him real good. Bigly subsequently hops down and runs away. The gang whiddles away at the snail until it dies, and they collect the shell.
 
 They continue their trek and make it to the outter walls of Goldenfields by sundown.
+
+</details>
+
+## 00010: Oscar del Pinto's Lonesome Bow Boys (The Goldenfields Saga)
+
+<details>
+
+<summary>
+The gang heads into town, meets some locals, and does some shopping at Costco.
+</summary>
+
+- date: 2020-07-02
+- present: Bull, Coruthu, Cooper, Chef, Milkboy
+
+Milkboy and Cooper investigate the bloodstones given to him by the Bullywugs who came in the night, and discover that they have magical properties and are in fact Sending Stones.
+
+The rest of the gang wakes up and everybody heads toward the gates of Goldenfields. After a cursory search, during which Coruthu magicks Bull's battle axe to look like a large candy cane and Milkboy passes his bow off as a one-string guitar / lute / plucked instrument, they are ushered inside through the gatehouse, despite the fact that Bigly looks comically suspicious / dangerous at 8 feet tall and 300 pounds, armed with a wicked pincer staff and a second staff "snake staff", carrying a huge psychedelic, iridescent snail shell, and accompanied by a young owlbear.
+
+Inside the gates, the meet a couple locals:
+
+- Zi Liang, a acolyte from the local abbey who is incredibly underwhelmed by the town's security and preparedness after recent hill giant attacks on the town walls.
+
+- Strog Thunderblade, the aloof and dismissive captain of the guard
+
+- Shalvus, an excited and curious shepherd who also happens to bear the mark of the Black Network
+
+- Lifferlas, a great awakened tree who likes playing with and telling stories to the town children. Many hundreds of years old. He told a story of a primordial fire elemental trapped in the mines beneath Gauntlgrym.
+
+- Miros "The Yeti" Xelbrin, barkeep and tavern owner. Covered head to foot in thick, curly, white hair. His sister died in Nightstone.
+
+- Oren, a hard drinking, lute playing halfing who plays at the inn.
+
+They head into Fantasy Costco to complete their business.
+
+Cooper, partial owner of a Costco franchise himself, easily fulfills the shopping list for Nightstone.
+
+The gang heads to the back of the store and meets Ecks Varn, a small red kobold artificer who is astonished at the sight of the shell and the pelt. He pays them handsomely in gold, and also promises them the first artifact he makes from each thing, stipulating that he gets to keep and use the remaining material as he sees fit.
+
+Their pockets lined and their purses heavy, the heroes do a little shopping, and then head back to the inn.
+
+Chef heads into the kitchen and meets a young pinback goblin who bears a striking resemblance to somebody they know. She introduces herself as Gum Gum, daughter of Yum Yum. She got separated from her clan when the hill giants attacked, and she asks Chef for any news.
 
 </details>
