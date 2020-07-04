@@ -62,7 +62,7 @@ How to use:
 
 ## Travel
 
-See: [[travel|skt-travel.md]]
+See: [[travel|skt-travel]]
 
 ## Class Specific
 
