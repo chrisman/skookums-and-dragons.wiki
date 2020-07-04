@@ -1,5 +1,6 @@
 1. [Starting Feats](#starting-feats)
 2. [Brutal Crits](#brutal-crits)
+3. [Cleave](#cleave)
 3. [Called Shots](#called-shots)
 4. [Inspiration](#inspiration)
 5. [Weather](#weather)
@@ -8,13 +9,17 @@
 
 ## Starting Feats
 
-All races start with one feat
+All races start with one [feat](https://www.dndbeyond.com/feats)
 
 ## Brutal Crits
 
 On a crit, apply maximum damage from all your attack dice, and then roll again.
 
 e.g. my attack is 2d6 + 3. On a crit, I do `15 + 2d6 + 3` damage
+
+## Cleave
+
+When a melee attack reduces an undamaged creature to 0 hit points, any excess damage from that attack might carry over to another creature nearby. The attacker targets another creature within reach and, if the original attack roll can hit it, applies any remaining damage to it. If that creature was undamaged and is likewise reduced to 0 hit points, repeat this process, carrying over the remaining damage until there are no valid targets, or until the damage carried over fails to reduce an undamaged creature to 0 hit points.
 
 ## Called Shots
 
