@@ -44,7 +44,7 @@ For example, "As the goblin wizard casts his enchantment on me, I stare him down
 
 ## Weather
 
-We’ll use this hex flower as a weather generating engine. This thing exists so that Bull has a chance of encountering a storm. 
+We’ll use this [hex flower](https://goblinshenchman.wordpress.com/2019/07/10/hex-flowers-game-engines-as-found-in-the-wild/) as a weather generating engine. This thing exists so that Bull has a chance of encountering a storm. 
 
 [[/images/weather.svg|a weather generating hex flower engine]]
 
