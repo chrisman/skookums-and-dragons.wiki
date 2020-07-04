@@ -1,10 +1,10 @@
 1. [Starting Feats](#starting-feats)
-2. Brutal Crits
-3. Called Shots
-4. Inspiration
-5. Weather
-6. Travel
-7. Class Specific
+2. [Brutal Crits](#brutal-crits)
+3. [Called Shots](#called-shots)
+4. [Inspiration](#inspiration)
+5. [Weather](#weather)
+6. [Travel](#travel)
+7. [Class Specific](#class-specific)
 
 ## Starting Feats
 
