@@ -60,6 +60,10 @@ How to use:
 
 5. You can roll for weather a minimum of once a day and a maximum of three times a day (once every 8 hours; or morning/day, afternoon/evening, and night).
 
+## Travel
+
+See: [[skt-travel.md|travel]]
+
 ## Class Specific
 
 - **Rangers**: can change their favored terrain and favored enemy on level up.

@@ -27,4 +27,5 @@ Wandering off the road suffers a 0.75 to 0.50 speed penalty, and the navigator (
 ## Resources
 
 - https://thealexandrian.net/wordpress/17308/roleplaying-games/hexcrawl
+
 - https://www.reddit.com/r/stormkingsthunder/comments/f2k06o/exploring_the_north_in_skt_or_how_to_handle/
