@@ -44,7 +44,7 @@ For example, "As the goblin wizard casts his enchantment on me, I stare him down
 
 ## Weather
 
-<img src="images/weather.svg" style="width: 400px;">
+[[/images/weather.svg|a weather generating hex flower engine]]
 
 ## Class Specific
 
