@@ -6,7 +6,7 @@
 6. Travel
 7. Class Specific
 
-## Starting Feats {#starting-feats}
+## Starting Feats
 
 All races start with one feat
 
