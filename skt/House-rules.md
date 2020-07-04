@@ -44,7 +44,21 @@ For example, "As the goblin wizard casts his enchantment on me, I stare him down
 
 ## Weather
 
+We’ll use this hex flower as a weather generating engine. This thing exists so that Bull has a chance of encountering a storm. 
+
 [[/images/weather.svg|a weather generating hex flower engine]]
+
+How to use:
+
+1. Start at the bottom hex. 
+
+2. Roll 2d6. Based on the roll, exit out of the hex through the edge indicated by the legend on the center hex. 
+
+3. If you exit off the side of the grid by passing through an edge, then “warp” around to the hex opposite that edge, unless that exit is blocked by a red x, in which case your move is illegal and void. This introduces the possibility of a “chaotic leap” in the weather patterns. 
+
+4. Landing on the center hex means no change to the current weather. 
+
+5. You can roll for weather a minimum of once a day and a maximum of three times a day (once every 8 hours; or morning/day, afternoon/evening, and night).
 
 ## Class Specific
 
