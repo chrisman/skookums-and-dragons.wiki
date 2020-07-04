@@ -1,4 +1,12 @@
-## Starting Feats
+1. [Starting Feats](#starting-feats)
+2. Brutal Crits
+3. Called Shots
+4. Inspiration
+5. Weather
+6. Travel
+7. Class Specific
+
+## Starting Feats {#starting-feats}
 
 All races start with one feat
 
