@@ -61,29 +61,29 @@ We’ll use this [hex flower](https://goblinshenchman.wordpress.com/2019/07/10/h
 
 [[/images/weather.svg|a weather generating hex flower engine]]
 
-Key:
+### Key
 
-1. Sunny, pleasant.
-2. Cloudy, bright, breezy
+1. Sunny, pleasant
+2. Bright and breezy, light clouds
 3. Partly cloudy
-4. Cloudy and breezy
+4. Cloudy and breezy. Chance of light showers.
 5. Partly sunny
-6. Overcast
-7. Steady breezes
-8. Cloudy
+6. Dark and overcast
+7. Steady breezes. Quite windy.
+8. Heavy clouds
 9. Oppressive sun
 10. No change
-11. Lightning + sunshine: roll for rainbow
+11. Lightning + sunshine. Roll for rainbow 🌈
 12. Relentless sun
-13. Heavy rain. Reduced visibility. +1 stealth, -1 perception.
-14. Severe heat
+13. Heavy constant rain. Reduced visibility. +1 stealth, -1 perception.
+14. Severe heat. Chance of exhaustion.
 15. Severe lightning, high winds. Exposure to the elements is dangerous.
 16. Dark thunder storms. Low visibility.
 17. See 15.
 18. See 15.
 19. Disaster! Zero visibility. If you're outside, immediately roll for environmental damage / exhaustion.
 
-How to use:
+### How to use
 
 1. Start at the bottom hex. 
 
@@ -94,6 +94,10 @@ How to use:
 4. Landing on the center hex means no change to the current weather. 
 
 5. You can roll for weather a minimum of once a day and a maximum of three times a day (once every 8 hours; or morning/day, afternoon/evening, and night).
+
+**Note on severe weather**: The two lobes of moderate weather should probably come with a risk of minor penalty, i.e. a change of exhaustion or a -1 to perception. The band of severe weather should have a high chance of a minor penalty, or a small chance of a major penalty. Hex 19, the disaster, should have immediate consequences.
+
+**Note on adapting the weather**: The heat/sun lobe of weather should probably be changed to represent extreme cold. This is the Savage Frontier in winter after all.
 
 ## Travel
 
