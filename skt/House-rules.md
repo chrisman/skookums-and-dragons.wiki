@@ -61,6 +61,28 @@ We’ll use this [hex flower](https://goblinshenchman.wordpress.com/2019/07/10/h
 
 [[/images/weather.svg|a weather generating hex flower engine]]
 
+Key:
+
+1. Sunny, pleasant.
+2. Cloudy, bright, breezy
+3. Partly cloudy
+4. Cloudy and breezy
+5. Partly sunny
+6. Overcast
+7. Steady breezes
+8. Cloudy
+9. Oppressive sun
+10. No change
+11. Lightning + sunshine: roll for rainbow
+12. Relentless sun
+13. Heavy rain. Reduced visibility. +1 stealth, -1 perception.
+14. Severe heat
+15. Severe lightning, high winds. Exposure to the elements is dangerous.
+16. Dark thunder storms. Low visibility.
+17. See 15.
+18. See 15.
+19. Disaster! Zero visibility. If you're outside, immediately roll for environmental damage / exhaustion.
+
 How to use:
 
 1. Start at the bottom hex. 
