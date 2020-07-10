@@ -341,6 +341,14 @@ Chef heads into the kitchen and meets a young pinback goblin who bears a strikin
 
 <summary>The gang goes shopping. Goldenfields is under attack?</summary>
 
+- date: 2020-07-09
+- present: eric, trips, elizabeth, linda, chris
+- party:
+    - Bull
+    - Coruthu
+    - Cooper
+    - Chef
+    - Bigly
 
 The gang spends some time at Costco picking up supplies:
 
