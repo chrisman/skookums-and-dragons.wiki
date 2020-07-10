@@ -334,3 +334,31 @@ Their pockets lined and their purses heavy, the heroes do a little shopping, and
 Chef heads into the kitchen and meets a young pinback goblin who bears a striking resemblance to somebody they know. She introduces herself as Gum Gum, daughter of Yum Yum. She got separated from her clan when the hill giants attacked, and she asks Chef for any news.
 
 </details>
+
+## 00011: Shopping Simulator 9000 (The Goldenfields Saga)
+
+<details>
+
+<summary>The gang goes shopping. Goldenfields is under attack?</summary>
+
+The gang spends some time at Costco picking up supplies:
+
+- A bandolier of friggin bombs (Cooper)
+
+- A cloack of displacement (Coruthu)
+
+- A Snail Flail Shield (Bull)
+
+- Some studded leather armor (Chef, Cooper, Milkboy?)
+
+Then they headed back through town to Northfurrow’s End, the inn where they are staying.
+
+Bull has a talk with the gang about revivification and end of life preparations.
+
+Chef has a reluctant heart-to-heart with Gum Gum, daughter of Yum Yum, who reveals that her siblings, Dum Dum, Bum Bum, and Sara, are all still out there somewhere.
+
+Coruthu dunks his head into his Bag of Holding full of water--which is holding almost 500 gallons of water by the way--to commune with Ishtisia, who tells him that revivification is A-OK!
+
+Bigly snuggles up with Cutie and everybody has settled in for the night, when Oren comes crashing back in to the inn, screaming, "They're here! We're under attack!"
+
+</details>
