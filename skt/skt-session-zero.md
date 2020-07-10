@@ -24,7 +24,7 @@ Sometimes this document is just updated as things change without much fanfare. L
 
 Sometimes we have Re-Zero-Ings, which a term I just made up for when we have focused Retros and decide things together.
 
-- [The Re-Zero-Ing: Session Zero, Part Deux](skt-session-zero-1.md)
+- [The Re-Zero-Ing: Session Zero, Part Deux](skt-session-zero-1)
 
 ## 1. Coordination: How games happen
 

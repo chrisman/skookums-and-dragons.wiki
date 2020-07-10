@@ -1,4 +1,4 @@
-[Session Zero]( skt-session-zero.md)
+[Session Zero]( skt-session-zero)
 
 # The Re-Zero-Ing: Session Zero, Part Deux
 
