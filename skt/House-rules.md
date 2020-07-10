@@ -57,7 +57,9 @@ For example, "As the goblin wizard casts his enchantment on me, I stare him down
 
 ## Weather
 
-We’ll use this [hex flower](https://goblinshenchman.wordpress.com/2019/07/10/hex-flowers-game-engines-as-found-in-the-wild/) as a weather generating engine. This thing exists so that Bull has a chance of encountering a storm. 
+We’ll use this [hex flower](https://goblinshenchman.wordpress.com/2019/07/10/hex-flowers-game-engines-as-found-in-the-wild/) as a weather generating engine. This thing exists so that [[Bull]] has a chance of encountering a storm. 
+
+**Note**: You can use the `SKT Campaign Weather` Engine of [`@dvdagames/react-hex-flower-engine`](https://dvdagames.github.io/react-hex-flower-engine/) to manage this.
 
 [[/images/weather.svg|a weather generating hex flower engine]]
 
