@@ -341,6 +341,7 @@ Chef heads into the kitchen and meets a young pinback goblin who bears a strikin
 
 <summary>The gang goes shopping. Goldenfields is under attack?</summary>
 
+
 The gang spends some time at Costco picking up supplies:
 
 - A bandolier of friggin bombs (Cooper)
@@ -355,7 +356,7 @@ Then they headed back through town to Northfurrow’s End, the inn where they ar
 
 Bull has a talk with the gang about revivification and end of life preparations.
 
-Chef has a reluctant heart-to-heart with Gum Gum, daughter of Yum Yum, who reveals that her siblings, Dum Dum, Bum Bum, and Sara, are all still out there somewhere.
+Chef has a reluctant heart-to-heart with Gum Gum, daughter of Yum Yum, who reveals that her siblings--Dum Dum, Bum Bum, and Sara--are all still out there somewhere.
 
 Coruthu dunks his head into his Bag of Holding full of water--which is holding almost 500 gallons of water by the way--to commune with Ishtisia, who tells him that revivification is A-OK!
 
