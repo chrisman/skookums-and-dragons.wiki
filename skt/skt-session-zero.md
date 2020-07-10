@@ -2,6 +2,7 @@ This is a social contract for our game. It's our Playing Together Agreement.
 
 Outline:
 
+0. The Re-Zero-Ing: How do update this document
 1. Coordination: How games happen
     1. When are games?
     2. What if I miss a game?
@@ -16,6 +17,14 @@ Outline:
     2. What's off limits?
     3. What if I disagree with the DM?
     4. What if I disagree with another character?
+
+## The Re-Zero-Ing: How do update this document
+
+Sometimes this document is just updated as things change without much fanfare. Like when we decide to bump back the time without having a whole special meeting about it.
+
+Sometimes we have Re-Zero-Ings, which a term I just made up for when we have focused Retros and decide things together.
+
+- [The Re-Zero-Ing: Session Zero, Part Deux](skt-session-zero-1.md)
 
 ## 1. Coordination: How games happen
 
