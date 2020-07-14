@@ -7,39 +7,45 @@
 - 🚫 canceled / didn't happen
 - ✅ complete / successful
 
-## February
+## February 2020
 - 🚫 February 22: Two Year Skookums & Dragons Anniversary 🎉
 
-## March
+## March 2020
 - 🚫 March 4: March Forth for [[Game Masters Day]]! 🎉
 - ✅ March 24: SKT Session 0
 - ✅ March 26: SKT Session 1
 
-## April
+## April 2020
 - ✅ April 9: SKT Session 2
 - ✅ April 16: SKT Session 3
 - 🚫 April 23
 - ✅ April 30: SKT Session 4
 
-## May
+## May 2020
 - ✅ May 7: SKT Session 5
 - ✅ May 14: SKT Session 6
 - 🚫 May 21
 - ✅ May 28: SKT Session 7
 
-## June
+## June 2020
 - 🚫 June 4: DM had no internet
 - ✅ June 11: SKT Session 8
 - 🚫 June 18
 - ✅ June 25: SKT Session 9
 
-## July
+## July 2020
 - ✅ July 2: SKT Session 10
 - ✅ July 9: SKT Session 11
 - 📅 July 16: SKT Session 12
 - 📅 July 23: SKT Session 13
 - 👀 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
 - 📅 July 30: SKT Session 14
+
+## August 2020
+- 📅 August 6: SKT Session 15
+- 📅 August 13: SKT Session 16
+- 📅 August 20: SKT Session 17
+- 📅 August 27: SKT Session 18
 
 ## December
 - 👀 Holiday One-shot
