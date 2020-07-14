@@ -35,7 +35,7 @@
 
 ## July
 - ✅ July 2: SKT Session 10
-- 📅 July 9: SKT Session 11
+- ✅ July 9: SKT Session 11
 - 📅 July 16: SKT Session 12
 - 📅 July 23: SKT Session 13
 - 👀 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
