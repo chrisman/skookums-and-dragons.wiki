@@ -18,6 +18,8 @@
 
 - [[Bestiary]]
 
+- [[Records]]
+
 ## maps
 
 <details>
