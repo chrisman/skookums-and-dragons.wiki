@@ -18,7 +18,7 @@
 
 - [[Bestiary]]
 
-- [[Records]]
+- [[Records|Storm King's Thunder Records]]
 
 ## maps
 
