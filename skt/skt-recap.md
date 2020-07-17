@@ -371,3 +371,44 @@ Coruthu dunks his head into his Bag of Holding full of water--which is holding a
 Bigly snuggles up with Cutie and everybody has settled in for the night, when Oren comes crashing back in to the inn, screaming, "They're here! We're under attack!"
 
 </details>
+
+
+## 00012: Attack on Goldenfields! (The Goldenfields Saga)
+
+<details>
+
+<summary>A bunch of goblinoids and giants sneak into Goldenfields</summary>
+
+- date: 2020-07-20
+- present: eric, chris, linda, alex
+- party:
+    - 🐮 Bull
+    - 🧜‍♂️ Coruthu
+    - ☕️ Cooper
+    - 🏹 Milkboy
+
+After Oren alerts them about the invasion, the gang teams up with some villagers to head to the town center and fight off the attackers, and to save the children that were camping out with Lifferlas.
+
+They find some bugbears leading the attack, loading Eye Stabber goblins into some shoulder mounted trebuchets called "Goblin Huckers" being worn by some Ogres. One of the bugbears told a couple Eye Stabbers to "go fetch the Moon Biters!" and then instructed the others to steal the kids because they would "make such tender meat for Chief Guh!"
+
+The gang decimated most of the goblins and picked away at the bugbears and the ogres, but then the Moon Biters arrived and started to pour into the town center, bolstering their numbers.
+
+Zi took off for the abbey to sound the alarm while Chef ran support, alternating between inspiring his teammates and vicously mocking his enemies.
+
+Bull ordered Oren to keep up with her and protect her, but he was way too slow and instead just kind of ran around and drank from his hip flask. Bull stromed around the battlefield, calling lightning down, swinging his totem around, and at one point brutally, ruthlessly beat down an ogre who was trying to escape.
+
+Bigly waded straight into battle going toe to toe with some ogres and bugbears while Lifferlas slowly made his way across the battlefield, battering the monsters with his branches. At one point, one of the bugbears managed to snatch a child, and Bigly went after him and pinned the bugbear so Milkboy could skewer him.
+
+Naxene cast Fly on Milkboy and then went and corralled the kids, getting them out of danger. Milkboy flew around the battle doing obscene amounts of damage with his arrows.
+
+Cooper laid down massive amounts of damage with his newly bought explosives and delighted in the carnage. Meanwhile Miros went toe to toe with an Ogre and even successfully wrapped one up in a crushing bear hug for a while!
+
+Coruthu laid out huge amounts of crowd control with a big wall of water and a huge mass of tentacles, and then set to blasting people all over the place. He teamed up with Shalvus, who made a couple ace shots with his crossbow.
+
+Zi eventually made it to the abbey, roused the Abbott, and sounded the bell. When they heard it, the invaders knew they couldn't take on the heroes, the town guard, and the whole city, so one of the bugbears ordered a retreat, shouting, "Back to the wall! Hopefully the Hill Howlers have found enough food for satisfy Guh the Insatiable!"
+
+A couple bugbears and an ogre escaped. They captured one bugbear.
+
+The last thing that happened was they all felt an earth shaking rumble, and Bull noticed that part of the rune of the Frosthoof clan on his totem started glowing.
+
+</details>
