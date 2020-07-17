@@ -18,6 +18,8 @@
 
 - [[Bestiary]]
 
+- [[Storm King's Thunder Records]]
+
 ## maps
 
 <details>
