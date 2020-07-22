@@ -14,24 +14,15 @@ A one-shot module for 5e.
 
 ### 1. Summer Games
 
-One of the longest standing traditions of the southern region of the northern
-continent is the rivalry between Blue Harbor and Beartown. This rivalry is
-played out during the Summer Games every two years in Blue Harbor, and the
-Winter Games every two years in Beartown.
+One of the longest standing traditions of the southern region of the northern continent is the rivalry between Blue Harbor and Beartown. This rivalry is played out during the Summer Games every two years in Blue Harbor, and the Winter Games every two years in Beartown.
 
-The *Gold Cup* is traded back and forth between the two towns, and it stays with
-the winning town until the time of the next Games. The cup is full of ale, and
-is never not full of ale, no matter how much you pour out of it. It is always
-full, making it the perfect accessory for a team celebrating its win.
+The *Gold Cup* is traded back and forth between the two towns, and it stays with the winning town until the time of the next Games. The cup is full of ale, and is never not full of ale, no matter how much you pour out of it. It is always full, making it the perfect accessory for a team celebrating its win.
 
-At some point in the past, it became customary for the defending team to offer
-up a boon or a cash prize along with the cup.
+At some point in the past, it became customary for the defending team to offer up a boon or a cash prize along with the cup.
 
-This year, competitors from Beartown are arriving in Blue Harbor with the cup
-they won last time, and as a boon, a *luckstone*.
+This year, competitors from Beartown are arriving in Blue Harbor with the cup they won last time, and as a boon, a [*luckstone*](https://www.dndbeyond.com/magic-items/stone-of-good-luck-luckstone).
 
-The games are taken pretty much word for word from the [Warthalkeel Ruins]. The
-winner of each game is given a small prize.
+The games are taken pretty much word for word from the [Warthalkeel Ruins]. The winner of each game is given a small prize.
 
 [Warthalkeel Ruins]: https://www.dndbeyond.com/sources/gos/of-ships-and-the-sea#LizardfolkGames
 
@@ -59,10 +50,7 @@ The Main Event: never happens, because...
 
 Somebody steals the Gold Cup and the luckstone!
 
-> The thief is a low-ranking Enclave initiate. The Enclave is the aboleth
-> worshipping cult that is starting to secure a foothold in Blue Harbor. Their
-> goals are: 1) obtain gold; 2) obtain magic items/prevent other people from
-> having magic items; 3) infiltrate organizations and gain influence.
+The thief is a low-ranking Enclave initiate. The Enclave is the aboleth worshipping cult that is starting to secure a foothold in Blue Harbor. Their goals are: 1) obtain gold; 2) obtain magic items/prevent other people from having magic items; 3) infiltrate organizations and gain influence.
 
 I like to use [these alternate chase rules][1] and [these complications tables][2].
 
@@ -73,40 +61,67 @@ Set the difficulty of this chase between a 3 and a 5.
 
 Possible outcomes:
 
-1. **The quarry gets away**: If the quarry gets away, have them dive into a pile
-   of driftwood which is obscuring the entrance
+1. **The quarry gets away**: If the quarry gets away, have them dive into a pile of driftwood which is obscuring the entrance. Or have them leave tracks they can follow to the cave entrance.
 
-2. **The quarry is caught**: this is a problem, because you want to get the
-   players to the dungeon. Maybe have the quarry be a decoy or red herring, and
-   the *actual* prize was handed off to another cultist. Then lead them to the
-   dungeon entrance.
+2. **The quarry is caught**: this is a problem, because you want to get the players to the dungeon. Maybe have the quarry be a decoy or red herring, and the *actual* prize was handed off to another cultist. Then lead them to the dungeon entrance.
 
 ### 3. Dungeon
 
-5 Room Dungeon:
+```
+    P
+   /
+E-S-B
+   \
+    R
+```
 
-1. **Entrance**: Upon entering the dungeon they find an empty room with a closed,
-   oak door leading deeper into the dungeon. The door is a mimic.
+[large map](harborgames.svg)
 
-2. **Puzzle**: Upon entering the next room, the doors close and they are
-   trapped. There is a 3 x 3 grid of panels. They can touch one and it turns a
-   color or is imprinted with a mark. In response, another tile turns color.
-   (It's tic-tac-toe.) On a tie, 1d6 sturges fill the room. On a loss, 1d6+3
-   sturges fill the room. (Adjust difficulty as needed.) On a win, the doors
-   open and they advance deeper into the dungeon.
-   
-3. **Setback/Trick**: ???
+1. **Entrance**: Upon entering the dungeon they find an empty room with a closed, oak door leading deeper into the dungeon. The door is a mimic because of course it is.
 
-3. **Boss Fight**: a cultist or two (and the Beartown shaman?)
-   
-4. **Reward/Revelation**: the prize, and a chest with an additional 100gp.
+3. **Setback/Trick**: Fight the shaman in crocodile form (and maybe a couple cultists). Shaman slips away under a grate too small for the players to follow. There is a winch to raise the gate but the mechanism is locked. They need to find the missing key.
+
+2. **Puzzle**: Tic-tac-toe. Upon entering the next room, the doors close behind them and they are trapped. There is a 3 x 3 grid of panels. When they press one, it depresses slightly and shows a sigil of two crosses swords. In response, another tile automatically depresses and shows a sigil of a shield. Commence with playing tic-tac-toe. On a tie, 1d4 stirges fill the room. On a loss, 1d4+3 stirges fill the room. (Adjust difficulty as needed.) On a win, the doors back to the main room reopen, and the entire panel slides away to reveal a depression in which lies the key needed to raise the grate.
+
+3. **Boss Fight**: Final boss fite w. Shaman. Big reveal: they see the crocodile change back into the shaman.
+
+4. **Reward/Revelation**: This door is locked until you get the amulet from the shaman. It contains the cup and boon, and a chest with an additional 100gp.
+
+Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
 ## Stats
 
 Beartown denizens:
-    1. Lizard King: just there to watch the games
-    2. Shaman: emcee and judge
-    3. Contestants: mohawk, moustache, ear-ring, eyepatch, beergut, and shimmerscales.
-    4. Lizardfolk Commoners x 12
+
+2. Lizardfolk Shaman: emcee and judge and secret BBEG
+
+3. Cuprum Loder: Half-Dragon Mayor of Beartown
+
+3. Contestants: mohawk, moustache, ear-ring, eyepatch, beergut, and shimmerscales.
+
+4. Lizardfolk Commoners x 12
+
+## Encounter Balancing
+
+
+Thresholds for Lvl 1 x 4
+
+| rating | xp      | total |
+|--------|---------|-------|
+| Easy   |  25 x 4 |  100  |
+| Medium |  50 x 4 |  200  |
+| Hard   |  75 x 4 |  300  |
+| Deadly | 100 x 4 |  400  |
+| Daily  | 300 x 4 | 1200  |
+
+Encounters
+
+| Mob     | xp           | rating | cumulative |
+|---------|--------------|--------|------------|
+| Mimic   | 450          | hard   |  450       |
+| Stirges | 25*4*2 = 200 | medium |  650       |
+| Stirges | 25*4*2 = 200 | medium |  850       |
+| Cultist | 25*2 = 100   | easy   |  950       |
+| Shaman  | 450          | hard   | 1400       |
 
 </details>
