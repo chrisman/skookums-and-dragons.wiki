@@ -75,7 +75,7 @@ E-S-B
     R
 ```
 
-[large map](harborgames.svg)
+[large map](/chrisman/skookums-and-dragons/wiki/other/harborgames.svg)
 
 1. **Entrance**: Upon entering the dungeon they find an empty room with a closed, oak door leading deeper into the dungeon. The door is a mimic because of course it is.
 
