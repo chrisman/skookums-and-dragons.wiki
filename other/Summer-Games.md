@@ -1,6 +1,6 @@
 > It's time for the Summer Games in Blue Harbor! You'll be competing for the Gold Cup in a series of games against your rivals from Beartown. Surely nothing unexpected or nefarious will happen during the competition!
 
-A one-shot module for 5e.
+A one-shot module for 5e taking place in the Blue Harbor setting.
 
 <details>
 
@@ -75,7 +75,7 @@ E-S-B
     R
 ```
 
-[large map](/chrisman/skookums-and-dragons/wiki/other/harborgames.svg)
+[large map](/chrisman/skookums-and-dragons/wiki/other/harborgames.svg) via [dungeon-scrawl](https://probabletrain.itch.io/dungeon-scrawl)
 
 1. **Entrance**: Upon entering the dungeon they find an empty room with a closed, oak door leading deeper into the dungeon. The door is a mimic because of course it is.
 
@@ -89,20 +89,19 @@ E-S-B
 
 Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
-## Stats
+## NPCs
 
-Beartown denizens:
+2. Chomper: Lizardfolk Shaman. Emcee. Secretly a mid level operative of The Enclave who has been assigned the task of stealing the gold cup and the luckstone for the cult's own coffers, and by ruining the games to disrupt the peace between Blue Harbor and Beartown.
 
-2. Lizardfolk Shaman: emcee and judge and secret BBEG
+3. Cuprum Loder: Mayor of Beartown. Dwarven half-dragon. Judge of the Summer Games. The figure that unites all the different scalykind residents of Beartown.
 
-3. Cuprum Loder: Half-Dragon Mayor of Beartown
+3. Contestants: Lizardfolk. Mohawk, Moustache, Nosering, Eyepatch, Beergut, and Shimmerscales.
 
-3. Contestants: mohawk, moustache, ear-ring, eyepatch, beergut, and shimmerscales.
+4. Beartown Commoners x 12. Lizardfolk, kobolds, and dragonborn.
 
-4. Lizardfolk Commoners x 12
+5. Merric Greenbottle: Halfling, freelance thief and aspiring member of the local thieves guild. Hired by Chomper as a scapegoat to steal the cup and boon. His walking speed is 25 feet.
 
 ## Encounter Balancing
-
 
 Thresholds for Lvl 1 x 4
 
@@ -114,14 +113,21 @@ Thresholds for Lvl 1 x 4
 | Deadly | 100 x 4 |  400  |
 | Daily  | 300 x 4 | 1200  |
 
+Reduced Threat Creatures
+
+- Cultists: 10 AC, 6 HP, +1 to attack, damage = 1d4+1
+- "Adolescent Mimic" but with 12 AC: https://www.dndbeyond.com/monsters/379596-adolescent-mimic
+
 Encounters
 
-| Mob     | xp           | rating | cumulative |
-|---------|--------------|--------|------------|
-| Mimic   | 450          | hard   |  450       |
-| Stirges | 25*4*2 = 200 | medium |  650       |
-| Stirges | 25*4*2 = 200 | medium |  850       |
-| Cultist | 25*2 = 100   | easy   |  950       |
-| Shaman  | 450          | hard   | 1400       |
+| no | Mob     | maffs         | xp  | rating | total |
+|----|---------|---------------|-----|--------|-------|
+|  1 | Mimic   | 200           | 200 | medium |  200  |
+|  2 | Stirges | 25*4*2        | 200 | medium |  400  |
+|  3 | Stirges | 25*4*2        | 200 | medium |  600  |
+|  4 | Cultist | 25*2 + 225 *2 | 550 | deadly | 1150  |
+|  5 | Shaman  | 225           | 225 | hard   | 1375  |
+
+- Encounter No. 4 (Cultist) = 2 cultists and "half" of the crocodile. The croc slips off part way through
 
 </details>
