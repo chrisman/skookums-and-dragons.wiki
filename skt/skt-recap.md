@@ -379,7 +379,7 @@ Bigly snuggles up with Cutie and everybody has settled in for the night, when Or
 
 <summary>A bunch of goblinoids and giants sneak into Goldenfields</summary>
 
-- date: 2020-07-20
+- date: 2020-07-16
 - present: eric, chris, linda, alex
 - party:
     - 🐮 Bull
@@ -410,5 +410,37 @@ Zi eventually made it to the abbey, roused the Abbott, and sounded the bell. Whe
 A couple bugbears and an ogre escaped. They captured one bugbear.
 
 The last thing that happened was they all felt an earth shaking rumble, and Bull noticed that part of the rune of the Frosthoof clan on his totem started glowing.
+
+</details>
+
+## 00013: Attack on Goldenfields! Part Deaux (The Goldenfields Saga)
+
+<details>
+
+<summary>We learn a little more about the attack on Goldenfields</summary>
+
+- date: 2020-07-23
+- present: eric, chris, linda, elizabeth, alex, trips
+- party:
+    - 🐮 Bull
+    - 🧜‍♂️ Coruthu
+    - ☕️ Cooper
+    - 👨‍🍳 Chef
+    - 🏹 Milkboy
+    - 🧘‍♂️ Bigly
+
+The gang interrogates a captured bugbear.
+
+He tells them that they are from Grudd Haug, the den of Chief Guh the Insatiable and her hill giant brood. She sent two of her brood, Lob and Ogg, to lead a raiding party of bugbears, ogres, and goblins to forage for food. But the two giants were so dumb and incompetent that they got the party lost for days until the bugbears took over and lead them to Goldenfields to loot and ransack it for food for Guh.
+
+The gang disposes of the bugbear and pursues the fleeing monsters to the abbey.
+
+They arrive and dispatch a few more <abbr title="Goblins, Ogres, and Bugbears">GOB</abbr>.
+
+Bigly does this totally insane thing where he tries to lift Lifferlas and throw him like a javelin. But then he remembers that Lifferlas weighs *two tons* and even though Bigly is huge and can lift almost a thousand pounds, even he cannot lift 4,000 pounds of living hardwood.
+
+So instead, Lifferlas picks up Bigly and hurls *him* like a javelin straight into the face of an ogre with devastating results.
+
+The rest of the monsters continue to flee past the abbey, through the grains, toward the wall. The gang follows in hot pursuit and makes it to the wall where the see a bunch of <abbr title="Goblins and Ogres and Bugbears">GOB</abbr> clambering over the wall and also, more interestingly, two huge hill giants just inside the city walls.
 
 </details>
