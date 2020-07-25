@@ -14,3 +14,12 @@
 - [[Finethir Shinebright|Baaaad News]], powerful transmuter and also a sheep
 - the [[Goblinist Manifesto]] 🎸🎹🎻🥁
 - [[Barnabus Teach]]
+
+## Games
+
+The following games have taken place in Blue Harbor:
+
+1. Sheep Chase (non-canon?)
+2. Lighthouse Frighthouse
+3. Winter's Splendor (non-canon?)
+4. Harbor Games
