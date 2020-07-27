@@ -60,7 +60,17 @@ Maybe some Bears from Beartown are there:
 2. Lizardfolk: alien, emotionless
 3. Dragonborn: proud, haughty, disdainful
 
-Merric Greenbottle, local aspiring thief and Weeper's hired stooge, is there drinking with Tripin Billy.
+Other things to engage with:
+
+- There are some people gambling and throwing dice at one of the tables in the corner.
+
+- Some meatheads are arm wrestling at the bar.
+
+- Teafleaf Greenbottle, local aspiring thief and Weeper's hired stooge, is there drinking with Tripin Billy.
+
+Development:
+
+- At some point, allow one of the players to overhear Teafleaf discussing something suspicious with a previously unseen high elf. Something about coordinating a drop off.
 
 After some role play, the players go to sleep.
 
@@ -76,19 +86,19 @@ Opening Games:
 
 1. **Turtle Shell Toss**: Strength (Athletics) contest against dragonborn Shimmerscales.
 
-    Prize: turtle shell (shield or pack). +1 AC
+    Prize: turtle shell = +2 AC pauldron
 
 2. **Driftwood Surfing**: Dexterity (Acrobatics) contest Moustache, the dextrous kobold.
 
-    Prize: Living Driftwood (can be crafted into something valuable? Club, bow, etc?)
+    Prize: Living Driftwood = Stick of Tough Love
 
 3. **Quipper Wrastlin** Grappling contest against Mohawk the lizardfolk. Last one holding a quipper wins.
 
-    Prize: Fishbone crown. (Water breathing?)
+    Prize: Fishbone crown = 5 temporary hit points
 
 4. **Water Sparring** Fighting in the water with Beergut the lizardfolk.
 
-    Prize: Pearl? (gain 30' swimming speed?)
+    Prize: Bag of Healing Potions
 
 The Main Event: never happens, because...
 
@@ -107,9 +117,9 @@ Set the difficulty of this chase to 3 or 4.
 
 Possible outcomes:
 
-1. **The quarry gets away**: If the quarry gets away, have them dive into a pile of driftwood which is obscuring the entrance. Or have them leave tracks they can follow to the cave entrance. This is great because later the players can find Merric handing over the prize to the cultists, and then the crocodile can grab the bag and flee under the grate with it.
+1. **The quarry gets away**: If the quarry gets away, have them dive into a pile of driftwood which is obscuring the entrance. Or have them leave tracks they can follow to the cave entrance. This is great because later the players can find Teafleaf handing over the prize to the cultists, and then the crocodile can grab the bag and flee under the grate with it.
 
-2. **The quarry is caught**: They recognize Merric, and Merric comes clean, telling them he was hired by an unknown party to steal the prizes. He offers to lead them to the drop point: some caves obscured by a pile of driftwood down by the tide pools.
+2. **The quarry is caught**: They recognize Teafleaf, and Teafleaf comes clean, telling them he was hired by an unknown party to steal the prizes. He offers to lead them to the drop point: some caves obscured by a pile of driftwood down by the tide pools.
 
 ### 3. Dungeon
 
@@ -133,7 +143,7 @@ E-S-B
 
 3. **Boss Fight**: Final boss fite w. Shaman. Big reveal: they see the crocodile change back into the shaman.
 
-4. **Reward/Revelation**: This door is locked until you get the amulet from the shaman. It contains the cup and boon, and a chest with an additional 100gp.
+4. **Reward**: This door is locked until you get the amulet from the shaman. It contains the cup and boon, and a chest with an additional 100gp.
 
 Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
@@ -141,7 +151,7 @@ Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
 2. Weeper: Lizardfolk Shaman. Emcee. Secretly an Enclave initiate who has been assigned the task of stealing the gold cup and the luckstone for the cult's own coffers, and by ruining the games to disrupt the peace between Blue Harbor and Beartown.
 
-5. Merric Greenbottle: Halfling, freelance thief and aspiring member of the local thieves guild. Hired by Weeper as a scapegoat to steal the cup and boon. His walking speed is 25 feet.
+5. Teafleaf Greenbottle: Halfling, freelance thief and aspiring member of the local thieves guild. Hired by Weeper as a scapegoat to steal the cup and boon. Thinks this job is his invitation. His walking speed is 25 feet.
 
 3. Contestants: Mohawk, Moustache, Nosering, Eyepatch, Beergut, and Shimmerscales.
 
@@ -152,31 +162,32 @@ Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
 ## Encounter Balancing
 
-Thresholds for Lvl 1 x 4
+Thresholds for Lvl 1 x 3
 
 | rating | xp      | total |
 |--------|---------|-------|
-| Easy   |  25 x 4 |  100  |
-| Medium |  50 x 4 |  200  |
-| Hard   |  75 x 4 |  300  |
-| Deadly | 100 x 4 |  400  |
-| Daily  | 300 x 4 | 1200  |
+| Easy   |  25 x 3 |   75  |
+| Medium |  50 x 3 |  150  |
+| Hard   |  75 x 3 |  225  |
+| Deadly | 100 x 3 |  300  |
+| Daily  | 300 x 3 |  900  |
 
 Reduced Threat Creatures
 
 - Cultists: 10 AC, 6 HP, +1 to attack, damage = 1d4+1
 
-- "Adolescent Mimic" but with 12 AC: https://www.dndbeyond.com/monsters/379596-adolescent-mimic
+- "Adolescent Mimic" but with 12AC, 20HP: https://www.dndbeyond.com/monsters/379596-adolescent-mimic
+
+- Shaman: 12AC, 20HP.
 
 Encounters
 
-| no | Mob     | maffs         | xp  | rating | total |
-|----|---------|---------------|-----|--------|-------|
-|  1 | Mimic   | 200           | 200 | medium |  200  |
-|  2 | Stirges | 25*4*2        | 200 | medium |  400  |
-|  3 | Stirges | 25*4*2        | 200 | medium |  600  |
-|  4 | Cultist | 25*2 + 225 *2 | 550 | deadly | 1150  |
-|  5 | Shaman  | 225           | 225 | hard   | 1375  |
+| no | Mob     | maffs     | xp  | rating | total |
+|----|---------|-----------|-----|--------|-------|
+|  1 | Mimic   | 200       | 200 | medium |  200  |
+|  2 | Stirges | 25x4x2    | 200 | medium |  400  |
+|  4 | Cultist | 25+200 x2 | 450 | deadly |  850  |
+|  5 | Shaman  | 200       | 200 | hard   | 1050  |
 
 - Encounter No. 4 (Cultist) = 2 cultists and "half" of the crocodile. The croc slips off part way through
 - Encounter No. 5 is the last "half" of the shaman
