@@ -8,10 +8,6 @@ A one-shot module for 5e taking place in the Blue Harbor setting.
 - Players: alex, brett, zigs
 - Characters: Chad Axelrod (grappler human Paladin), Don Nottin (human noble rogue), John John (human folk hero fighter)
 
-Chad = Shell Toss
-John John = Surfing
-Don Nottin = Wrastlin
-
 ## Pitch
 
 You are all local residents of Blue Harbor, an idyllic seaside town and trading port, where not everything is as it seems. You are all also participating in the Harbor Games, a friendly-ish competition with your rivals from Beartown. This is your chance to win back the Gold Cup!
