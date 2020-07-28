@@ -2,9 +2,21 @@
 
 A one-shot module for 5e taking place in the Blue Harbor setting.
 
+## Actual Play
+
+- 2020-07-27
+- Players: alex, brett, zigs
+- Characters: Chad Axelrod (grappler human Paladin), Don Nottin (human noble rogue), John John (human folk hero fighter)
+
+Chad = Shell Toss
+John John = Surfing
+Don Nottin = Wrastlin
+
 ## Pitch
 
 You are all local residents of Blue Harbor, an idyllic seaside town and trading port, where not everything is as it seems. You are all also participating in the Harbor Games, a friendly-ish competition with your rivals from Beartown. This is your chance to win back the Gold Cup!
+
+<details>
 
 ## Synopsis
 
@@ -174,11 +186,9 @@ Thresholds for Lvl 1 x 3
 
 Reduced Threat Creatures
 
-- Cultists: 10 AC, 6 HP, +1 to attack, damage = 1d4+1
-
 - "Adolescent Mimic" but with 12AC, 20HP: https://www.dndbeyond.com/monsters/379596-adolescent-mimic
-
 - Shaman: 12AC, 20HP.
+- Cultists: 10 AC, 6 HP, +1 to attack, damage = 1d4+1
 
 Encounters
 
@@ -192,3 +202,4 @@ Encounters
 - Encounter No. 4 (Cultist) = 2 cultists and "half" of the crocodile. The croc slips off part way through
 - Encounter No. 5 is the last "half" of the shaman
 
+</details>
