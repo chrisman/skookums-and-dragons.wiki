@@ -1,10 +1,7 @@
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
-<details>
 
-<summary>
-Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
-</summary>
+**tldr**: Arrive in Nightstone to find the aftermath of a giant attack, and a current goblin infestation.
 
 - date: 2020-04-02
 
@@ -22,13 +19,11 @@ After the interrogation, Bigly goes on a solo adventure to the Nightstone Keep w
 
 Agent Cooper discovers that the Pinbacks are not quite so harmless when not outnumbered as he is ambushed by five of them, filled him with arrows, and knocked right out. Chef works to stabilize him before he succumbs to his wounds while Coruthu, Bull, and Milkboy provide cover.
 
-</details>
 
 ## 00002: Friendquest (The Nightstone Saga)
 
-<details>
 
-<summary>Meeting lots of NPCs</summary>
+**tltr**: Meeting lots of NPCs
 
 - date: 2020-04-09?
 
@@ -46,15 +41,11 @@ New Friend Roll Call!
 
 4. Kella: Cooper's object of suspicion
 
-</details>
 
 ## 00003: Ear Takers (The Nightstone Saga)
 
-<details>
 
-<summary>
-a tribe of orcs decends on Nightstone
-</summary>
+**tldr**: a tribe of orcs decends on Nightstone
 
 - date: 2020-04-16
 
@@ -68,15 +59,11 @@ Bigly flies out into the fray and teams up with Mister Wiggles to punch out some
 
 The orcs lose over half their number without gaining a foothold in the city and flee into the surrounding hills.
 
-</details>
 
 ## 00004: Black Ooze (The Nightstone Saga)
 
-<details>
 
-<summary>
-Finally head to the Drip Drop Caves. Encounter a black ooze and a lack of goblins.
-</summary>
+**tldr**: Finally head to the Drip Drop Caves. Encounter a black ooze and a lack of goblins.
 
 date: 2020-04-30
 
@@ -88,15 +75,11 @@ The team sneaks around to the side of the hill and finds a side entrance. They h
 
 Continuing through the network of tunnels, they find the main cavern which--surprise!--is not, as expected, overrun by goblins, but instead teeming with kuo-toa who are in the process of disposing of goblin bodies.
 
-</details>
 
 ## 00005: Fishy Cult (The Nightstone Saga)
 
-<details>
 
-<summary>
-Wage battle with cultists and fish people
-</summary>
+**tldr**: Wage battle with cultists and fish people
 
 - date: 2020-05-07
 
@@ -118,15 +101,11 @@ Chef throws his cleaver and does some truly vicious mockery of one of the big fi
 
 Coruthu moves across the battlefield and ultimately captures the one remaining cultist through an impressive and fortuitious display of intimidation. He sprouts wavering tentacles and roars at the hooded figure, who immediately starts to grovel and beg, and then calls off the remaining kuo-toa.
 
-</details>
 
 ## 00006: The Rescue (The Nightstone Saga)
 
-<details>
 
-<summary>
-Rescue the villagers. The Big Bad escapes.
-</summary>
+**tldr**: Rescue the villagers. The Big Bad escapes.
 
 - date: 2020-05-14
 - present: Bigly, Milk Boy, Chef, Cooper, Coruthu
@@ -199,13 +178,11 @@ Eventually Morak gathers our heroes and tells them that the townsfolk now have t
 
 Finally, he mentions one last way they might help Nightstone. The elderly couple who owned Skrillex and who perished in the giant attack had a grown son named Markham who is the sheriff of Bryn Shander, far to the north. Morak asks that the heroes travel to Icewind Dale and deliver Skrillex safely to Markham, and tell him the sad news of his parents' passing.
 
-</details>
 
 ## 00007: Mushroom Foraging 
 
-<details>
 
-<summary>Our heroes go mushroom foraging and encounter giant toads, a basilisk, and some owlbears</summary>
+**tltr**: Our heroes go mushroom foraging and encounter giant toads, a basilisk, and some owlbears
 
 - date: 2020-05-28
 - present: Bull, Coruthu, Bigly, Milk Boy
@@ -234,13 +211,11 @@ Bull notices that the "Frosthoof" rune, the emblem of his clan, has started to f
 
 Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthus's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Ishtisia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
 
-</details>
 
 ## 00008: On The Road (The Goldenfields Saga)
 
-<details>
 
-<summary>Strike out on the road toward Goldenfields. Encounter some displacer beasts.</summary>
+**tltr**: Strike out on the road toward Goldenfields. Encounter some displacer beasts.
 
 - date: 2020-06-11
 - present: Bull, Coruthu, Cooper, Chef, Milkboy
@@ -273,15 +248,11 @@ Cooper throws flaming ball bearings and flaming arrows. Chef and Coruthu deal ps
 
 They defeat the one and recover its pelt. The other runs away.
 
-</details>
 
 ## 00009: Snail Fail (The Goldenfields Saga)
 
-<details>
 
-<summary>
-Milkboy heals a frog person, and the gang beats up a snail.
-</summary>
+**tldr**: Milkboy heals a frog person, and the gang beats up a snail.
 
 - date: 2020-06-25
 - present: Bull, Coruthu, Cooper, Bigly, Milkboy
@@ -292,15 +263,11 @@ The next day, they Cooper and Bigly spot the telltale signs of a flail snail hav
 
 They continue their trek and make it to the outter walls of Goldenfields by sundown.
 
-</details>
 
 ## 00010: Oscar del Pinto's Lonesome Bow Boys (The Goldenfields Saga)
 
-<details>
 
-<summary>
-The gang heads into town, meets some locals, and does some shopping at Costco.
-</summary>
+**tldr**: The gang heads into town, meets some locals, and does some shopping at Costco.
 
 - date: 2020-07-02
 - present: Bull, Coruthu, Cooper, Chef, Milkboy
@@ -333,13 +300,11 @@ Their pockets lined and their purses heavy, the heroes do a little shopping, and
 
 Chef heads into the kitchen and meets a young pinback goblin who bears a striking resemblance to somebody they know. She introduces herself as Gum Gum, daughter of Yum Yum. She got separated from her clan when the hill giants attacked, and she asks Chef for any news.
 
-</details>
 
 ## 00011: Shopping Simulator 9000 (The Goldenfields Saga)
 
-<details>
 
-<summary>The gang goes shopping. Goldenfields is under attack?</summary>
+**tltr**: The gang goes shopping. Goldenfields is under attack?
 
 - date: 2020-07-09
 - present: eric, trips, elizabeth, linda, chris
@@ -370,14 +335,12 @@ Coruthu dunks his head into his Bag of Holding full of water--which is holding a
 
 Bigly snuggles up with Cutie and everybody has settled in for the night, when Oren comes crashing back in to the inn, screaming, "They're here! We're under attack!"
 
-</details>
 
 
 ## 00012: Attack on Goldenfields! (The Goldenfields Saga)
 
-<details>
 
-<summary>A bunch of goblinoids and giants sneak into Goldenfields</summary>
+**tltr**: A bunch of goblinoids and giants sneak into Goldenfields
 
 - date: 2020-07-16
 - present: eric, chris, linda, alex
@@ -413,13 +376,11 @@ A couple bugbears and an ogre escaped. They captured one bugbear.
 
 The last thing that happened was they all felt an earth shaking rumble, and Bull noticed that part of the rune of the Frosthoof clan on his totem started glowing.
 
-</details>
 
 ## 00013: Attack on Goldenfields! Part Deaux (The Goldenfields Saga)
 
-<details>
 
-<summary>We learn a little more about the attack on Goldenfields</summary>
+**tltr**: We learn a little more about the attack on Goldenfields
 
 - date: 2020-07-23
 - present: eric, chris, linda, elizabeth, alex, trips
@@ -445,13 +406,11 @@ So instead, Lifferlas picks up Bigly and hurls *him* like a javelin straight int
 
 The rest of the monsters continue to flee past the abbey, through the grains, toward the wall. The gang follows in hot pursuit and makes it to the wall where the see a bunch of <abbr title="Goblins and Ogres and Bugbears">GOB</abbr> clambering over the wall and also, more interestingly, two huge hill giants just inside the city walls.
 
-</details>
 
 ## 00014: Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)
 
-<details>
 
-<summary>The gang kills some big dumb giant babies</summary>
+**tltr**: The gang kills some big dumb giant babies
 
 - date: 2020-07-30
 - present: eric, chris, linda, elizabeth, alex, trips
@@ -491,4 +450,3 @@ The giants are dead, and all the <abbr title="Goblins Ogres Bugbears">GOB</abbr>
 
 Cooper loots the giants and finds a lot of gems and things, and a particularly, exceptionally stinky wheel of cheese. It's just going through some changes right now that it can't really control.
 
-</details>
