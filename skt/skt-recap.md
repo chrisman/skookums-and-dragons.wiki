@@ -23,7 +23,7 @@ Agent Cooper discovers that the Pinbacks are not quite so harmless when not outn
 ## 00002: Friendquest (The Nightstone Saga)
 
 
-**tltr**: Meeting lots of NPCs
+**tldr**: Meeting lots of NPCs
 
 - date: 2020-04-09?
 
@@ -182,7 +182,7 @@ Finally, he mentions one last way they might help Nightstone. The elderly couple
 ## 00007: Mushroom Foraging 
 
 
-**tltr**: Our heroes go mushroom foraging and encounter giant toads, a basilisk, and some owlbears
+**tldr**: Our heroes go mushroom foraging and encounter giant toads, a basilisk, and some owlbears
 
 - date: 2020-05-28
 - present: Bull, Coruthu, Bigly, Milk Boy
@@ -215,7 +215,7 @@ Coruthu dreams of an encroaching doom in the depths of the sea and is transporte
 ## 00008: On The Road (The Goldenfields Saga)
 
 
-**tltr**: Strike out on the road toward Goldenfields. Encounter some displacer beasts.
+**tldr**: Strike out on the road toward Goldenfields. Encounter some displacer beasts.
 
 - date: 2020-06-11
 - present: Bull, Coruthu, Cooper, Chef, Milkboy
@@ -304,16 +304,11 @@ Chef heads into the kitchen and meets a young pinback goblin who bears a strikin
 ## 00011: Shopping Simulator 9000 (The Goldenfields Saga)
 
 
-**tltr**: The gang goes shopping. Goldenfields is under attack?
+**tldr**: The gang goes shopping. Goldenfields is under attack?
 
 - date: 2020-07-09
 - present: eric, trips, elizabeth, linda, chris
-- party:
-    - 🐮 Bull
-    - 🧜‍♂️ Coruthu
-    - ☕️ Cooper
-    - 👨‍🍳 Chef
-    - 🧘‍♂️ Bigly
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 👨‍🍳 Chef, 🧘‍♂️ Bigly
 
 The gang spends some time at Costco picking up supplies:
 
@@ -340,15 +335,11 @@ Bigly snuggles up with Cutie and everybody has settled in for the night, when Or
 ## 00012: Attack on Goldenfields! (The Goldenfields Saga)
 
 
-**tltr**: A bunch of goblinoids and giants sneak into Goldenfields
+**tldr**: A bunch of goblinoids and giants sneak into Goldenfields
 
 - date: 2020-07-16
 - present: eric, chris, linda, alex
-- party:
-    - 🐮 Bull
-    - 🧜‍♂️ Coruthu
-    - ☕️ Cooper
-    - 🏹 Milkboy
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 🏹 Milkboy
 
 > "What is Costco's return policy on grenades?" <cite>Cooper</cite>
 
@@ -380,17 +371,11 @@ The last thing that happened was they all felt an earth shaking rumble, and Bull
 ## 00013: Attack on Goldenfields! Part Deaux (The Goldenfields Saga)
 
 
-**tltr**: We learn a little more about the attack on Goldenfields
+**tldr**: We learn a little more about the attack on Goldenfields
 
 - date: 2020-07-23
 - present: eric, chris, linda, elizabeth, alex, trips
-- party:
-    - 🐮 Bull
-    - 🧜‍♂️ Coruthu
-    - ☕️ Cooper
-    - 👨‍🍳 Chef
-    - 🏹 Milkboy
-    - 🧘‍♂️ Bigly
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 👨‍🍳 Chef, 🏹 Milkboy, 🧘‍♂️ Bigly
 
 The gang interrogates a captured bugbear.
 
@@ -410,17 +395,11 @@ The rest of the monsters continue to flee past the abbey, through the grains, to
 ## 00014: Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)
 
 
-**tltr**: The gang kills some big dumb giant babies
+**tldr**: The gang kills some big dumb crying babies
 
 - date: 2020-07-30
 - present: eric, chris, linda, elizabeth, alex, trips
-- party:
-    - 🐮 Bull
-    - 🧜‍♂️ Coruthu
-    - ☕️ Cooper
-    - 👨‍🍳 Chef
-    - 🏹 Milkboy
-    - 🧘‍♂️ Bigly
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 👨‍🍳 Chef, 🏹 Milkboy, 🧘‍♂️ Bigly
 
 > "I'm not staying for cheese puberty" - <cite>@tripstripstrips</cite>
 
