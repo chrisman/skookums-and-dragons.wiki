@@ -24,7 +24,7 @@ This takes place in the Blue Harbor setting.
 
 ### Blue Harbor
 
-An idyllic seaside town and trading port where weird stuff keeps happening. A malevolent presence beneath the town disrputs the balance, and slowly grows in influence and power through a shadowy organization known as The Enclave.
+An idyllic seaside town and trading port where weird stuff keeps happening. A malevolent presence beneath the town slowly grows in influence and power through a shadowy organization known as The Enclave.
 
 ### Beartown
 
@@ -62,7 +62,7 @@ The mood is celebratory, excited. Locals recognize the players and celebrate and
 - "I think our chances are good this year!"
 - "Taking any bets?"
 
-Maybe some Bears from Beartown are there:
+Maybe some Bears from Beartown are there. (NOTE: this was the no. 1 thing my players engaged with. Figure out their rivals, their peronalities, who's doing which event.)
 
 1. Kobolds: small, rowdy, boisterous, braggadocios
 2. Lizardfolk: alien, emotionless
@@ -70,17 +70,26 @@ Maybe some Bears from Beartown are there:
 
 Other things to engage with:
 
-- There are some people gambling and throwing dice at one of the tables in the corner.
+- There are some people gambling and throwing dice at one of the tables in the corner. (See: Kobold Knuckles)
 
-- Some meatheads are arm wrestling at the bar.
+- Some meatheads are arm wrestling at the bar. (NOTE TO SELF: find better rules for arm wrestling)
 
-- Teafleaf Greenbottle, local aspiring thief and Weeper's hired stooge, is there drinking with Tripin Billy.
+- Teafleaf Greenbottle, local aspiring thief and Weeper's hired stooge, is there drinking with Tripping Billy.
 
 Development:
 
 - At some point, allow one of the players to overhear Teafleaf discussing something suspicious with a previously unseen high elf. Something about coordinating a drop off.
 
+- Enrique brings them some Special Empanadas that are healing potions.
+
 After some role play, the players go to sleep.
+
+CHECKLIST
+
+- [ ] background
+- [ ] roleplay
+- [ ] rivals
+- [ ] health potions
 
 ### 1. Harbor Games
 
@@ -106,15 +115,17 @@ Opening Games:
 
 4. **Water Sparring** Fighting in the water with Beergut the lizardfolk.
 
-    Prize: Bag of Healing Potions
+    Prize: ???
 
 The Main Event: never happens, because...
 
 ### 2. Heist and Chase
 
-Weeper roars out that somebody is stealing the Gold Cup and the luckstone!
+Weeper deadpans an announcement that somebody is stealing the Gold Cup and the luckstone!
 
 The players see a small hooded figure making off with a bulging satchel and give chase!
+
+Chase time!
 
 I like to use [these alternate chase rules][1] and [these complications tables][2].
 
@@ -141,6 +152,8 @@ E-S-B
     R
 ```
 
+NOTE: my players did *not* want to go into the caves at first. You may need to motivate them further. Have Teafleaf lead them down to the drop point in the caves instead of dropping them outside.
+
 [large map](/chrisman/skookums-and-dragons/wiki/other/harborgames/harborgames.svg) (via [dungeon-scrawl](https://probabletrain.itch.io/dungeon-scrawl))
 
 1. **Entrance**: Upon entering the dungeon they find an empty room with a closed, oak door leading deeper into the dungeon. The door is a mimic because of course it is.
@@ -157,18 +170,32 @@ Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
 ## NPCs
 
-2. Weeper: Lizardfolk Shaman. Emcee. Secretly an Enclave initiate who has been assigned the task of stealing the gold cup and the luckstone for the cult's own coffers, and by ruining the games to disrupt the peace between Blue Harbor and Beartown.
+2. Weeper: Lizardfolk Shaman. Emcee. Deadpan and emotionless. Wears a mask of wood ash across her eyes that runs down her face like mascara. Wears a necklace of teeth, and a triangular pendant. Secretly an Enclave initiate who has been assigned the task of stealing the gold cup and the luckstone for the cult's own coffers, and by ruining the games to disrupt the peace between Blue Harbor and Beartown.
 
-5. Teafleaf Greenbottle: Halfling, freelance thief and aspiring member of the local thieves guild. Hired by Weeper as a scapegoat to steal the cup and boon. Thinks this job is his invitation. His walking speed is 25 feet.
+    Motivation: might is right. She thinks the Enclave is mightier than Beartown or Blue Harbor
 
-3. Contestants: Mohawk, Moustache, Nosering, Eyepatch, Beergut, and Shimmerscales.
+    Name: Named after "crocodile tears". (hence the crying ash mascara.) You can foreshadow this all you want. Maybe when she bites into a burger at Enrique's she cries tears. Maybe in crocodile form when she bites down on <whatever> she weeps tears in croc form.
+
+5. Teafleaf Greenbottle: Halfling, low level operative of the local thieves guild. Hired by Weeper as a scapegoat to steal the cup and boon. Thinks this job is her invitation into the inner circle. (For the chase, his walking speed is 30 feet.)
+
+3. Lizards from Beartown
+
+    - Mohawk, lizardfolk named for his frill down his head and back
+    - Moustache, kobold with red scales, and a cream colored band of scales across his snout that looks like a moustache
+    - Nosering, lizardfolk with a nosering
+    - Eyepatch, kobold with one eye
+    - Beergut, fat dragonborn
+    - Shimmerscales, the snootiest, snobbiest, haughtiest dragonborn
 
 4. Beartown Commoners x 12. Lizardfolk, kobolds, and dragonborn.
 
-3. Cuprum Loder: Mayor of Beartown. Dwarven half-dragon. Judge of the Harbor Games. The figure that unites all the different scalykind residents of Beartown.
-
+3. Cuprum Loder: Mayor of Beartown. Dwarven half-dragon. Judge of the Harbor Games. The charismatic figure that unites all the different scalykind residents of Beartown.
 
 ## Encounter Balancing
+
+Despite all the math, I *do not* know how to balance encounters.
+
+**Note**: they killed the shit out of my shaman *twice*
 
 Thresholds for Lvl 1 x 3
 
