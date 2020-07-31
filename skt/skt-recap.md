@@ -1,3 +1,20 @@
+## Contents
+
+1. [Welcome to Nightstone (The Nightstone Saga)](welcome-to-nightstone-the-nightstone-saga)
+2. [Friendquest (The Nightstone Saga)](friendquest-the-nightstone-saga)
+3. [Ear Takers (The Nightstone Saga)](ear-takers-the-nightstone-saga)
+4. [Black Ooze (The Nightstone Saga)](black-ooze-the-nightstone-saga)
+5. [Fishy Cult (The Nightstone Saga)](fishy-cult-the-nightstone-saga)
+6. [The Rescue (The Nightstone Saga)](the-rescue-the-nightstone-saga)
+7. [Mushroom Foraging ](mushroom-foraging-)
+8. [On The Road (The Goldenfields Saga)](on-the-road-the-goldenfields-saga)
+9. [Snail Fail (The Goldenfields Saga)](snail-fail-the-goldenfields-saga)
+10. [Oscar del Pinto's Lonesome Bow Boys (The Goldenfields Saga)](oscar-del-pintos-lonesome-bow-boys-the-goldenfields-saga)
+11. [Shopping Simulator 9000 (The Goldenfields Saga)](shopping-simulator-9000-the-goldenfields-saga)
+12. [Attack on Goldenfields! (The Goldenfields Saga)](attack-on-goldenfields-the-goldenfields-saga)
+13. [Attack on Goldenfields! Part Deaux (The Goldenfields Saga)](attack-on-goldenfields-part-deaux-the-goldenfields-saga)
+14. [Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)](attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
+
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
 
