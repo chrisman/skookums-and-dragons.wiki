@@ -6,7 +6,7 @@
 4. [Black Ooze (The Nightstone Saga)](#00004-black-ooze-the-nightstone-saga)
 5. [Fishy Cult (The Nightstone Saga)](#00005-fishy-cult-the-nightstone-saga)
 6. [The Rescue (The Nightstone Saga)](#00006-the-rescue-the-nightstone-saga)
-7. [Mushroom Foraging ](#00007-mushroom-foraging-)
+7. [Mushroom Foraging ](#00007-mushroom-foraging)
 8. [On The Road (The Goldenfields Saga)](#00008-on-the-road-the-goldenfields-saga)
 9. [Snail Fail (The Goldenfields Saga)](#00009-snail-fail-the-goldenfields-saga)
 10. [Oscar del Pinto's Lonesome Bow Boys (The Goldenfields Saga)](#00010-oscar-del-pintos-lonesome-bow-boys-the-goldenfields-saga)
