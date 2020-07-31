@@ -15,6 +15,8 @@ Half-Elf Glamour Bard w/ Inspiring Leader Feat - [ddb](https://www.dndbeyond.com
 ### Coruthu
 Triton Lurker of the Deep Warlock w/ Warcaster Feat - [ddb](https://www.dndbeyond.com/characters/25403960)
 
+[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/change.svg" width="100" title="Episode 7 - Changes patrons">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00007-mushroom-foraging)
+
 ### Milk Boy
 Variant Human Horizon Walker Ranger w/ Sharpshooter & Alert Feats - [ddb](https://www.dndbeyond.com/characters/8853494)
 
