@@ -3,7 +3,7 @@
 ### Bigly Elgath
 Goliath (Drunken Master?) Monk w/ Mobile Feat - [ddb](https://www.dndbeyond.com/characters/25388739)
 
-[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/dead.svg" width="100">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00014-attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
+[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/dead.svg" width="100" title="Episode 1">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00014-attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
 
 
 ### [[Bull]]
@@ -21,4 +21,4 @@ Variant Human Horizon Walker Ranger w/ Sharpshooter & Alert Feats - [ddb](https:
 ### Cooper
 Half-Elf Thief Rogue w/ Observant Feat - [ddb](https://www.dndbeyond.com/characters/25371346)
 
-[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/dead.svg" width="100">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00001-welcome-to-nightstone-the-nightstone-saga)
+[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/dead.svg" width="100" title="Episode 14">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00001-welcome-to-nightstone-the-nightstone-saga)
