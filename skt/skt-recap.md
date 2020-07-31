@@ -387,6 +387,8 @@ Bigly snuggles up with Cutie and everybody has settled in for the night, when Or
     - ☕️ Cooper
     - 🏹 Milkboy
 
+> "What is Costco's return policy on grenades?" <cite>Cooper</cite>
+
 After Oren alerts them about the invasion, the gang teams up with some villagers to head to the town center and fight off the attackers, and to save the children that were camping out with Lifferlas.
 
 They find some bugbears leading the attack, loading Eye Stabber goblins into some shoulder mounted trebuchets called "Goblin Huckers" being worn by some Ogres. One of the bugbears told a couple Eye Stabbers to "go fetch the Moon Biters!" and then instructed the others to steal the kids because they would "make such tender meat for Chief Guh!"
@@ -442,5 +444,51 @@ Bigly does this totally insane thing where he tries to lift Lifferlas and throw 
 So instead, Lifferlas picks up Bigly and hurls *him* like a javelin straight into the face of an ogre with devastating results.
 
 The rest of the monsters continue to flee past the abbey, through the grains, toward the wall. The gang follows in hot pursuit and makes it to the wall where the see a bunch of <abbr title="Goblins and Ogres and Bugbears">GOB</abbr> clambering over the wall and also, more interestingly, two huge hill giants just inside the city walls.
+
+</details>
+
+## 00014: Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)
+
+<details>
+
+<summary>The gang kills some big dumb giant babies</summary>
+
+- date: 2020-07-30
+- present: eric, chris, linda, elizabeth, alex, trips
+- party:
+    - 🐮 Bull
+    - 🧜‍♂️ Coruthu
+    - ☕️ Cooper
+    - 👨‍🍳 Chef
+    - 🏹 Milkboy
+    - 🧘‍♂️ Bigly
+
+> "I'm not staying for cheese puberty" - <cite>@tripstripstrips</cite>
+
+Lob and Ogg are two big Lennys who are wandering around inside the town wall babbling to one another about finding lots of food for Chief Guh while the <abbr title="Goblins Ogres Bugbears">GOB</abbr> continue their retreat over the wall and out of the town.
+
+Bull paints his face with blood and wages straight into battle with the giants, summoning a dark cloud, calling down lightning, and brandishing his axe and spiritual weapon, and surviving a Squash! attack from Lob.
+
+Milkboy, still flying, quickly circles around behind the giants thanks to an impressive misty step straight through the center of them. From atop the wall he lays down some spikey spike growth, and starts skewering them with planar arrows.
+
+Bigly fills up his alchemy jug with oil, and Lifferlas hurls him at Lob like a football. The plan is to douse him with oil and set him on fire. Unfortunately, Lifferlas's throwing arm snaps off and Bigly lands at the feet of Lob, who goes *T-POSE! TIPPY TOES! DOWN HE GOES!* and squashes Bigly flat dead 👻👻👻
+
+Bigly arrives on the ethereal plane and sees a gossamer, translucent version of the battle continuing around him. He also briefly sees some ghostly faceless figures who blink away as soon as they notice him looking at them. Finally, he sees what looks like another version of himself right before Bull finally heals him back to life.
+
+Coruthu and Shalvus lay down some eldritch blasts and crossbow bolts, Coruthu successfully shoving the prone giant through the spike growth while simultaneously battering him with his *tentacular specatular*.
+
+Cooper and Miros repeatedly blast the giants with fiery crossbolts from the cover of a nearby tree, catching Ogg on fire. Cooper crit on a sneak attack which was *ridiculous*. Cooper also catches Ogg with one of his flashbang grenades, which is kind of the beginning of the end for Ogg, and results in him wandering around aimlessly, blinded and deafened (and on fire) for most of the fight.
+
+Chef does some motivating and inspiring, and also lays down a volley of crossbow bolts from the safety of another tree.
+
+Battered, torn, skewered, and, in one case, on fire, the giants reach their mental and physical limits and surrender. They sit down and start crying, drop their weapons, and beg for the fighting to stop.
+
+And then Naxene jumps in with a lightning bolt and a magic missile and pew pew pews them both dead.
+
+Naxene! Giant Slayer and War Criminal!
+
+The giants are dead, and all the <abbr title="Goblins Ogres Bugbears">GOB</abbr> have fully retreated. The battlefield is clear, and in the sudden quiet, our heroes hear drumming and the clash of weapons banging against shields shields outside the town walls by the main gates.
+
+Cooper loots the giants and finds a lot of gems and things, and a particularly, exceptionally stinky wheel of cheese. It's just going through some changes right now that it can't really control.
 
 </details>
