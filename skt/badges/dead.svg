@@ -14,6 +14,44 @@
    id="svg899"
    sodipodi:docname="dead.svg"
    inkscape:version="1.0 (4035a4f, 2020-05-01)">
+  <g
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;line-height:1.25;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle;white-space:pre;shape-inside:url(#rect4523)"
+     id="text4521"
+     transform="translate(-0.69059892,-0.230855)"
+     aria-label="You died!">
+    <path
+       id="path4527"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 171.9641,646.94196 h 18.33855 l 10.79167,18.04689 10.79168,-18.04689 h 18.22917 l -20.78126,31.06252 v 22.38543 h -16.55209 v -22.38543 z" />
+    <path
+       id="path4529"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 232.59434,681.1399 q 0,-8.85938 5.97917,-14.58334 5.97917,-5.76042 16.15105,-5.76042 11.63021,0 17.57292,6.74479 4.77605,5.4323 4.77605,13.38022 0,8.93229 -5.94271,14.65625 -5.90626,5.68751 -16.3698,5.68751 -9.33334,0 -15.09376,-4.73959 -7.07292,-5.86979 -7.07292,-15.38542 z m 14.87501,-0.0365 q 0,5.17708 2.07812,7.65625 2.11459,2.47917 5.28646,2.47917 3.20834,0 5.25001,-2.44271 2.07812,-2.44271 2.07812,-7.83855 0,-5.03125 -2.07812,-7.47396 -2.07813,-2.47916 -5.14063,-2.47916 -3.2448,0 -5.35938,2.51562 -2.11458,2.47917 -2.11458,7.58334 z" />
+    <path
+       id="path4531"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="M 325.08917,700.38991 H 311.235 v -6.27084 q -3.09896,3.86458 -6.27084,5.50521 -3.13541,1.64063 -7.72917,1.64063 -6.125,0 -9.625,-3.64584 -3.46354,-3.68229 -3.46354,-11.30209 v -24.64584 h 14.91146 v 21.29167 q 0,3.64584 1.34896,5.17709 1.34896,1.53125 3.79167,1.53125 2.66146,0 4.33854,-2.04167 1.71355,-2.04166 1.71355,-7.32813 v -18.63021 h 14.83854 z" />
+    <path
+       id="path4533"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 399.86525,646.94196 v 53.44795 h -13.89064 v -5.72397 q -2.91666,3.64584 -5.32291,4.92188 -3.20834,1.67709 -7.14584,1.67709 -7.91146,0 -12.10417,-6.01563 -4.15626,-6.01563 -4.15626,-14.6198 0,-9.625 4.59376,-14.72917 4.63021,-5.10417 11.73959,-5.10417 3.46354,0 6.27083,1.16666 2.84375,1.16667 5.03125,3.50001 v -18.52085 z m -14.87501,33.97919 q 0,-4.5573 -1.93229,-6.78126 -1.9323,-2.26041 -4.88542,-2.26041 -2.58855,0 -4.33855,2.15104 -1.75,2.15104 -1.75,7.21875 0,4.73959 1.78646,6.96355 1.82292,2.1875 4.48438,2.1875 2.84375,0 4.73958,-2.22396 1.89584,-2.22396 1.89584,-7.25521 z" />
+    <path
+       id="path4535"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 409.52672,646.94196 h 14.83854 v 10.09897 h -14.83854 z m 0,14.72918 h 14.83854 v 38.71877 h -14.83854 z" />
+    <path
+       id="path4537"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 476.90174,684.71282 h -29.75002 q 0.40104,3.57291 1.93229,5.32291 2.15105,2.51563 5.61459,2.51563 2.1875,0 4.15625,-1.09375 1.20313,-0.69271 2.58855,-2.44271 l 14.61979,1.34896 q -3.35416,5.83334 -8.09375,8.38542 -4.73959,2.51563 -13.59896,2.51563 -7.69272,0 -12.10418,-2.15105 -4.41146,-2.1875 -7.32813,-6.89062 -2.88021,-4.73959 -2.88021,-11.1198 0,-9.07813 5.79688,-14.69272 5.83334,-5.61458 16.07814,-5.61458 8.3125,0 13.125,2.51562 4.8125,2.51563 7.32813,7.29167 2.51563,4.77605 2.51563,12.4323 z m -15.09376,-7.10938 q -0.4375,-4.30209 -2.33334,-6.16146 -1.85937,-1.85938 -4.92187,-1.85938 -3.53646,0 -5.65105,2.80729 -1.34896,1.75 -1.71354,5.21355 z" />
+    <path
+       id="path4539"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 524.55281,646.94196 v 53.44795 h -13.89063 v -5.72397 q -2.91667,3.64584 -5.32292,4.92188 -3.20834,1.67709 -7.14584,1.67709 -7.91146,0 -12.10417,-6.01563 -4.15625,-6.01563 -4.15625,-14.6198 0,-9.625 4.59375,-14.72917 4.63021,-5.10417 11.73959,-5.10417 3.46354,0 6.27083,1.16666 2.84375,1.16667 5.03126,3.50001 v -18.52085 z m -14.87501,33.97919 q 0,-4.5573 -1.93229,-6.78126 -1.9323,-2.26041 -4.88542,-2.26041 -2.58854,0 -4.33855,2.15104 -1.75,2.15104 -1.75,7.21875 0,4.73959 1.78646,6.96355 1.82292,2.1875 4.48438,2.1875 2.84375,0 4.73959,-2.22396 1.89583,-2.22396 1.89583,-7.25521 z" />
+    <path
+       id="path4541"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle"
+       d="m 533.70386,646.94196 h 15.85938 v 12.17709 l -3.0625,24.46356 h -9.8073 l -2.98958,-24.46356 z m 0.54688,40.3594 h 14.80209 v 13.08855 h -14.80209 z" />
+  </g>
   <metadata
      id="metadata905">
     <rdf:RDF>
@@ -150,14 +188,4 @@
      style="font-size:13.33329999999999949px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect4517);"
      id="text4515"
      xml:space="preserve" />
-  <text
-     transform="translate(-0.69059892,-0.230855)"
-     y="0"
-     x="30.484949"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.66670000000000584px;line-height:1.25;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;white-space:pre;shape-inside:url(#rect4523)"
-     id="text4521"
-     xml:space="preserve"><tspan
-       x="171.89118"
-       y="700.38991"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, ';text-align:center;text-anchor:middle">You died!</tspan></tspan></text>
 </svg>
