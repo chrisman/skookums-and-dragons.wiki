@@ -1,5 +1,5 @@
 ## Bigly Elgath
-Goliath (Drunken Master?) Monk w/ Mobile Feat - [ddb](https://www.dndbeyond.com/characters/25388739)
+Goliath Drunken Master Monk w/ Mobile Feat - [ddb](https://www.dndbeyond.com/characters/25388739)
 
 [<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/pets.svg" width="100" title="FRIEND TO ANIMALS! Episode 2: Adopted Mr. Wiggles the Flying Snake">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00002-friendquest-the-nightstone-saga)
 [<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/pets.svg" width="100" title="FRIEND TO ANIMALS! Episode 7: Adopted Cutie the Owlbear Cub">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00007-mushroom-foraging)
