@@ -22,7 +22,10 @@ Triton Lurker of the Deep Warlock w/ Warcaster Feat - [ddb](https://www.dndbeyon
 ## Milk Boy
 Variant Human Horizon Walker Ranger w/ Sharpshooter & Alert Feats - [ddb](https://www.dndbeyond.com/characters/8853494)
 
+[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/multikill.svg" width="100" title="MULTIKILL! Episode 12: Shot an arrow clean through three goblins while flying around Goldenfields">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00002-friendquest-the-nightstone-saga)
+
 ## Cooper
 Half-Elf Thief Rogue w/ Observant Feat - [ddb](https://www.dndbeyond.com/characters/25371346)
 
 [<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/dead.svg" width="100" title="YOU DIED! Episode 1: Ambushed by Goblins">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00001-welcome-to-nightstone-the-nightstone-saga)
+[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/multikill.svg" width="100" title="MULTIKILL! Episode 12: exploded three goblins in one turn with a fire bomb.">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00002-friendquest-the-nightstone-saga)
