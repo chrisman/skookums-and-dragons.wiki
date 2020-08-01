@@ -11,6 +11,8 @@ Minotaur Tempest Cleric w/ Warcaster Feat - [ddb](https://ddb.ac/characters/2502
 ## Chef
 Half-Elf Glamour Bard w/ Inspiring Leader Feat - [ddb](https://www.dndbeyond.com/characters/25463624)
 
+[<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/mentor.svg" width="100" title="Episode 2: Mentored Yum-Yum">](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00002-friendquest-the-nightstone-saga)
+
 ## Coruthu
 Triton Lurker of the Deep Warlock w/ Warcaster Feat - [ddb](https://www.dndbeyond.com/characters/25403960)
 
