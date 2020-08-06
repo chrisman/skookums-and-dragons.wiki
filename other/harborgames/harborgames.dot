@@ -1,0 +1,14 @@
+graph G {
+rankdir=LR
+
+Emporium -- Beachfront -- Tidepools -- Dungeon
+
+Emporium -- Stage
+Emporium -- Bar
+Emporium -- Tables
+
+
+Beachfront -- Arena
+Beachfront -- Crowd
+Beachfront -- Podium
+}
