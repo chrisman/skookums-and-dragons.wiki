@@ -14,6 +14,7 @@
 12. [Attack on Goldenfields! (The Goldenfields Saga)](#00012-attack-on-goldenfields-the-goldenfields-saga)
 13. [Attack on Goldenfields! Part Deaux (The Goldenfields Saga)](#00013-attack-on-goldenfields-part-deaux-the-goldenfields-saga)
 14. [Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)](#00014-attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
+15. [Attack on Goldenfields! Siege (The Goldenfields Saga)](#00015-attack-on-goldenfields-siege-the-goldenfields-saga)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -446,3 +447,68 @@ The giants are dead, and all the <abbr title="Goblins Ogres Bugbears">GOB</abbr>
 
 Cooper loots the giants and finds a lot of gems and things, and a particularly, exceptionally stinky wheel of cheese. It's just going through some changes right now that it can't really control.
 
+## 00015: Attack on Goldenfields! Siege (The Goldenfields Saga)
+
+**tldr**: The gang negotiates the release of some kids held hostage by the giant army
+
+- date: 2020-08-06
+- present: eric, chris, linda, elizabeth, alex
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 👨‍🍳 Chef, 🏹 Milkboy
+
+> "Why is Milkboy so thic?" - <cite>@linda</cite>
+
+In the aftermath of the assault on Goldenfields, Captain Strog Thunderblade informs our heroes that there is a large giant hoard outside the front gates of the city, and they appear to have captured some town children!
+
+The group takes a minute to collect themselves and lick their wounds. Chef uses his magic spice pouch to produce some really good berries while Bull hacks off the heads of Lob and Ogg. He hands the heads to Thunderblade and orders him to carry the heads back to the gatehouse. Zi drags Bigly off to the inn to recover.
+
+Eventually everybody gets together and heads to the gatehouse. Except for the NPCs, who are not heroes, and are beyond exhausted, and head home to sleep it off.
+
+From atop the gatehouse, they see three more giants, several ogres and bugbears, and dozens of goblins.
+
+A goblin is hucked up on top of the town wall with a note attached:
+
+```
+gib us da fud
+oar we et da child
+u hab til son doun
+```
+
+Bull grabs the severed heads of the giants, mounts them on spear points, and brandishes them at the hoard. He also rubs some of the hill giant blood into his totem, which flashes brightly and then absorbs the blood like a sponge, and then the frosthoof rune stops glowing. Bull's blood ritual spooks everybody out.
+
+Sizing up how much time they have, the gang heads back to Northfurrow's End to plan and rest.
+
+On the way, they see Strongblade's men rounding up the dozen or so goblins they managed to capture and leading them to the executioner's block.
+
+Coruthu chats up one of the guards about giants and learns a few pieces of lore:
+
+- Giants until recently were so rare that many people thought they were legends. The stories tell of a great war between giants and dragons, after which few of either were ever seen again.
+
+- Nightstone has a mythical reputation of being dragon-proof. In the days of dragons, surrounding areas on all sides were ravaged by the great wyrms, but never Nightstone itself.
+
+Bull has a dream interrupted by Grozdan, shaman of his tribe, who admonishes him for being late to sleep, tells him the frost giants are running amok in the north, and implores him to seek out the Grim of the Gray.
+
+Coruthu's bag full of water twitches in agitation, so he dunks his head inside and is greeted by a small avatar of Istishia, who chides him for carrying around a bag of holding full of water, and instead gives him a *decanter of endless water* if he "wants to carry around lots of water," and tells him to use his bag of holding for better purposes. Istishia is very proud of Coruthu's performance but doesn't know much about the giants.
+
+Cooper is hanging out with Miros at the bar. Having gnomish gin and tonics with a twist of star orange. Cooper grabs a pigeon and fills out a pingestacart order for some bombs from Costco and then passes out at the bar.
+
+The next morning! Everybody wakes up. Miros pours everybody coffee and serves omelets and potatoes.
+
+A pingestacart delivery person in a grey and yellow uniform shows up with an order for Cooper. He hands over the 3 bombs he ordered, and also a grenade launcher, which Cooper did not ask for. He informs Cooper that the total is 950 gold pieces, and that he has 30 days to pay before the contract is enforced by the "modrans of mechanus," but nobody is sure exactly what that means.
+
+Then Cooper goes to tip the man, and has a total crisis after realizing the plight of the working man and his own priviledge and vast personal wealth. He ends up tipping 58 gold pieces and a frying pan, much to the elation of the delivery man, who may or may not have gone on to build an entire criminal arms delivery enterprise. We don't know.
+
+The gang finishes up breakfast and heads to the wall! Strongblade is there acting as though he saved the town himself. He gives our heroes an update: the hoard still has the children and is demanding food. Also, an empty caravan is heading this way from Waterdeep to fill up with food, and will be here in a matter of hours. The giants will surely destroy the caravan.
+
+Coruthu pins a note to Skrillex and sends him off to warn the caravan to halt and wait.
+
+Bull asks Naxene about the phrase "Grim of the Gray" and learns some lore:
+
+> That can only refer to the Gray Hand, a "last resort" team of operatives reporting directly to the Blackstaff of Waterdeep. One of their number used to be the notorious *Harshnag the Grim*, a heroic frost giant. Of course, nobody has seen him in a generation.
+
+The abbot is summoned and easily persuaded to tap into the reserves and give the giants the food they are requesting. Even though it may mean a hungry winter for some more remote establishments.
+
+They pile up a flat wagon with a couple hundred pounds of grains, gourds, fruits and vegetables, and Bull hauls it out. They negotiate an exchange with the bugbear, and the children are released. Bull questions them over the entire haul being solely for their chief, and not to them. The bugbear resolutely confirms that all the food must go to Chief Guh the Insatiable, and that they will be happy with the scraps they get. The giants hoist up the wagon, and the hoard retreats.
+
+The gang heads back once more to Northfurrow's End. On the way, Strongblade is giving a press conference about how he personally saved the town. Back at the tavern, everybody who bonded with a citizen during the fight is asked by that citizen to perform a small task for them.
+
+Achievement get: Level Six! 🎉🎉🎉   
