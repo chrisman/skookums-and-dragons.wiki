@@ -511,4 +511,6 @@ They pile up a flat wagon with a couple hundred pounds of grains, gourds, fruits
 
 The gang heads back once more to Northfurrow's End. On the way, Strongblade is giving a press conference about how he personally saved the town. Back at the tavern, everybody who bonded with a citizen during the fight is asked by that citizen to perform a small task for them.
 
-Achievement get: Level Six! 🎉🎉🎉   
+In the end, Coruthu distributes his bag of holding full of water between several ponds in the area. Milkboy ponders this new responsibility and choice. Chef ponders the implications of a new relationship. And Cooper joins Bull in his meditations and asks him how he can be a better person, further suggesting a change of character.
+
+Achievement get: Level Six! 🎉🎉🎉
