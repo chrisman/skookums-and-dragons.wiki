@@ -1,8 +1,8 @@
-# 🎲🎲 Welcome to the skookums-and-dragons wiki!
+# ![nightstone](images/skook20.png) Welcome to the skookums-and-dragons wiki!
 
 This is the home for _Tabletop Thursday_ games.
 
-Join our discord: discord.gg/K5m2gyK
+Join our discord: <https://discord.gg/K5m2gyK>
 
 ## Schedule
 
