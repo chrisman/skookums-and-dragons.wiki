@@ -1,4 +1,4 @@
-# ![nightstone](images/skook20.png) Welcome to the skookums-and-dragons wiki!
+# <img src="images/skook20.png" width="30px"> Welcome to the skookums-and-dragons wiki!
 
 This is the home for _Tabletop Thursday_ games.
 
