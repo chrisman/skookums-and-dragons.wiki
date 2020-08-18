@@ -4,9 +4,14 @@ A one-shot module for 5e taking place in the Blue Harbor setting.
 
 ## Actual Play
 
+- 2020-08-13
+  - Players: eric, alex, linda
+  - Characters: Bull, Milkboy, Cooper
+  - Levels: 6
 - 2020-07-27
-- Players: alex, brett, zigs
-- Characters: Chad Axelrod (grappler human Paladin), Don Nottin (human noble rogue), John John (human folk hero fighter)
+  - Players: alex, brett, zigs
+  - Characters: Chad Axelrod (grappler human Paladin), Don Nottin (human noble rogue), John John (human folk hero fighter)
+  - Levels: 1
 
 ## Pitch
 
@@ -193,6 +198,8 @@ Based on the [5 Room Dungeon](https://nerdsonearth.com/2017/12/5-room-dungeon/)
 
 ## Encounter Balancing
 
+### Level 1
+
 Despite all the math, I *do not* know how to balance encounters.
 
 **Note**: they killed the shit out of my shaman *twice*
@@ -224,5 +231,11 @@ Encounters
 
 - Encounter No. 4 (Cultist) = 2 cultists and "half" of the crocodile. The croc slips off part way through
 - Encounter No. 5 is the last "half" of the shaman
+
+### Level 6
+
+As above, but don't hold anything back.
+
+Use *Giant Mimic* instead of mimic.
 
 </details>

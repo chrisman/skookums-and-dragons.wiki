@@ -10,7 +10,7 @@ You can walk 24 miles a day (3 mph * 8 hours of walking) = 3 hexes per day.
 
 A "watch" is the basic unit of travel: a travel day is broken up into two 4hr watches. Each watch requires its own rolls for encounters, [weather](https://github.com/chrisman/skookums-and-dragons/wiki/House-rules#weather), navigation, etc.
 
-For each day of travel, roll 3d20: once for the morning and afternoon watches, and once for night. An 18 or higher is an encounter, which means A) rolling on a random encounter table, or B) running a  prepared encounter.
+For each day of travel, roll 3d20: once for the morning and afternoon watches, and once for night. An 18 or higher is an encounter, which means A) rolling on a random encounter table, or B) running a prepared encounter.
 
 ## Hustling
 

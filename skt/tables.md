@@ -1,6 +1,7 @@
 ## Instructions
 
 1. roll 1d8+1d12 on the table. The table will show the probabilities of each number, so weight your options the way you want to.
+
 2. tracks (optional): roll an additional dice of your choice to determine a ~50% chance of the encounter being tracks to avoid direct conflict all the time.
 
 ## Tables
@@ -16,7 +17,7 @@ Try to mix up the encounters and include monsters/creatures, npcs, traps/puzzles
 04|3.13| temple
 05|4.17| zentarim caravan
 06|5.21| satyr revelry
-07|6.25| flail snail (monster)
+07|6.25| xorn
 08|7.29| adventurers (npc)
 09|8.33| ruins or cairn (location)
 10|8.33| zombies (monster)
@@ -24,7 +25,7 @@ Try to mix up the encounters and include monsters/creatures, npcs, traps/puzzles
 12|8.33| bullywugs (monster) 
 13|8.33| potion seller (npc)
 14|7.29| bards (npc)
-15|6.25| scarecrows
+15|6.25| gargoyles (monster)
 16|5.21| shambling mound
 17|4.17| lizardmen
 18|3.13| gnolls
@@ -35,14 +36,38 @@ Try to mix up the encounters and include monsters/creatures, npcs, traps/puzzles
 
 encounter ideas for putting into tables
 
+- scarecrows
+- mephits
+- bandits
 - goblin ambush
 - kobolds!
-- xorn
 - chesterfield (mimic sidequest)
 - pack of direwolves
+- watchful knight: a helmed horror who follows a player for 1d3 days
 - orcs
 - sticks: https://www.reddit.com/r/DnDBehindTheScreen/comments/9x8lfc/grobnaks_store_of_sticks/
+
+done:
+
 - displacer beasts
+- flail snail (monster)
+
+
+## Mien
+
+Mien
+: Attitude, personality, appearance, aspect
+
+Roll 1d6 on this table. Consider making a small mien table for each possible encounter.
+
+In a pinch roll 1d2 to determine weal or woe.
+
+1. Playful
+2. Confused
+3. Hungry
+4. Tired
+5. Evasive
+6. Aggressive
 
 ## Wants and Complications
 
