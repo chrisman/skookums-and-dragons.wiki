@@ -1,3 +1,8 @@
+## Milestones
+
+<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/nightstone.svg" width="100" title="Heroes of Nightstone!">
+<img src="https://raw.githubusercontent.com/wiki/chrisman/skookums-and-dragons/skt/badges/goldenfields.svg" width="100" title="Defenders of Goldenfields!">
+
 ## Bigly Elgath
 Goliath Drunken Master Monk w/ Mobile Feat - [ddb](https://www.dndbeyond.com/characters/25388739)
 
