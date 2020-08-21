@@ -38,15 +38,29 @@
 - ✅ July 9: SKT Session 11
 - ✅ July 16: SKT Session 12
 - ✅ July 23: SKT Session 13
-- 📅 July 27: One Shot: Harbor Games
+- ✅ July 27: One Shot: Harbor Games
 - 👀 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
-- 📅 July 30: SKT Session 14
+- ✅ July 30: SKT Session 14
 
 ## August 2020
-- 📅 August 6: SKT Session 15
-- 📅 August 13: SKT Session 16
-- 📅 August 20: SKT Session 17
-- 📅 August 27: SKT Session 18
+- ✅ August 6: SKT Session 15
+- 🚫 August 13: SKT Session 16 (not enough players)
+- ✅ Augest 13: One Shot: Zimbabwe Plays the Harbor Games
+- ✅ August 20: SKT Session 16
+- 📅 August 27: SKT Session Zero! Character/team Workshop
+
+## September 2020
+- 📅 September 3: SKT Session 17
+- 📅 September 10: SKT Session 18
+- 📅 September 17: SKT Session 19
+- 📅 September 24: SKT Session 20
+
+## October 2020
+- 📅 October 1: SKT Session 21 
+- 📅 October 8: SKT Session 22 
+- 📅 October 15: SKT Session 23
+- 📅 October 22: SKT Session 24
+- 👀 October 29: SPOOOOOOKY D&D 👻🧟‍♀️🧛‍♀️💀
 
 ## December
 - 👀 Holiday One-shot
