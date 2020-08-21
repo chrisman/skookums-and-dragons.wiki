@@ -15,6 +15,7 @@
 13. [Attack on Goldenfields! Part Deaux (The Goldenfields Saga)](#00013-attack-on-goldenfields-part-deaux-the-goldenfields-saga)
 14. [Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)](#00014-attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
 15. [Attack on Goldenfields! Siege (The Goldenfields Saga)](#00015-attack-on-goldenfields-siege-the-goldenfields-saga)
+16. [Tower of Zephyros (The Savage Frontier)](#00016-tower-of-zephyros-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -514,3 +515,57 @@ The gang heads back once more to Northfurrow's End. On the way, Strongblade is g
 In the end, Coruthu distributes his bag of holding full of water between several ponds in the area. Milkboy ponders this new responsibility and choice. Chef ponders the implications of a new relationship. And Cooper joins Bull in his meditations and asks him how he can be a better person, further suggesting a change of character.
 
 Achievement get: Level Six! 🎉🎉🎉
+
+## 00016 Tower of Zephyros (The Savage Frontier)
+
+**tldr**: The gang hitches a ride in a flying castle to Bargewright Inn
+
+- date: 2020-08-20
+- present: eric, chris, linda, elizabeth, alex
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 👨‍🍳 Chef, 🏹 Milkboy
+
+> Some Orville Pecks on Turkeys are here to talk the German man in the sky
+
+Our heroes spend a week in Goldenfields.
+
+Milkboy and Coruthu spend their time training and inspiring the town guard, showing them how to improve the defenses. Their morale improves and they start taking initiative, and Strog Thunderblade's political influence diminishes.
+
+Cooper shops around at Costco a little bit, and takes a failed water breathing potion from Naxene, which turns out to be an effective Potion of Fish Unconsciousness.
+
+The team, through their heroics, has started to attract the attention of some powerful organizations:
+
+- Cooper is contacted by the Harpers and is told to investigate Bargewright Inn. There is something nefarious going on beyond the typical Zhentarim plots.
+
+- Chef is tapped to join the Golden Chefs Brigade via Gum Gum acting as a proxy.
+
+- Coruthu accepts an offer to join the Order of the Gauntlet in their mission to protect the weak and the innocent.
+
+- Milkboy chooses to align with the Planar Circle, part of the Enclave responsible for protecting the world from extraplanar incursions.
+
+As the calendar turns and the month of The Rotting begins, the team and Shalvus pack up and start trekking up the Dessarin River toward Bargewright Inn.
+
+Barely a day's march from Goldenfields an enormous dark cloud, initially spotted on the horizon behind them, overtakes them and descends from the sky, ultimately touching down ahead of them. The cloud falls away into a thick fog, revealing an enormous tower.
+
+Zephyros the cloud mage emerges from the tower and greets them enthusiastically, exclaims that their meeting had been foretold, and welcomes them all into his tower for, "we have much to discuss!"
+
+The heroes hitch a ride in a flying castle, and over the next day they talk at length with Zephyros, a cloud giant whose brain is addled from constant attempts to contact the entities of the outer planes. He tells them much about giantkind, about the shattering of the Ordning. He tells them that Countess Sansuri is collecting magical artifacts from the Dragon/Giant War thousands of years ago. Perhaps this is what became of the Night Stone.
+
+He tells them the outer planes have told him that they will be the ones to restore the Ordning, and that his role is to intervene only enough to offer to take them somewhere, and to answer their questions as best he can. The rest is up to them.
+
+He tells Bull that the Frosthoof rune on his totem is an ancient giant rune named *haugise* which means Hillfrost. And that Thrym has been missing for many years.
+
+Later, some cultists show up wearing the garb of the Lurker in the Deep. Coruthu hides behind a statue, and the cultists, one wearing a satchel with an upturned smile stitched on it, and the other wearing a 10 gallon tank of water strapped to his back, approach Zephyros (mind still reeling from a recent contact with the outer planes) and they offer a good faith boon to him and ask him to join their cause.
+
+Zephyros accepts the boon, a bag of pixie dust, and retreats to his room to consider the offer. Milkboy uses his blink arrow to portal up there to counsel him, and advises him not to accept. Zephyros consults the outer planes again and decides that the cult's motives do not align with his own, and declines the offer. The cultists leave. Zephyros feels guilty for keeping the pixie dust after refusing their offer, and gives it to the party.
+
+Then a regal stone giantess, an emissary from Maelstrom, portals into the tower. She is wearing the bottom jaw bone of an ancient blue dragon as a headpiece, and a fine crack across her face, under her eyes and across the bridge of her nose. She tells Zephyros that King Hekaton has gone missing while looking for Queen Neri. Message delivered, she blows a mighty conch shell and disappears again.
+
+Zephyros is distraught at this news and believes that with the shattering of the Ordning there is no order in heaven, and now with the King and Queen of the storm giants missing, there is no order on earth, and there is no telling the effect this will have on the giants.
+
+The tower arrives at Bargewright Inn. Zephyros gives Cooper a swirling smoky potion in case they ever need him again, and cautions him that he must never unstopper the potion, that the bottle must only ever be smashed without being unstoppered.
+
+Shalvus leads the team to Bargewright Inn, a walled town that has an economic stranglehold on the impoverished Womford. The wildlife nearby takes on a sinister and corrupted affect.
+
+Inside Bargewright Inn, they are warned by the locals of the Womford Bat which preys on travelers and strangers and, in their absence, easy targets among the residents of Womford.
+
+They buy a room and stay the night.
