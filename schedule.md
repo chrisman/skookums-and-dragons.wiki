@@ -47,19 +47,19 @@
 - 🚫 August 13: SKT Session 16 (not enough players)
 - ✅ Augest 13: One Shot: Zimbabwe Plays the Harbor Games
 - ✅ August 20: SKT Session 16
-- 📅 August 27: SKT Session Zero! Character/team Workshop
+- 🚫 August 27: SKT Session Zero! Character/team Workshop
 
 ## September 2020
-- 📅 September 3: SKT Session 17
-- 📅 September 10: SKT Session 18
-- 📅 September 17: SKT Session 19
-- 📅 September 24: SKT Session 20
+- 🚫 September 3: SKT Session Zero! Character/team Workshop
+- 📅 September 10: SKT Session Zero! Character/team Workshop
+- 📅 September 17
+- 📅 September 24
 
 ## October 2020
-- 📅 October 1: SKT Session 21 
-- 📅 October 8: SKT Session 22 
-- 📅 October 15: SKT Session 23
-- 📅 October 22: SKT Session 24
+- 📅 October 1
+- 📅 October 8
+- 📅 October 15
+- 📅 October 22
 - 👀 October 29: SPOOOOOOKY D&D 👻🧟‍♀️🧛‍♀️💀
 
 ## December
