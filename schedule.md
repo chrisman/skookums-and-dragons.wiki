@@ -51,8 +51,8 @@
 
 ## September 2020
 - 🚫 September 3: SKT Session Zero! Character/team Workshop
-- 📅 September 10: SKT Session Zero! Character/team Workshop
-- 📅 September 17
+- ✅ September 10: SKT Session Zero! Character/team Workshop
+- 📅 September 17: Session 17
 - 📅 September 24
 
 ## October 2020
