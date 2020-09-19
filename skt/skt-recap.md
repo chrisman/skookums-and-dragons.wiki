@@ -16,6 +16,7 @@
 14. [Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)](#00014-attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
 15. [Attack on Goldenfields! Siege (The Goldenfields Saga)](#00015-attack-on-goldenfields-siege-the-goldenfields-saga)
 16. [Tower of Zephyros (The Savage Frontier)](#00016-tower-of-zephyros-the-savage-frontier)
+17. [Womford Bat I (The Savage Frontier)](#00017-womford-bat-i-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -569,3 +570,64 @@ Shalvus leads the team to Bargewright Inn, a walled town that has an economic st
 Inside Bargewright Inn, they are warned by the locals of the Womford Bat which preys on travelers and strangers and, in their absence, easy targets among the residents of Womford.
 
 They buy a room and stay the night.
+
+## 00017 Womford Bat I (The Savage Frontier)
+
+**tldr**: The gang searches for the Womford Bat
+
+- date: 2020-09-17
+- present: eric, chris, linda,, alex
+- party: 🐮 Bull, 🧜‍♂️ Coruthu, ☕️ Cooper, 🏹 Milkboy
+
+**Warning**: Time travel shenanigans ensue
+
+The <abbr title="Little Giants">*suli lili*</abbr> wake up in an alley next to the dead body of Gus Chiggins, the crazy old coot from the bar. They have no memory of what happened, how they got there, or how much time has passed.
+
+Cooper thoroughly inspects everybody and finds the following:
+
+1. Bull is in a weakened state and upon inspection has some small puncture marks on his neck. The same kind that riddle Gus's corpse.
+
+2. Milk Boy has a strange mole he should get checked out, and due to his flatulence should maybe lay off the dairy.
+
+3. Coruthu's skin looks a little dry and flaky. He should probably hydrate more and see a dermatologist if it doesn't improve.
+
+Bull searches his memories and reels from the psychic damage.
+
+### Bull's Flashback
+
+Bull feels like there is a clear threat presented by the Womford Bat and that they should go looking for it. He leads the gang out of the common bedroom and back down to the bar.
+
+Cooper grabs Gus from the bar. He is initially reluctant, but then agrees to join their group.
+
+He repeats what he knows about the bat: it usually preys on visitors, travelers, and strangers. And when there are none of those, it preys on the poor and destitute of Womford. It only strikes at night. And two or three nights after the victim goes missing, the body always appears in some alley in Womford.
+
+He tells them that the attacks started around the time Nalaskur showed up with Arik and Margot and the rest of his zhenetarim gang.
+
+The gang decides to sneak back upstairs and figure out which room belongs to Arik and Margot. Bull recognizes that he is not built for sneaking, and stands post at the top of the stairs with Gus, who is covered in pots and pans and tin cups, also not built for sneaking.
+
+Milkboy sneaks around and finds a room with two pair of boots outside: a worn pair of shepherds boots obviously belonging to Shalvus, and another fancy, unscuffed, high heeled pair of boots beside it.
+
+Coruthu finds a door with some covered dishes outside it.
+
+And Cooper finds a door behind which he hears Margot and Arik.
+
+They use the bullywug bloodstones (a.k.a rocky talkies) to communicate with each other and Cooper, Milkboy, and Coruthu place a twig in the doorframe, so that if they come back and find it has fallen, the will know the door had been opened.
+
+> **DM's note**: Alex and Linda kicked off a *fantastic* group use of props when they both, independently of each other, grabbed a geode off their desk to speak into.
+
+Satisfied, the leave and let Gus lead them around Womford as they look for the Bat.
+
+### Back in the present
+
+Bull has scooped up Gus's body and the Little Giants are preparing to leave the alley when Cooper's memories come flooding back and he too reels from the psychic damage.
+
+### Cooper's Flashback
+
+Some time after returning from Womford, Cooper goes to check on Margot's door and finds that the door has been opened and the room is empty.
+
+He searches around the room and doesn't find anything. In desperation and frustration, he completely tosses the room, eventually finding a false ceiling in the armoire.
+
+He gathers up the rest of the team and they stealthily climb up into what turns out to be a small crawlspace of an attack. There are piles of wooden palettes and boxes, and support pillars cast looming shadows in the dim light.
+
+They fan out and start exploring the darkness. Cooper turns one corner and sees what appears to be two coffins in the distance. As he comes closer, the shadows start to move and writhe. A huge roiling swarm of rats comes teeming toward him!
+
