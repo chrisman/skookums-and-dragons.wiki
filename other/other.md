@@ -23,3 +23,4 @@ Just let us know in #tabletop so we can get a headcount and plan accordingly.
 5. [[Lighthouse Frighthouse]]
 6. [[Harbor Games]]
 7. [[Winter Splendor]]
+8. [[ratcatchers]]
