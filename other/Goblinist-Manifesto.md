@@ -1,5 +1,7 @@
 An all female, all goblinoid, anarchist jazz/funk/soul band.
 
+House band at [[Enriques]].
+
 Members:
 
 - 🎸 "Janice" Joblin the Goobleen: Goblin. Small and green. Band leader. Just here for the music. Guitar/lute, keys, etc.
