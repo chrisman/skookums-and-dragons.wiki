@@ -14,6 +14,7 @@
 - [[Finethir Shinebright|Baaaad News]], powerful transmuter and also a sheep
 - the [[Goblinist Manifesto]] 🎸🎹🎻🥁
 - Isobel "Bella" Teach, rumored leader of The Mischief
+- Silas, a mysterious lodger
 
 ## Games
 
