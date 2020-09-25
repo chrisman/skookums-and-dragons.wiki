@@ -20,7 +20,8 @@
 
 The following games have taken place in Blue Harbor:
 
-1. Sheep Chase (non-canon?)
-2. Lighthouse Frighthouse
-3. Winter's Splendor (non-canon?)
-4. Harbor Games
+1. [[Sheep Chase|Baaaad-News]] (non-canon?)
+2. [[Lighthouse Frighthouse]]
+3. [[Winter's Splendor|Winter-Splendor]] (non-canon?)
+4. [[Harbor Games]]
+5. [[Ratcatchers]]
