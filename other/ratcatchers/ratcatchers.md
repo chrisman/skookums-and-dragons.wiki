@@ -15,11 +15,13 @@ As a collective, your party has just now been created by BHAG in order to close 
         - Alex: Zip Zapzoop, tabaxi wild sorcerer
         - Zigs: Ziegs, ranger
         - Hood: Ernan Cobblelob, artificer conspiracy nut
-    - Summary: the gang traces the "alien rat" problem back to Silas, a mysterious lodger, and then creates a secret black market organ / information trade of their own.
+    - Summary(spoilers): the gang traces the "alien rat" problem back to a mysterious lodger, and then creates a secret black market organ / information trade of their own.
 
 <details>
 
 <summary>DM Notes (Spoilers!)</summary>
+
+Hey, DM, running this game? Download the assets you need [[here|assets.zip]]
 
 ## Intro
 
@@ -87,7 +89,9 @@ Puzzle: In the kitchen there is a hatch leading down to the cellar. The hatch ca
 
 ## Silas Flat
 
-Silas lives in a granny flat behind Marne's cottage. They look around but don't find anything. Except for the skull of a rook on his writing desk.
+Silas lives in a granny flat behind Marne's cottage. The chief thing to find here is the skull of a rook on his writing desk.
+
+His writing desk is also covered in research. Scrolls, notes, books on the physiology and anatomy of various creatures, humanoid and and otherwise.
 
 ## Cellar
 
