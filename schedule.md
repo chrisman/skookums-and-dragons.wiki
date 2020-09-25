@@ -52,8 +52,8 @@
 ## September 2020
 - 🚫 September 3: SKT Session Zero! Character/team Workshop
 - ✅ September 10: SKT Session Zero! Character/team Workshop
-- 📅 September 17: Session 17
-- 📅 September 24
+- ✅ September 17: Session 17
+- ✅ September 24: One Shot: [[Ratcatchers]]
 
 ## October 2020
 - 📅 October 1
