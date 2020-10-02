@@ -1,5 +1,7 @@
 ## Contents
 
+Part I: The Nightstone Saga
+
 1. [Welcome to Nightstone (The Nightstone Saga)](#00001-welcome-to-nightstone-the-nightstone-saga)
 2. [Friendquest (The Nightstone Saga)](#00002-friendquest-the-nightstone-saga)
 3. [Ear Takers (The Nightstone Saga)](#00003-ear-takers-the-nightstone-saga)
@@ -7,6 +9,9 @@
 5. [Fishy Cult (The Nightstone Saga)](#00005-fishy-cult-the-nightstone-saga)
 6. [The Rescue (The Nightstone Saga)](#00006-the-rescue-the-nightstone-saga)
 7. [Mushroom Foraging ](#00007-mushroom-foraging)
+
+Part II: The Goldenfields Saga
+
 8. [On The Road (The Goldenfields Saga)](#00008-on-the-road-the-goldenfields-saga)
 9. [Snail Fail (The Goldenfields Saga)](#00009-snail-fail-the-goldenfields-saga)
 10. [Oscar del Pinto's Lonesome Bow Boys (The Goldenfields Saga)](#00010-oscar-del-pintos-lonesome-bow-boys-the-goldenfields-saga)
@@ -15,8 +20,12 @@
 13. [Attack on Goldenfields! Part Deaux (The Goldenfields Saga)](#00013-attack-on-goldenfields-part-deaux-the-goldenfields-saga)
 14. [Attack on Goldenfields! Here Be Giants (The Goldenfields Saga)](#00014-attack-on-goldenfields-here-be-giants-the-goldenfields-saga)
 15. [Attack on Goldenfields! Siege (The Goldenfields Saga)](#00015-attack-on-goldenfields-siege-the-goldenfields-saga)
+
+Part III: The Savage Frontier
+
 16. [Tower of Zephyros (The Savage Frontier)](#00016-tower-of-zephyros-the-savage-frontier)
 17. [Womford Bat I (The Savage Frontier)](#00017-womford-bat-i-the-savage-frontier)
+18. [Womford Bat II (The Savage Frontier)](#00018-womford-bat-ii-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -631,3 +640,80 @@ He gathers up the rest of the team and they stealthily climb up into what turns 
 
 They fan out and start exploring the darkness. Cooper turns one corner and sees what appears to be two coffins in the distance. As he comes closer, the shadows start to move and writhe. A huge roiling swarm of rats comes teeming toward him!
 
+## 00018 Womford Bat II (The Savage Frontier)
+
+**tldr**: The gang misty steps away from some vampires
+
+- date: 2020-10-01
+- present: chris, linda, alex, zigs
+- party: 🧜‍♂️ Coruthu, ☕️ Cooper, 🏹 Milkboy, Klak
+
+### The Present
+
+Back in the alley, the Little Giants are preparing to move Gus's body when Klak Crakbak comes rushing into the alley, calling them by name, alerting them that they need to get the move on now before something happens. Nobody recognizes him, but he convinces them that they know each other and have fought alongside each other during their memory lapse.
+
+He conjures a floating disk to help them move Gus's body. They drape a cloth over him and they carry him over to the Womford cemetary where they give him a quick burial. Cooper says a few words. "Sorry you died, Gus!"
+
+Klak explains to them that their paths crossed when his investigation of the Stillmarsh family intersected with their pursuit of the Womford Bat. (Or as Cooper has taken to calling it, The Wombat.)
+
+After hearing the name Stillmarsh, Coruthu reels as he remembers.
+
+### Coruthu's Flashback, Brought To You By Misty Step
+
+Back in the attic, the rats swarm over Cooper, scratching and biting. Cooper hurls the awkward teenaged wheel of cheese at the rats, distracting a number of them.
+
+Coruthu summons a gust of wind and some writing tentacles to blow the rats (and the cheese) off Cooper into the corner. Cooper runs around them over to the coffins, and kicks them open. They are empty except that the bottoms are covered with piles of earth.
+
+Meanwhile, Klak's pursuit of Margot Stillmarsh has lead him through the Bargewright Inn, and he's following the Little Giants' trail through the second floor. He finally catches up to them in the attic and meets them for the first time. He quickly assesses the situation and distractedly helps blast some rats as he looks around for Margot.
+
+Unseen by anybody, Margot sneaks around a corner and grabs Gus and drags him away. Milkboy sees Arik clinging to the ceiling like a spider right before he drops to the groud, grabs Milkboy by the throat, bites him, and drags him off as well.
+
+Cooper is still messing with the coffins and Coruthu is concentrating on wind gusts and tentacles, so neither of them see any of this.
+
+Klak backs up around the corner and sees Arik and Margot with arms full of Gus and Milkboy. Seeing Gus as the more vulnerable, he calls out to Milkboy, You got this! And he blasts Margot. Milkboy casts Misty Step and appears in the other side of the room as Arik suddenly grasps air.
+
+```
+Misty Steps: 1
+```
+
+Margot angrily drops Gus, who slides to the ground, dazed, and the runs forward and grabs Klak and bites into him. They struggle for a bit until Klak also misty steps out her grasp and appears somewhere else in the room.
+
+```
+Misty Steps: 2
+```
+
+Coruthu has noticed what is going on now and sends his tentacular specatular and some eldritch blasts after Margot. He's also noticed by now that the new guy is also hurling eldritch blasts, so he's like, Sup, Brolock?
+
+Margot now grapples and bites on Coruthu and manages to hold on to him for a bit, draining some extra life from him.
+
+Cooper realizes what's up now having just returned from messing around with the coffins, and fires a flaming arrow right over Coruthu's shoulder into Margot. She does not like this.
+
+Coruthu in desperation draws on the boon of his patron, summons some extra strength, and misty steps away from Margot.
+
+```
+Misty Steps: 3
+```
+
+Arik manages to get a hold of Klak again, bites him and starts to drag him behind a crate, but--you guessed it!--boom, misty step.
+
+```
+Misty Steps: 4
+```
+
+Arik and Margot both *hate* Misty Step at this point.
+
+Arik slips around a corner behind a pile of crates and disappears. Klak blasts Margot one final time and the last known member of the House of Stillmarsh goes down. 
+
+In the aftermath, Margot and Gus lie dead. Klak searches Margot and finds a heavy wrought iron key with intricate scrolling.
+
+Klak and the Little Giants actually meet for the first time, now that they're not fighting off swarms of rats and bitey vampires. He tells them he's investigating the Stillmarsh family and initially assumes they're pest exterminators of some sort. They agree to team up and apply their collective resouces to their mutual interests: find the Wombat and find out what the Stillmarshes were up to.
+
+Weakened and depleted, as the sun comes up the gang retreats to their room and spends most of the day resting.
+
+### Back In The Present
+
+Coruthu's flashback ends.
+
+Back in the Womford cemetary, Cooper questions Klak's ability to speak directly into their minds (which he has been frequently this whole time). "He matter-of-factly explains, Oh, I'm a warlock. That ability if a gift from the Old One. He's helping me make friends. Would you like to meet him?"
+
+Klak notices that the design and the scrolling of the key that he found on Margot matches that of the gates around the cemetary.
