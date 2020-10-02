@@ -648,6 +648,10 @@ They fan out and start exploring the darkness. Cooper turns one corner and sees 
 - present: chris, linda, alex, zigs
 - party: 🧜‍♂️ Coruthu, ☕️ Cooper, 🏹 Milkboy, Klak
 
+> **Note**: This is the first appearance of Klak Crakbak!
+
+> **Note**: Klak's first two rolls, an attack roll and a perception check, were nat 20s! 🎲🎲
+
 ### The Present
 
 Back in the alley, the Little Giants are preparing to move Gus's body when Klak Crakbak comes rushing into the alley, calling them by name, alerting them that they need to get the move on now before something happens. Nobody recognizes him, but he convinces them that they know each other and have fought alongside each other during their memory lapse.
