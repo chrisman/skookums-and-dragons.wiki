@@ -26,6 +26,7 @@ Part III: The Savage Frontier
 16. [Tower of Zephyros (The Savage Frontier)](#00016-tower-of-zephyros-the-savage-frontier)
 17. [Womford Bat I (The Savage Frontier)](#00017-womford-bat-i-the-savage-frontier)
 18. [Womford Bat II (The Savage Frontier)](#00018-womford-bat-ii-the-savage-frontier)
+19. [Womford Bat III (The Savage Frontier)](#00019-womford-bat-iii-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -191,7 +192,7 @@ Out gunned and outclassed, the priestess summons forth a writing mass of tentacl
 
 This one got away. But the heroes saved Teela from becoming a human sacrifice, and they freed all the villagers who were lucky enough to survive the combined efforts of the giants, the goblins, and the cultists.
 
-Back in the village, the Zhenterim make good on their promise to help rebuild. They supply food, aide, and medicine to the Nightstonians, who start the long, slow process of putting their town and their lives back together.
+Back in the village, the Zhentarim make good on their promise to help rebuild. They supply food, aide, and medicine to the Nightstonians, who start the long, slow process of putting their town and their lives back together.
 
 Most of the town is living and operating out of the Nightstone Inn at this point. The rooms inside are reserved for Morak and our heroes, now hailed as Heroes of the Town, and a few select others. Many tents and temporary structures surround the inn and fill the town square.
 
@@ -721,3 +722,67 @@ Coruthu's flashback ends.
 Back in the Womford cemetary, Cooper questions Klak's ability to speak directly into their minds (which he has done frequently this whole time). He matter-of-factly explains, "Oh, I'm a warlock. That ability is a gift from the Old One. He's helping me make friends. Would you like to meet him?"
 
 Klak notices that the design and the scrolling of the key that he found on Margot matches that of the gates around the cemetary.
+
+## 00019 Womford Bat III (The Savage Frontier)
+
+**tldr**: The gang investigates the Stillmarsh family crypt and finds wolves, ghosts, riddles, and vampires!
+
+- date: 2020-10-08
+- present: chris, linda, alex, zigs, trips
+- party: 🧜‍♂️ Coruthu, ☕️ Cooper, 🏹 Milkboy, 🔮 Klak, 🧘‍♂️ Bigly
+
+Bigly decides that Klak is straight up a magician (unlike Bull, who channels his god; and unlike Chef, who is just *really* good at cooking; and unlike Coruthu, who is a fishman?) and this freaks Bigly out. "NO. No, magic bad. You stop magic."
+
+The gang all heads deeper into the graveyard past the plain headstones and into the center where the mausoleums, crypts, and other above ground tombs are. The wealthy part of the graveyard.
+
+They soon find their way to the Stillmarsh family crypt, which is being guarded by some Zhentarim thugs.
+
+Klak does his best impression of Nalaskur, leader of the local Zhentarim, and speaks directly into their brains, ordering them to go guard some other building to the south. Bewildered, but accommodating, the guards leave.
+
+Just as they do, Bigly notices a rustling in the bushes as a hungry pack of wolves leaps out! Milkboy lays down some spikey plant growth around them as Cooper lassos one and feeds it a ration to appease it. Bigly throws a dart at one of the wolves, but his fingers are dusty from eating crackers, and he misses. He wipes his hands on Cutie and tries again, this time spearing a wolf with his dart. Klak does some blasty blasts, and the remaining wolves perish in the spikes. But just then another three wolves creep around the back of the mausoleum and circle around behind Milkboy and Klak. Milkboy skewers them to pieces with his arrows.
+
+Approaching the crypt door, Klak considers the heavy chain and padlock holding it shut. The design matches his key perfectly. He conjures a mage hand (Bigly: "NO, BAD!") and unlocks the door from a distance. He hands the heavy iron chain to Cooper and they all head inside.
+
+Inside is a stone sarcophagus surrounded by heaps of gold, wooden chests, and urns of precious oil. All of which the gang starts pillaging and pilfering.
+
+Cooper finds a sweet punk rock black denim vest with large pockets safety pinned on the front, and pins and badges stuck on the back. And also a stick roughly the size of half a broom stick.
+
+Bigly takes the vest and fastens it around Cutie, who looks cool as hell wearing it. When Bigly places a handful of gold inside one of Cutie's pockets, he is instantly transported inside of a small wardrobe. There are some plain clothes inside, and when he opens one of the slatted wooden doors, he is instantly standing next to Cutie again. He does this a couple more times, and eventually comes back with the contents of the wardrobe, "FREE CLOTHES!", keeping a comfy looking pair of pants for himself. Because he apparently has not been wearing pants beneath his robes this whole time.
+
+Klak decides he wants to see what's in the sarcophagus, and convinces everybody to help him open it up. When they start to, the lights flicker, and a faint ghostly wail can be heard on a sudden chill breeze that seems to come from nowhere. Bigly nopes out at that. But Klak and Cooper continue to open the coffin, releasing the ghost of a woman with a slit across her throat so deep that she is nearly decapitated.
+
+As the ghost reaches out to Cooper, Klak calls out to the spectre's mind and implores it to stop. She turns to him, but resists his pleas until Klak magically mends the rend in the corpse's throat, thus also healing the slash in the ghost's form.
+
+She considers this a kindness and warns them that the last remaining Stillmarsh lurks below, and that although she has laid here dead for hundreds of years, he is not her descendant, but her forebear. Satisfied and finally at rest, the ghost fades away.
+
+Klak wrests a gold locket from the folded hands of the corpse. Inside is an old picture of a man bouncing a baby girl on his knee, and an inscription, "Annabelle".
+
+Cooper finds a scroll, written in Elvish.
+
+Bigly excitedly announces that he can read Elvish, and snatches up the scroll, which reads:
+
+> Use your head to paint me red  
+> Inside of thee resides your key  
+> What you spurn shall be returned
+
+He struggles to translate this back to Common, but everybody is very supportive, and then Cooper and Klak, the half-elves, just read the scroll themselves once he's done with it. Good job, Bigly.
+
+The scroll directs them to the back of the room where a trapdoor is magically sealed shut and resists all attempts to open it.
+
+Klak goes outside to collect some wolf blood and gives it to Cooper, who clenches a brush between his teeth and literally uses his head to paint the trapdoor red with the blood. The latch springs open and then suddenly the meaning of *What you spurn shall be returned* is clear as a zombie wolf leaps out and attacks them!
+
+They make short order of the wolf, but Bigly is thoroughly spooked at this point and leaves to go hang out in Cutie's wardrobe by himself.
+
+Klak pockets the lock and latch, which seem to be made of pure silver.
+
+Everybody heads down below into the catacombs.
+
+They are down there but for a couple minutes when they hear footsteps above, and soon Gus Chiggins lowers himself down through the trapdoor and joins them! "Dagnabbit, you young whippersnappers, you forgot your old pal, Gus!"
+
+Milkboy notices that fresh earth still clings to Gus's clothes. Then his eyes flash red, his fangs extend, and risen vampire Gus lunges for Milkboy, "I'm gonna eat ya all up and drink all yer dang blood!"
+
+Milkboy dodges, and wrestles Gus like a fish, and flings him off the stairs landing. Gus falls below, prone, and lies on his belly. Cooper darts in for a stab, allowing Gus to get close enough to grapple him and bite him and start to drag him away. Klak gives him some solid blasts. Cooper manages to counter-grapple Gus and drag him back up onto a raised altar, and then eventually sets Gus on fire, because that's what Cooper does. Klak then dramatically uses thaumatergy to cause the flames to rise and burn bright purple, while Milkboy finally finishes him off with a couple well aimed arrows.
+
+The gang gathers around the burned, skewered corpse of their one time friend. They ask Cooper to say a few words. Again. But Cooper refuses on the grounds that you can't eulogize the same person more than once. That's some kind of double jeopardy.
+
+So they decide to continue exploring the catacombs. Cooper notices some footprints in the dust leading off to the west, which leads them into some earthen tunnels. Each path they take seems to lead to a different room full of coffins. They decide to more closely investigate the room to the south. As the enter, Arik Stillmarsh emerges from the shadows and greets them warmly, "Welcome! Come, we have much to discuss!"
