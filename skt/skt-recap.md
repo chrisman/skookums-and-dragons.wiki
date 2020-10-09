@@ -728,8 +728,8 @@ Klak notices that the design and the scrolling of the key that he found on Margo
 **tldr**: The gang investigates the Stillmarsh family crypt and finds wolves, ghosts, riddles, and vampires!
 
 - date: 2020-10-08
-- present: chris, linda, alex, zigs, trips
-- party: 🧜‍♂️ Coruthu, ☕️ Cooper, 🏹 Milkboy, 🔮 Klak, 🧘‍♂️ Bigly
+- present: linda, alex, zigs, trips
+- party: ☕️ Cooper, 🏹 Milkboy, 🔮 Klak, 🧘‍♂️ Bigly
 
 Bigly decides that Klak is straight up a magician (unlike Bull, who channels his god; and unlike Chef, who is just *really* good at cooking; and unlike Coruthu, who is a fishman?) and this freaks Bigly out. "NO. No, magic bad. You stop magic."
 
