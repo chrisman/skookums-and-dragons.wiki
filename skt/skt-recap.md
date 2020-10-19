@@ -27,6 +27,7 @@ Part III: The Savage Frontier
 17. [Womford Bat I (The Savage Frontier)](#00017-womford-bat-i-the-savage-frontier)
 18. [Womford Bat II (The Savage Frontier)](#00018-womford-bat-ii-the-savage-frontier)
 19. [Womford Bat III (The Savage Frontier)](#00019-womford-bat-iii-the-savage-frontier)
+20. [Womford Bat IV (The Savage Frontier)](#00020-womford-bat-iv-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -786,3 +787,31 @@ Milkboy dodges, and wrestles Gus like a fish, and flings him off the stairs land
 The gang gathers around the burned, skewered corpse of their one time friend. They ask Cooper to say a few words. Again. But Cooper refuses on the grounds that you can't eulogize the same person more than once. That's some kind of double jeopardy.
 
 So they decide to continue exploring the catacombs. Cooper notices some footprints in the dust leading off to the west, which leads them into some earthen tunnels. Each path they take seems to lead to a different room full of coffins. They decide to more closely investigate the room to the south. As the enter, Arik Stillmarsh emerges from the shadows and greets them warmly, "Welcome! Come, we have much to discuss!"
+
+## 00020 Womford Bat IV (The Savage Frontier)
+
+**tldr**: The gang makes a business deal with a vampire. Cooper has a traumatizing out of body experience.
+
+- date: 2020-10-15
+- present: linda, zigs, trips
+- party: ☕️ Cooper, 🧠 Klak, 🧘‍♂️ Bigly
+
+Arik Stillmarsh welcomes the Cooper, Bigly, and Klak into his lair.
+
+He commends them on their strength and skills, and offers a truce. "You don't get to live for millennia as I have without learning to pick your battles!"
+
+He confesses to being the Womford Bat, "Ugh, what a horrid moniker! I would never choose such a distasteful name for myself! But, yes, I am the Womford Bat." It was a temporary arrangement between him and Nalaskur's gang, made when their paths happened to align as each party made their way to Bargewright Inn. He admits that he has grown weary of the Zhentarim though and will soon be rid of them.
+
+When asked, he tells how he used to live in the Far North beyond the Spine of the World, but was recently displaced by a usurper he called the Bone Witch, whose growing domain swallowed his own land. She tolerates no living dead in her lands who don't submit to her. And Arik cannot and will not abide subjugating himself to anyone. So he fled his home for the ancestral Stillmarsh house in Old Ironford.
+
+He in turn interrogated *el gigantes pequeños* about their experience with giants. "Everywhere you go, there seems to be giant activity. Is this coincidence? Do you have a way of anticipating their movements? Should we expect an incursion here in Womford?"
+
+Arik suggested a business arrangement: if they would collect giant blood, a vampire delicacy, for him on their travels, he would be indebted to them, and would make introductions for them in the north. Klak agreed to the arrangement on behalf of the team, in exchange for additional payment of six ice shards of the kind used to supernaturally chill the six blood bladders Arik gave them in a small roll-up bag. (Six bladders for six types of giant! Also in the bag is a thin summoning tube to be broken upon completing their task: a thin, liquid filled tube suspended inside a second liquid tube filled. When the tubes are snapped and the liquids mix, Arik will be alerted.)
+
+They asked if he could give them anything else to help them on their adventures, and he produced a *Cloak of the Bat* for Klak, a *Bag of Holding* for Cooper, and I'm pretty sure he had something for Bigly too but I don't remember what it was.
+
+Cooper starts giddily transferring stuff from his oily bag into this new bag of holding. Bigly jostles him, forcing him to drop and shatter the glass flask that Zephyros gave him.
+
+As the glass scatters across the floor, Cooper's consciousness is ripped from his body and hurtled through the cosmos. He awakes in a vast hall. Statues and pillars line the wall. Sitting on a throne before him is a giant of mythic proportions. Hundreds of feet tall. As he speaks to Cooper, madness creeps in around the edges of his mind and he feels the pressure of a hundred oceans pressing down on him, and simultaneously he feels the void of space pulling at him. Cooper tells the giant that he was looking for Zephyros, and the giant leans forward and plucks Cooper up off the ground, pinching him between thumb and forefinger. "Then I will tell Zephyros you are looking for him. And when you see him, tell him you have seen Annam." And Annam flicks Cooper away, once again rocketing through the cosmos, and ultimately back into his body, which had collapsed to the floor.
+
+The gang awkwardly gathers up their things and heads back to Bargewright Inn. Cooper remains in a near comatose state for the rest of the evening, pondering the infinite and the bubbles in the foam of his beer. Bigly and Cutie spend the evening enjoying the music of Jimbly Chaffindish, the Parrotcockra bard. Klak spends some time burning incense and stuff and summons a great horned owl to be his familiar.
