@@ -808,7 +808,7 @@ He in turn interrogated *el gigantes pequeños* about their experience with gian
 
 Arik suggested a business arrangement: if they would collect giant blood, a vampire delicacy, for him on their travels, he would be indebted to them, and would make introductions for them in the north. Klak agreed to the arrangement on behalf of the team, in exchange for additional payment of six ice shards of the kind used to supernaturally chill the six blood bladders Arik gave them in a small roll-up bag. (Six bladders for six types of giant! Also in the bag is a thin summoning tube to be broken upon completing their task: a thin, liquid filled tube suspended inside a second liquid tube filled. When the tubes are snapped and the liquids mix, Arik will be alerted.)
 
-They asked if he could give them anything else to help them on their adventures, and he produced a *Cloak of the Bat* for Klak, a *Bag of Holding* for Cooper, and I'm pretty sure he had something for Bigly too but I don't remember what it was.
+They asked if he could give them anything else to help them on their adventures, and he produced a *Cloak of the Bat* for Klak, a *Bag of Holding* for Cooper, and some dope ass +1 knuckle dusters for bigly.
 
 Cooper starts giddily transferring stuff from his oily bag into this new bag of holding. Bigly jostles him, forcing him to drop and shatter the glass flask that Zephyros gave him.
 
