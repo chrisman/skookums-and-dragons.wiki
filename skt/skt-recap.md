@@ -822,8 +822,8 @@ The gang awkwardly gathers up their things and heads back to Bargewright Inn. Co
 **tldr**: Goodbye to Milkboy, hello to the Marvelous Dr. Mise, off to Waterdeep!
 
 - date: 2020-10-22
-- present: linda, hood, trips
-- party: ☕️ Cooper, 🧜‍♀️ Coruthu, 🧘‍♂️ Bigly
+- present: linda, hood, trips, alex
+- party: ☕️ Cooper, 🧜‍♀️ Coruthu, 🧘‍♂️ Bigly, 🏹 Milkboy, 👻 Mise
 
 The gang is hanging out in the Bargewright Inn tavern. Cooper is still somewhat traumatized by their mind altering trip through the cosmos, and sitting despondently at the bar. Coruthu and Milkboy attempt to comfort him while Bigly and Cutie head up to bed.
 
