@@ -847,6 +847,6 @@ Cooper eagerly starts going deftly and nimbly through his pockets for reasons I 
 
 The next morning, the lot of them gather around the continental breakfast, the main feature of which, to everybody's disappoint (especially Mise's), seems to be the distinct lack of a waffle station.
 
-Heavy, waffleless negotiations ensue, mostly between the hesitant Bigly ("Bigly father now," gesturing to Cutie, "Must think of family.") and the emboldened Cooper, about where to go and what to do next. To which whimsy shall they tie their fate? By which stars shall they set their course? What is even the deal with Dr. Mise? Is he just part of the team now? Are we just letting anybody join? Is there even an application or approval process?
+Tense, waffleless negotiations ensue, mostly between the hesitant Bigly ("Bigly father now," gesturing to Cutie, "Must think of family.") and the emboldened Cooper, about where to go and what to do next. To which whimsy shall they tie their fate? By which stars shall they set their course? What is even the deal with Dr. Mise? Is he just part of the team now? Are we just letting anybody join? Is there even an application or approval process?
 
 They eventually all agree to head to Waterdeep to cash in on Zi's and Naxene's connections there and get some dragon allies with whom to fight the giants!
