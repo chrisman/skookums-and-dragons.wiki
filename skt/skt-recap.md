@@ -28,6 +28,7 @@ Part III: The Savage Frontier
 18. [Womford Bat II (The Savage Frontier)](#00018-womford-bat-ii-the-savage-frontier)
 19. [Womford Bat III (The Savage Frontier)](#00019-womford-bat-iii-the-savage-frontier)
 20. [Womford Bat IV (The Savage Frontier)](#00020-womford-bat-iv-the-savage-frontier)
+21. [Comings and Goings (The Savage Frontier)](#00021-comings-and-goings-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -815,3 +816,37 @@ Cooper starts giddily transferring stuff from his oily bag into this new bag of 
 As the glass scatters across the floor, Cooper's consciousness is ripped from his body and hurtled through the cosmos. He awakes in a vast hall. Statues and pillars line the wall. Sitting on a throne before him is a giant of mythic proportions. Hundreds of feet tall. As he speaks to Cooper, madness creeps in around the edges of his mind and he feels the pressure of a hundred oceans pressing down on him, and simultaneously he feels the void of space pulling at him. Cooper tells the giant that he was looking for Zephyros, and the giant leans forward and plucks Cooper up off the ground, pinching him between thumb and forefinger. "Then I will tell Zephyros you are looking for him. And when you see him, tell him you have seen Annam." And Annam flicks Cooper away, once again rocketing through the cosmos, and ultimately back into his body, which had collapsed to the floor.
 
 The gang awkwardly gathers up their things and heads back to Bargewright Inn. Cooper remains in a near comatose state for the rest of the evening, pondering the infinite and the bubbles in the foam of his beer. Bigly and Cutie spend the evening enjoying the music of Jimbly Chaffindish, the Parrotkocra bard. Klak spends some time burning incense and stuff and summons a great horned owl to be his familiar.
+
+## 00021 Comings and Goings (The Savage Frontier)
+
+**tldr**: Goodbye to Milkboy, hello to the Marvelous Dr. Mise, off to Waterdeep!
+
+- date: 2020-10-22
+- present: linda, hood, trips
+- party: ☕️ Cooper, 🧜‍♀️ Coruthu, 🧘‍♂️ Bigly
+
+The gang is hanging out in the Bargewright Inn tavern. Cooper is still somewhat traumatized by their mind altering trip through the cosmos, and sitting despondently at the bar. Coruthu and Milkboy attempt to comfort him while Bigly and Cutie head up to bed.
+
+Suddenly Chef bursts in through the door of the inn, looks around frantically, sees Milkboy, and rushes over. "There you are! I've been tracking you for days! Listen, I met a knight from Summit Hall who seems to think it is imperative that he find and talk to you. He's right behind me..." and then they all see the tip of a ten foot lance come in through the door, followed by a knight in full head-to-foot armor, gripping said lance. He and his lance awkwardly navigate the crowded room.
+
+Knight: Oscar del Pinto, you cur! You have been neglecting your duties! You must return with me to Summit Hall at once!
+
+Milkboy: Oh! Okay!
+
+Milkboy (to his friends): Well, guys, looks like I gotta go!
+
+Milkboy (to the knight): Um, how are the cows?
+
+Knight (shouting): In need of your attention!
+
+Coruthu, seeing that the knight is a self-important buffoon in need of being knocked down a few pegs, gets up to some hijinks at his expense. He conjures up a small mass of tentacles to tap him on the shoulder and bamboozle him, and also conjures the illusion of a full mug of ale balancing on the tip of his lance. The knight suffers a little humiliation, and then without too much ado or fanfare, Milkboy leaves with the knight to go become an NPC.
+
+Meanwhile the usually astute Cooper has been charmed at the bar by the loud tall tales and wild claims of the braggadocios flim-flam man and self proclaimed ghost hunter, The Marvelous Dr. Mise!
+
+Cooper eagerly starts going deftly and nimbly through his pockets for reasons I can't really remember, and is crestfallen to find nothing but bits of fluff and lint. It is a terrible thing to discover your hero is a phony.
+
+The next morning, the lot of them gather around the continental breakfast, the main feature of which, to everybody's disappoint (especially Mise's), seems to be the distinct lack of a waffle station.
+
+Heavy, waffleless negotiations ensue, mostly between the hesitant Bigly ("Bigly father now," gesturing to Cutie, "Must think of family.") and the emboldened Cooper, about where to go and what to do next. To which whimsy shall they tie their fate? By which stars shall they set their course? What is even the deal with Dr. Mise? Is he just part of the team now? Are we just letting anybody join? Is there even an application or approval process?
+
+They eventually all agree to head to Waterdeep to cash in on Zi's and Naxene's connections there and get some dragon allies with whom to fight the giants!
