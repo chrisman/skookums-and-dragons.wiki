@@ -12,15 +12,17 @@ For any of you who were always interested in D&D but have never had the time to 
 
 No experience or materials necessary.
 
-Just let us know in #tabletop so we can get a headcount and plan accordingly.
-
 ## Summaries
 
-1. [[Irregulars]]
-2. [[Moon Over Graymoor]]
-3. [[Baaaad News]]
-4. [[Monsters in Woods]]
+**Blue Harbor Series**
 5. [[Lighthouse Frighthouse]]
 6. [[Harbor Games]]
-7. [[Winter Splendor]]
 7. [[Ratcatchers]]
+
+**Other**
+1. [Call of Cthulhu](coc-main)
+1. [[Irregulars]]
+2. [[Moon Over Graymoor]]
+4. [[Monsters in Woods]]
+7. [[Winter Splendor]]
+3. [[Baaaad News]]
