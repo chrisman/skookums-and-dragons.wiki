@@ -14,15 +14,15 @@ No experience or materials necessary.
 
 ## Summaries
 
-**Blue Harbor Series**
-5. [[Lighthouse Frighthouse]]
-6. [[Harbor Games]]
-7. [[Ratcatchers]]
-
-**Other**
 1. [Call of Cthulhu](coc-main)
 1. [[Irregulars]]
 2. [[Moon Over Graymoor]]
 4. [[Monsters in Woods]]
 7. [[Winter Splendor]]
 3. [[Baaaad News]]
+
+Blue Harbor Series:
+
+1. [[Lighthouse Frighthouse]]
+2. [[Harbor Games]]
+3. [[Ratcatchers]]
