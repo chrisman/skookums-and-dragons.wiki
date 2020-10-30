@@ -16,10 +16,11 @@ see: [[schedule]]
 
 ## Archived Games: complete, retired, or abandoned
 
+- [[Other]] - oneshots
 - [[A War Most Cold|war-most-cold]] - Five years after a tenuous cease fire agreement in the decade long Civil War, tensions are high across all of Erandria
 - [[Waterdeep: Dragon Heist|dragon-heist]] - Half a million gold coins are hidden somewhere in Waterdeep.
 - [[Whispers in the Dark|eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
 - [[Steel Reserve|steel-reserve]] - Our first D&D campaign
 - [[Tales From The Loop]] - kids solving mysteries!
 - [[Shadowrun]] - Cyberpunk Noir. Schemes and heists.
-- [[Other]] - one-shots
+
