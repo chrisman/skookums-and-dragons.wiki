@@ -29,6 +29,7 @@ Part III: The Savage Frontier
 19. [Womford Bat III (The Savage Frontier)](#00019-womford-bat-iii-the-savage-frontier)
 20. [Womford Bat IV (The Savage Frontier)](#00020-womford-bat-iv-the-savage-frontier)
 21. [Comings and Goings (The Savage Frontier)](#00021-comings-and-goings-the-savage-frontier)
+22. [The Fall of Zephyros (The Savage Frontier)](#00022-the-fall-of-zephyros-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -241,7 +242,7 @@ Bigly discovers some new properties of the stein he took with him when he left t
 
 Bull notices that the "Frosthoof" rune, the emblem of his clan, has started to fade from his totem. One evening while performing a ritualistic axe dance, a bolt of lightning strikes the earth near him and he discovers a javelin crackling with lightning energy.
 
-Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthus's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Ishtisia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
+Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthu's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Ishtisia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
 
 
 ## 00008: On The Road (The Goldenfields Saga)
@@ -850,3 +851,85 @@ The next morning, the lot of them gather around the continental breakfast, the m
 Tense, waffleless negotiations ensue, mostly between the hesitant Bigly ("Bigly father now," gesturing to Cutie, "Must think of family.") and the emboldened Cooper, about where to go and what to do next. To which whimsy shall they tie their fate? By which stars shall they set their course? What is even the deal with Dr. Mise? Is he just part of the team now? Are we just letting anybody join? Is there even an application or approval process?
 
 They eventually all agree to head to Waterdeep to cash in on Zi's and Naxene's connections there and get some dragon allies with whom to fight the giants!
+
+## 00022 The Fall of Zephyros (The Savage Frontier)
+
+- date: 2020-11-12
+- present: Zigs, Hood, Alex
+- party: 🧠 Klak, 🧜‍♀️ Coruthu, 👻 Mise
+
+**tldr**: the gang befriends a terrifying earth demon named Caddyshack. Zephyros dies in a crash after his castle comes under attack and is destroyed by a mob of stone gargoyles.
+
+Our heroes agree to take the safest option, which is to travel the Cairn Road up to Red Larch, from where they can then take the Long Road down through Amphail and Rassalantar to Waterdeep, where they plan to learn more about dragons from Chazlauth Yarghorn, and also to claim Zi's inheritance from her family friend, Cauldar.
+
+They strike out on foot mid-morning.
+
+The first day's march is uneventful. As the sun lowers, they set up camp a ways off the path. Klak casts a spell of protection around the campsite, and everybody starts settling down for the evening.
+
+Suddenly, Klak's alarms start going off! Everybody jumps to their feet as the ground opens up before them and deposits a stout earthen creature with three arms and three legs, and instead of a head, just a huge gaping maw with rows of sharp teeth atop atop its shoulders.
+
+It approaches Coruthu, gesturing and speaking in a strange tongue nobody can understand.
+
+Klak calms and soothes the beast, and determines that it means no harm. It is merely hungry.
+
+Mise tries to float some breakfast sausages, pocketed from that morning's meal, over to the stone creature, but it bats them away in frustration. Coruthu gives it a couple ball bearings, and it eats them, but looks kind of sad about it.
+
+Finally, Coruthu offers it a handful of gold coins, which it greedily slurps from the palm of his hand, and sits down begging for more.
+
+Klak tosses gold coins at it until its hunger seems satisfied. The creature lays down by the fire and tucks all its limbs underneath itself like a cat. Completely indistinguishable from a boulder now, it sleeps and snoozes peacefully.
+
+Mise authoritatively describes the thing's physical appearance while Klak and Coruthu listen indulgently. They eventually interrupt him to tell him that the creature is in fact a xorn, an earth elemental that swims through the ground and eats gems and precious stones.
+
+The team takes turns keeping watch, and keeping an eye on the hungry rock creature which they still don't quite fully trust, and the night passes without incident.
+
+In the morning, they break camp. The xorn, which they have tentatively taken to calling Caddyshack, wakes up, stretches, poops out a small diamond, and dives into the ground and burrows away.
+
+The Little Giants continue down the road. They notice ash falling, and soon see smoke rising over a nearby hill.
+
+When they go investigate, they find the smoldering ruins of a huge tower which Coruthu recognizes as Zephyros's cloud castle.
+
+It looks to have hit the ground at a tremendous speed, shattering into pieces. Bits of ruin and rubble lay scattered all around, and scraps of paper and parchment, and bits of book float in the updrafts of the fire among the bits of ash. Several dead gryphons, which Zephyros kept as pets, lay on the ground. And several stone gargoyles stand among the wreckage.
+
+Of the three of them, only Coruthu knows Zephyros and recognizes the tower. He runs toward the base of the tower to find his giant friend.
+
+As he does, Klak sends a tremor of energy through the earth to settle an unstable stone that may be in Coruthu's path. As he does so, one of the gargoyles topples and rolls a couple feet toward Coruthu, and Klak and Mise see another gargoyle turn its head toward Coruthu, and a third one suddenly seems to take a couple steps to intercept him.
+
+Coruthu eventually notices this as well, and is able to dodge the stone creatures and enter the base of the tower, where he finds Zephyros lying lifeless on the ground, his staff at his side.
+
+Two gargoyles block the entrance to the tower; two unfurl their stone wings, take to the air, and descend on Klak; and one more flies straight down to Mise, who is struggling to keep up with his two companions.
+
+Klak dodges the two gargoyles before him and takes a swing with his staff before retreating.
+
+Mise, "inks himself" and envelops himself in a cloud of magical, impenetrable darkness. From within the dark cloud, he hurls his magic rock, the *peltergeist*, at one of the creatures. It bounces off the gargoyle's chest, and it looks slightly miffed.
+
+Coruthu starts blasting gargoyles from within the tower, and Klak, still surrounded by gargoyles, dives into the inky black with Mise.
+
+Mise claps him on the shoulder with a meaty hand that smells faintly of sausages. "It's me. I can see in the dark."
+
+"Then point me toward a gargoyle!" cries Klak, who starts blasting in the direction Mise turns him.
+
+Suddenly, Caddyshack erupts from the ground in front of two of the gargoyles and rips them to absolute shreds! I mean, just tears them to pieces!
+
+Mise says, "Watch your eyes," drops the darkness, and then weaves a haunting, hypnotic pattern in the air before the remaining gargoyles. Two of them are utterly entranced and stop what they're doing.
+
+Coruthu, still within the tower, blasts one of them from long range and pins it against some rocks, and then Klak steps forward and swings his staff like a baseball bat, shattering the thing.
+
+The ground beneath the second one opens up as Caddyshack pulls him down into the earth, never to be seen again.
+
+And the third and last one, seeing all its companions quickly obliterated, turns and flies away, and Klak blasts it from behind as it flees.
+
+The danger passed, everybody reconvenes in the tower before Zephyros's body.
+
+Coruthu tells them the story of who he was and how he helped them.
+
+Klak fills on of Arik Stillmarsh's blood blatters with Zephyros's blood: one down, five to go!
+
+Coruthu and Mise gather a giant amount of wood to form a giant funeral pyre on which to burn Zephyros's giant body. In the meantime, Klak has been studying and communing with Zephyros's staff, and has discovered it to be a profoundly powerful magical artifact. Wielding it, he shrinks Zephyros's body down to the size of an average human man.
+
+"Well now we have way too much wood," laments Mise.
+
+They light the pyre, and wait for it to burn down.
+
+In the aftermath, Klak gathers up a bunch of scraps of paper and casts *mending* on them to recreate a page from Zephyros's journals, which mention him seeking answers in "the Temple of Annman in the North" (which is the name of the god giant from Cooper's vision), and which also mentions the possibility that "that old blue dragon" may be orchestrating something. The page concludes by saying he is being pursued, and he may not have time to warn his small friends before his pursuers catch up to him.
+
+Our heroes finally leave the crash site and continue down the road, arriving in the town of Red Larch in time to spend the night.
