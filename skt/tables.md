@@ -9,6 +9,10 @@
 4. Try to mix up the encounters and include monsters/creatures (combat) [C], npcs (social) [S], and traps/puzzles and locations/exploration (exploration) [E]
 
 
+<details>
+
+<summary> Road through tall grass, hills, and swamp </summary>
+
 ```
 Road through tall grass, hills, and swamp
 
@@ -19,7 +23,7 @@ Road through tall grass, hills, and swamp
 04|3.13| temple [E]
 05|4.17| zentarim caravan [C/S]
 06|5.21| satyr revelry [C/S]
-07|6.25| xorn [C]
+07|6.25| dead body on the side of the road. investigation reveals a mopey ghosty. [S]
 08|7.29| adventurers [S]
 09|8.33| ruins or cairn [E]
 10|8.33| zombies [C]
@@ -35,11 +39,14 @@ Road through tall grass, hills, and swamp
 20|1.04| Tyrannosaurus Rex [C]
 ```
 
+</details>
+
 ### Encounter Bank
 
-encounter ideas for putting into tables
+<details>
 
-- dead body on the side of the road. investigation reveals a mopey ghosty. [S]
+<summary> encounter ideas for putting into tables </summary>
+
 - scarecrows [C]
 - mephits [C]
 - bandits [C/S]
@@ -50,16 +57,26 @@ encounter ideas for putting into tables
 - watchful knight: a helmed horror who follows a player for 1d3 days [S]
 - orcs [C]
 
-recently done:
+</details>
 
+<details>
+
+<summary> recently done </summary>
+
+- xorn 
 - displacer beasts
 - flail snail (monster)
 
+</details>
 
 ## Mien
 
 Mien::
 :: Attitude, personality, appearance, aspect
+
+<details>
+
+<summary>Mien</summary>
 
 Roll 1d6 on this table. Consider making a small mien table for each possible encounter.
 
@@ -72,7 +89,13 @@ In a pinch roll 1d2 to determine weal or woe / friend or foe.
 5. Evasive
 6. Aggressive
 
+</details>
+
 ## Motives
+
+<details>
+
+<summary>motives</summary>
 
 This is a d66 table. Roll 2d6 the same way you would percentile dice: one for the tens place and one for the ones place.
 
@@ -115,7 +138,13 @@ This is a d66 table. Roll 2d6 the same way you would percentile dice: one for th
 66. Roll twice
 ```
 
+</details>
+
 ## COMPLICATIONS
+
+<details>
+
+<summary>complications</summary>
 
 Roll 1d20
 
@@ -141,3 +170,5 @@ Roll 1d20
 20. Roll twice on this table
 
 credit: <https://www.reddit.com/r/DMAcademy/comments/h8rqxk/homebrewed_wilderness_random_encounter_table_any/fuswhft/>
+
+</summary>
