@@ -6,6 +6,7 @@
 - 📅 scheduled. on the calendar!
 - 🚫 canceled / didn't happen
 - ✅ complete / successful
+- 🎉 special holiday / observance
 
 ## February 2020
 - 🚫 February 22: Two Year Skookums & Dragons Anniversary 🎉
@@ -56,14 +57,49 @@
 - ✅ September 24: One Shot: [[Ratcatchers]]
 
 ## October 2020
-- 📅 October 1
-- 📅 October 8
-- 📅 October 15
-- 📅 October 22
-- 👀 October 29: SPOOOOOOKY D&D 👻🧟‍♀️🧛‍♀️💀
+- ✅ October 1: SKT Session 18
+- ✅ October 8: SKT Session 19
+- ✅ October 15: SKT Session 20
+- ✅ October 22: SKT Session 21
+- ✅ October 29: SPOOOOOOKY One Shot: Call of Cthulhu 🐙
 
-## December
-- 👀 Holiday One-shot
+## November 2020
+- 🚫 November 5: canceled (not enough players)
+- ✅ November 12: SKT Session 22
+- 📅 November 19: SKT Session 23
+- 🚫 November 26: Thanksgiving
+
+## December 2020
+- 📅 December 3: SKT Session 24
+- 📅 December 10: SKT Session 25
+- 👀 December 17: Holiday One Shot
+- 🚫 December 24: Christmas Eve
+- 🚫 December 31: New Years Eve
+
+<details>
+
+<summary>upcoming: 2021 schedule</summary>
+
+## January 2021
+## February 2021
+- 🎉 February 22: Three Year Skookums & Dragons Anniversary
+## March 2021
+- 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
+- 🎉 March 24: One Year of Storm Kings Thunder
+## April 2021
+## May 2021
+## June 2021
+## July 2021
+- 🎉 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
+## August 2021
+## September 2021
+## October 2021
+- 👀 Spooky One Shot
+## November 2021
+## December 2021
+- 👀 Holiday One Shot
+
+</details>
 
 <details>
 
