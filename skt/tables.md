@@ -26,7 +26,7 @@ Road through tall grass, hills, and swamp
 07|6.25| dead body on the side of the road. investigation reveals a mopey ghosty. [S]
 08|7.29| adventurers [S]
 09|8.33| ruins or cairn [E]
-10|8.33| zombies [C]
+10|8.33| watchful knight: a helmed horror who follows a player for 1d3 days [S]
 11|8.33| stirge swarm [C]
 12|8.33| bullywugs [C/S] 
 13|8.33| potion seller [S]
@@ -54,7 +54,6 @@ Road through tall grass, hills, and swamp
 - kobolds! [C]
 - chesterfield (mimic sidequest) [CES]
 - pack of direwolves [C]
-- watchful knight: a helmed horror who follows a player for 1d3 days [S]
 - orcs [C]
 
 </details>
@@ -63,6 +62,7 @@ Road through tall grass, hills, and swamp
 
 <summary> recently done </summary>
 
+- zombies
 - xorn 
 - displacer beasts
 - flail snail (monster)

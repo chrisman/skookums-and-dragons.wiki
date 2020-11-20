@@ -66,7 +66,7 @@
 ## November 2020
 - 🚫 November 5: canceled (not enough players)
 - ✅ November 12: SKT Session 22
-- 📅 November 19: SKT Session 23
+- ✅ November 19: SKT Session 23
 - 🚫 November 26: Thanksgiving
 
 ## December 2020

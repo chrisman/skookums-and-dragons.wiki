@@ -30,6 +30,7 @@ Part III: The Savage Frontier
 20. [Womford Bat IV (The Savage Frontier)](#00020-womford-bat-iv-the-savage-frontier)
 21. [Comings and Goings (The Savage Frontier)](#00021-comings-and-goings-the-savage-frontier)
 22. [The Fall of Zephyros (The Savage Frontier)](#00022-the-fall-of-zephyros-the-savage-frontier)
+23. [Emotional Lightning (The Savage Frontier)](#00023-emotional-lightning-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -933,3 +934,51 @@ They light the pyre, and wait for it to burn down.
 In the aftermath, Klak gathers up a bunch of scraps of paper and casts *mending* on them to recreate a page from Zephyros's journals, which mention him seeking answers in "the Temple of Annman in the North" (which is the name of the god giant from Cooper's vision), and which also mentions the possibility that "that old blue dragon" may be orchestrating something. The page concludes by saying he is being pursued, and he may not have time to warn his small friends before his pursuers catch up to him.
 
 Our heroes finally leave the crash site and continue down the road, arriving in the town of Red Larch in time to spend the night.
+
+## 00023 Emotional Lightning (The Savage Frontier)
+
+- date: 2020-11-19
+- present: Zigs, Hood, Alex, Linda, Trips
+- party: 🧠 Klak, 🧜‍♀️ Coruthu, 👻 Mise, ☕️ Cooper, 🐊 Fiona, 🧘‍♂️ Bigly
+
+**tldr**: Cooper retires in Red Larch. Fiona Derwin joins the party. Zombies!
+
+The Little Giants arrive in Red Larch, which is currently suffering from having had a bunch of fire giants stomp through the center of town.
+
+Klak and Coruthu rush over to help put out a house that is on fire, while everybody else heads over to the Dran & Courtier for some food and drink.
+
+Klak *awakened minds* into the minds of the bucket brigade and also waves around his giant staff to double the size of the buckets they're carrying. The combination of telepathy and transmutation scares half the villagers off. But the other half remains, and now struggles to hand off huge buckets of water instead of normal sized buckets of water. Klak and Coruthu douse themselves with water, take a deep breath of fresh air, and plunge into the burning building.
+
+They start to run up the stairs to the top floor, where most of the blaze is, but the stairs collapse beneath them. Klak leaps clear of the broken step, but Coruthu starts to fall. Klak waves his staff again and telekinetically hoists Coruthu back up and onto the second floor where he is. Coruthu takes out his endless decanter, shakes it up, and starts spraying a geyser into the room while Klak floats him around and also doubles the amount of water pouring from the flask.
+
+They douse the flames, and the townsfolk rejoice, and they all head over to the Dran & Courtier for drinks and food and celebration.
+
+On the way, the townsfolk tell them all about how a bunch of fire giants came stomping through the town, heading north, taking no notice or heed of any small folk or buildings they trampled under foot on their way.
+
+In the tavern, Bigly is immediately smitten with Prophetess Dran, owner and operator of the Dran & Courtier. He is flustered, unfamiliar with such feelings, and inadvertently flips his crumblecake up onto the ceiling where it sticks. Cooper stares at the cake in slack jawed wonder, his mind a million miles away, still reliving the trauma of his trip through the cosmos. Mise promptly refuses to eat any of his crumblecake, citing the fact that crumblecakes should *crumble*. Not stick to the ceiling. Entirely the wrong consistency.
+
+Bigly overhears a lizardfolk at the bar telling a story about trying to rescue bats in womford, only to find out that several of the bats she captured were in fact vampires, and they would not fit in her bat bag.
+
+Cooper wakes from his reverie as the crumblecake falls from the ceiling, and he catches most of it in his mouth and chews and swallows before standing up and approaching Fiona Derwin, the lizardfolk, and giving her his bag of holding. "You'll be able to fit a lot of vampires in this! I won't be needing it anymore."
+
+He announces to his friends that he has decided to take a mini-retirement here in Red Larch to rest and work on his mental health.
+
+Fiona joins the group at their table and they all get to talking excitedly about vampires, giants, and dragons.
+
+As the tavern is winding down for the night, Bigly stays behind after everyone else has left to help Propha with cleaning up the place. He carries entire tables full of dishes and glasses, and then even entire tables, back to the kitchen to wash and wipe down. Propha likes this, and knows that he is trying to impress her and flirt with her, and she tells him that she might be into it if she wasn't already married. She promises to introduce him to her wife later, and he's happy with this and goes off to bed.
+
+The next morning, everybody wakes up to a big continental breakfast featuring a disappointing lack of a waffle station, and they agree to all continue to Waterdeep together to get some info on getting some dragon allies before going to take on the giants.
+
+Out on the road, they hike for two days, and on the second night they are ambushed in the wee hours of the morning by a hoard of zombies! Fiona was the only one up at the time and she tore into the first wave with a terrible smite from her warhammer. She yelled and woke everybody else up and more zombies continued to poor in from the trees and bushes.
+
+Klak and Coruthu, warlock twins, did a punch of pew pew pews and smashed up some zombies. Corthu's repelling blast laid down some convenient crowd control, blasting a couple zombies off Fiona.
+
+Bigly and Cutie teamed up wreck one particular zombie, only for it to jump back up after they thought they had killed it to scratch Cutie. Bigly did not like this. He grappled the thing with his pincer staff, dragged it over to the campfire, and pinned it down in the flames until it was burnt to a crisp.
+
+A couple zombies swarmed around Coruthu, but were really ineffective because of how hard he was to pin down because of his displacer cloak. He then hurled an enormous lightning bolt, managing to sear several zombies to a crisp, and also lighting several tents on fire in the process. He then dutifully put the tents out with his endless decanter.
+
+Mise did some spooky stuff. He threw his spooky stick over into the bushes, which was promptly brought back to him by his loyal hell hound, which occupied one of the zombies long enough for it to be easily taken out. Mise through his *peltergeist* at another zombie, blowing it to pieces. And then he hurled a couple of chaos bolts, freezing and shattering one of the thing's legs.
+
+Finally, Fiona in a totally epic move calls upon the wrath of nature to bind one of the last zombies in a tangle of vines and branches, and then walks over to it and finished it off with a mighty *smite bite*. After which she started diligently flossing her teeth.
+
+The gang dragged all the zombies into the campfire to get rid of them, slept the rest of the night, and the next day continued on their way to Amphail where they are to meet a friend of Miros's before continuing to Waterdeep.

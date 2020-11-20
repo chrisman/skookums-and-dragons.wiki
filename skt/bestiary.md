@@ -1,5 +1,13 @@
 ## Common Beasts and Monsters
 
+### Zombie
+
+### Gargoyle
+
+### Xorn
+
+### Flail Snail
+
 ### Displacer Beast
 
 Large black, felines with glowing green eyes and far too many appendages: six legs and two long tentacles, one sprouting from behind each shoulder blade, and each topped with a wide, flat pad lined with fine razor sharp teeth.
@@ -63,6 +71,12 @@ They tend to be short, not growing much taller than 3 - 4 feet tall. They all ha
 Known clans:
 
 - [Pinbacks](https://github.com/chrisman/skookums-and-dragons/wiki/skt-recap#00001-welcome-to-nightstone-the-nightstone-saga): Red skinned with red eyes. They wear their long red ears pulled straight back and clipped behind their heads with rings of bone or cheap metals. Originally from the hills of the Dessarin Valley, they fled heir homes after an incursion of Hill Giants drove them out. After settling in some bat caves outside Nightstone, they opportunistically preyed on the villagers and looted their town after a Cloud Giant attack.
+
+- Hill Howlers: Small orange goblins with large throat pouches and wide cheek pads. They use their throat pouches to communicate long distance via a variety of calls, sounds, howls, and shrieks.
+
+- Eye Stabbers: mottled pale yellow and light brown, the color of hardened dental plaque. They wear white face paint with dark markings around their eyes and mouths so that their head resembles a skull.
+
+- Moon Biters: Green goblins who file their teeth to sharp points. Animalistic and frenzied fighters.
 
 ## Giants
 
