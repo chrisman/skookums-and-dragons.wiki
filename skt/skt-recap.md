@@ -941,7 +941,7 @@ Our heroes finally leave the crash site and continue down the road, arriving in 
 - present: Zigs, Hood, Alex, Linda, Trips
 - party: 🧠 Klak, 🧜‍♀️ Coruthu, 👻 Mise, ☕️ Cooper, 🐊 Fiona, 🧘‍♂️ Bigly
 
-**tldr**: Cooper retires in Red Larch. Fiona Derwin joins the party. Zombies!
+**tldr**: Our heroes arrive in Red Larch in the aftermath of a Fire Giant incursion. Klak and Coruthu put out a house fire. A traumatized Cooper decides to take an extended rest, and Fiona Derwin, a "crocodile hunter" and conservationist joins up with the group to hunt some exotic animals. Then they fight a whole bunch of wild zombies in the woods as they continue on their way to Waterdeep.
 
 The Little Giants arrive in Red Larch, which is currently suffering from having had a bunch of fire giants stomp through the center of town.
 
