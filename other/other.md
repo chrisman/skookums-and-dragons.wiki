@@ -14,7 +14,7 @@ No experience or materials necessary.
 
 ## Summaries
 
-1. [Dire Yuletide](yuletide-index)
+1. [Dire Yuletide](yulecat-index)
 1. [Call of Cthulhu](coc-main)
 1. [[Irregulars]]
 2. [[Moon Over Graymoor]]
