@@ -4,6 +4,8 @@ This is a holiday themed D&D one-shot inspired by Icelandic folklore. No Santa, 
 
 It is optimized for three level 3 D&D characters.
 
+[Assets](https://github.com/chrisman/skookums-and-dragons/wiki/other/yulecat/resources.zip)
+
 
 ## The Curse of Arborg
 
