@@ -31,6 +31,7 @@ Part III: The Savage Frontier
 21. [Comings and Goings (The Savage Frontier)](#00021-comings-and-goings-the-savage-frontier)
 22. [The Fall of Zephyros (The Savage Frontier)](#00022-the-fall-of-zephyros-the-savage-frontier)
 23. [Emotional Lightning (The Savage Frontier)](#00023-emotional-lightning-the-savage-frontier)
+24. [Amphail (The Savage Frontier)](#00024-amphail-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -982,3 +983,19 @@ Mise did some spooky stuff. He threw his spooky stick over into the bushes, whic
 Finally, Fiona in a totally epic move calls upon the wrath of nature to bind one of the last zombies in a tangle of vines and branches, and then walks over to it and finished it off with a mighty *smite bite*. After which she started diligently flossing her teeth.
 
 The gang dragged all the zombies into the campfire to get rid of them, slept the rest of the night, and the next day continued on their way to Amphail where they are to meet a friend of Miros's before continuing to Waterdeep.
+
+## 00024 Amphail (The Savage Frontier)
+
+- date: 2020-12-03
+- present: Zigs, Alex, Linda, Trips
+- party: 🧠 Klak, 👻 Mise, ☕️ Cooper, 🐊 Fiona, 🧘‍♂️ Bigly
+
+Fiona suffers an infection in the aftermath of the zombie attack. The gang arrives in Amphail to find a bunch of kids throwing rocks at birds, in response to which Fiona hulks out with help from Klak and charges the kids as an angry 14' tall croc person with gnashing teeth. When the kids run away/cry inconsolably, Klak turns her invisible. She starts petting their hair, further traumatizing them.
+
+Bigly follows the smell of guacamole salse to the Stag Horned Flagon. Everybody follows and meet up with Arleosa Starhenge, who regales them with stories of past adventures, and gives Bigly a magic toe ring that reportedly will conjure aid for the wearer if they whisper the words "Keltar Dardragon" to it.
+
+Fiona's infection worsens, and the gang goes to the local temple of Pelor for aid. Father Syundai agrees to perform a restoration ritual for them for 300 gold pieces to be paid on an installment plan of 50 gold per month.
+
+The gang heads back to the inn and spends the night. When they awaken, Klak's staff and three of Mize's sausages have gone missing. They each find excessively effusive and flowery notes on their person appologizing for the inconvenience, each signed "Cordially, Old Snarl."
+
+They all head down to the main hall for a disappointing continental breakfast with no waffle station, and agree to stick around for Lord Tylandar's 63rd Birthday Celebration.
