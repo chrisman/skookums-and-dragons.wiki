@@ -14,7 +14,7 @@ Night of the Yule Cat
 1. [Festival](#festival)
 2. [Morning](#morning)
 3. [Hollow Stump](#hollow-stump)
-5. [Skeletons and Armor Guy](#skeletons-and-armor-guy)
+5. [Ice Cave](#ice-cave)
 6. [Potions](#potions)
 7. [Lady Bear](#lady-bear)
 8. [Dead End Hallway](#dead-end-hallway)
