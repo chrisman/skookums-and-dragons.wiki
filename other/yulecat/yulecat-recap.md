@@ -48,7 +48,9 @@ The morning of Yuletide Eve, everybody is awakened by the wails and screams of t
 
 Murry "comforts" his five children, Lurry, Durry, Curry, Wurry, and Aaron, by shapeshifting into a black cat, which terrifies his two youngest, the twins. The older kids scold Murry for frightening them further.
 
-By now, kids all over the village have woken up the adults with their cries. The village bell is ringing, and everybody is gathering out on the village green. Rumors are running wild, fanned by Murry. The fortune teller from last night pushes forward and says that she has seen that the fate of the village is in the hands of Murry, Fibb, Jen, and Animal. Fail or succeed, it is up to them now.
+By now, kids all over the village have woken up the adults with their cries. The village bell is ringing, and everybody is gathering out on the village green. Rumors are running wild, fanned by Murry. Fibb teaches a couple kids to play dead and convinces them that this will save them from being eaten by the cat. The older kids teach the younger kids, and pretty soon all the kids are flopping "dead" on the ground all over the place.
+
+The fortune teller from last night pushes forward and says that she has seen that the fate of the village is in the hands of Murry, Fibb, Jen, and Animal. Fail or succeed, it is up to them now.
 
 Jen heads back to her house and investigates the chest where the clothes were. She discovers a wooden toy whistle that sounds like birds singing when you blow it, and some stray woolen fibers caught on the edge of the chest.
 
