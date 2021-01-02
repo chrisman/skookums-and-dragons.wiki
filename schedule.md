@@ -8,6 +8,33 @@
 - ✅ complete / successful
 - 🎉 special holiday / observance
 
+2021 Schedule
+
+## January 2021
+## February 2021
+- 🎉 February 22: Three Year Skookums & Dragons Anniversary
+## March 2021
+- 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
+- 🎉 March 24: One Year of Storm Kings Thunder
+## April 2021
+## May 2021
+## June 2021
+## July 2021
+- 🎉 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
+## August 2021
+## September 2021
+## October 2021
+- 👀 Spooky One Shot
+## November 2021
+## December 2021
+- 👀 Holiday One Shot
+
+</details>
+
+<details>
+
+<summary>2020</summary>
+
 ## February 2020
 - 🚫 February 22: Two Year Skookums & Dragons Anniversary 🎉
 
@@ -70,34 +97,11 @@
 - 🚫 November 26: Thanksgiving
 
 ## December 2020
-- 📅 December 3: SKT Session 24
-- 📅 December 10: SKT Session 25
-- 👀 December 17: Holiday One Shot
+- ✅ December 3: SKT Session 24
+- ✅ December 10: SKT Session 25
+- ✅ December 17: Dire Yuletide: Night of the Yulecat
 - 🚫 December 24: Christmas Eve
 - 🚫 December 31: New Years Eve
-
-<details>
-
-<summary>upcoming: 2021 schedule</summary>
-
-## January 2021
-## February 2021
-- 🎉 February 22: Three Year Skookums & Dragons Anniversary
-## March 2021
-- 🎉 March 4: March Forth for [[Game Masters Day]]! 🎉
-- 🎉 March 24: One Year of Storm Kings Thunder
-## April 2021
-## May 2021
-## June 2021
-## July 2021
-- 🎉 July 27: [[Gary Gygax Day|https://en.wikipedia.org/wiki/Gary_Gygax]] 🎉
-## August 2021
-## September 2021
-## October 2021
-- 👀 Spooky One Shot
-## November 2021
-## December 2021
-- 👀 Holiday One Shot
 
 </details>
 
