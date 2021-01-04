@@ -990,12 +990,13 @@ The gang dragged all the zombies into the campfire to get rid of them, slept the
 - present: Zigs, Alex, Linda, Trips
 - party: 🧠 Klak, 👻 Mise, ☕️ Cooper, 🐊 Fiona, 🧘‍♂️ Bigly
 
-Fiona suffers an infection in the aftermath of the zombie attack. The gang arrives in Amphail to find a bunch of kids throwing rocks at birds, in response to which Fiona hulks out with help from Klak and charges the kids as an angry 14' tall croc person with gnashing teeth. When the kids run away/cry inconsolably, Klak turns her invisible. She starts petting their hair, further traumatizing them.
+Fiona suffers an infection in the aftermath of a zombie attack. The gang arrives in Amphail to find a bunch of kids throwing rocks at birds, in response to which Fiona hulks out and Klak embiggens her, and she charges the kids as an angry 14' tall croc person with gnashing teeth. When the kids run away/cry inconsolably, Klak turns her invisible. She starts petting their hair, further traumatizing them.
 
-Bigly follows the smell of guacamole salse to the Stag Horned Flagon. Everybody follows and meet up with Arleosa Starhenge, who regales them with stories of past adventures, and gives Bigly a magic toe ring that reportedly will conjure aid for the wearer if they whisper the words "Keltar Dardragon" to it.
+Bigly follows the smell of guacamole salsa to the Stag Horned Flagon. Everybody follows and meet up with Arleosa Starhenge, who regales them with stories of past adventures, and gives Bigly a magic toe ring that reportedly will conjure aid for the wearer if they whisper the words "Keltar Dardragon" to it.
 
-Fiona's infection worsens, and the gang goes to the local temple of Pelor for aid. Father Syundai agrees to perform a restoration ritual for them for 300 gold pieces to be paid on an installment plan of 50 gold per month.
+Fiona's infection worsens, and the gang goes to the local temple of Pelor to get her help. Father Syundai agrees to perform a restoration ritual for them for 300 gold pieces to be paid on an installment plan of 50 gold per month.
 
-The gang heads back to the inn and spends the night. When they awaken, Klak's staff and three of Mize's sausages have gone missing. They each find excessively effusive and flowery notes on their person appologizing for the inconvenience, each signed "Cordially, Old Snarl."
+The gang heads back to the inn and spends the night. When they awaken, Klak's staff and three of Mize's sausages have gone missing. They each find an effusive and flowery note on their person apologizing for the inconvenience signed "Cordially, Old Snarl."
 
-They all head down to the main hall for a disappointing continental breakfast with no waffle station, and agree to stick around for Lord Tylandar's 63rd Birthday Celebration.
+They all head down to the main hall for a continental breakfast with no waffle station, and agree to stick around for Lord Tylandar's 63rd Birthday Celebration.
+

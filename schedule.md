@@ -11,6 +11,10 @@
 2021 Schedule
 
 ## January 2021
+- 📅 January 7: STK Episode 26
+- 📅 January 14: STK Episode 27
+- 📅 January 21: STK Episode 28
+- 📅 January 28: STK Episode 29
 ## February 2021
 - 🎉 February 22: Three Year Skookums & Dragons Anniversary
 ## March 2021
@@ -30,6 +34,8 @@
 - 👀 Holiday One Shot
 
 </details>
+
+## Old Schedules
 
 <details>
 
