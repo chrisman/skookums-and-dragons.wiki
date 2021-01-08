@@ -32,6 +32,7 @@ Part III: The Savage Frontier
 22. [The Fall of Zephyros (The Savage Frontier)](#00022-the-fall-of-zephyros-the-savage-frontier)
 23. [Emotional Lightning (The Savage Frontier)](#00023-emotional-lightning-the-savage-frontier)
 24. [Amphail (The Savage Frontier)](#00024-amphail-the-savage-frontier)
+25. [Amphail: Giants! (The Savage Frontier)](#00025-amphail-giants-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -972,7 +973,7 @@ The next morning, everybody wakes up to a big continental breakfast featuring a 
 
 Out on the road, they hike for two days, and on the second night they are ambushed in the wee hours of the morning by a hoard of zombies! Fiona was the only one up at the time and she tore into the first wave with a terrible smite from her warhammer. She yelled and woke everybody else up and more zombies continued to poor in from the trees and bushes.
 
-Klak and Coruthu, warlock twins, did a punch of pew pew pews and smashed up some zombies. Corthu's repelling blast laid down some convenient crowd control, blasting a couple zombies off Fiona.
+Klak and Coruthu, warlock twins, did a punch of pew pew pews and smashed up some zombies. Coruthu's repelling blast laid down some convenient crowd control, blasting a couple zombies off Fiona.
 
 Bigly and Cutie teamed up wreck one particular zombie, only for it to jump back up after they thought they had killed it to scratch Cutie. Bigly did not like this. He grappled the thing with his pincer staff, dragged it over to the campfire, and pinned it down in the flames until it was burnt to a crisp.
 
@@ -1000,3 +1001,42 @@ The gang heads back to the inn and spends the night. When they awaken, Klak's st
 
 They all head down to the main hall for a continental breakfast with no waffle station, and agree to stick around for Lord Tylandar's 63rd Birthday Celebration.
 
+## 00025 Amphail: Giants! (The Savage Frontier)
+
+- date: 2021-01-07
+- present: Zigs, Jen, Hood, Linda
+- party: 🧠 Klak, 🏹 JJ, 🧜‍♀️ Coruthu, 🐊 Fiona
+
+tldr: JJ and Fiona win a potato sack race, everybody beats up some hill giants, one giant swipes a bunch of food and runs away, and then everybody decides to track him down!
+
+The gang heads right on outside for the birthday celebration.
+
+Fiona heads over to bob for apples. She shoves herself to the front of the line of kids and then basically chomps the hell out of the whole tub. The kids all start crying and complaining, so she lowers herself down and opens her maw and dares the kids to reach into her mouth to retrieve an apple. None of them do.
+
+Fiona's destructive tendencies attract the attention of JJ who's like, LET'S BE FRIENDS. And she invites Fiona to come do a potato sack race with her. Fiona's like, Okay we are friends now. And they head over to the lawn where the race is happening. Klak and Coruthu follow them over because they want to do some potato sack racing too.
+
+When they get there, they meet Tabitha and Sandy, two terrible 12 year old mean girls and their main competition in the race.
+
+They have an epic potato sack race in which the tweens seem like they're totally about to dominate but then Fiona causes some gnarly plant growth to rise up and ensnare Tabitha. She is livid, and says a cuss. This gives JJ and Klak an edge and they pull ahead and give their sacks to Fiona and Coruthu. Tabitha eventually breaks free of the plants and hands her sack off to Sandy. Everybody ferociously hops away, and in the end, Fiona extends her crocodile snoot and crosses the finish line first, winning the race!
+
+The young dwarf who is running the game rushes over to congratulate JJ and Fiona while Tabitha and Sandy fume and glare. He presents them with the prize, which is a twenty pound sack of actual potatoes.
+
+Klak sends Barney the owl up and away to survey the area, and he comes back to tell them that a bunch of hill giants are lumbering toward town!
+
+Tabitha and Sandy are still heckling and bullying the *Gigantes Pequeños*, so Klak does some prestidigitation and soils their clothing. They are mighty embarrassed, and they run away.
+
+Coruthu casts a huge fog cloud, and as the giants enter the town, he collapses the cloud into the form of a giant kraken, which startles and confuses the giants. Anything bigger than themselves, they respect, so they falter and hesitate.
+
+JJ summons a lightning drake, which is cool as hell, and which helps out a lot in the fight.
+
+Fiona rushes forward with her hammer and her jaws and beats the ever loving heck out of the big one with the belly tattoo. He rises up onto his tippy toes and belly flops onto her, squashing her beneath his considerable bulk. Everybody rushes forward and manages to shove the huge thing out of the way and free Fiona, who goes into a rage and continues to beat the giant to death.
+
+Everybody then focuses on the one with the dent in his dome, while No Nose starts shoving food into his bag and runs away.
+
+Klak and Coruthu start blasting, and Klak gets the final blow on Dome Dent. He runs forward and collects some giant blood for Arik Stillmarsh.
+
+Coruthu recognizes the rune tattooed on the first giant's belly as part of the compound symbol on Bull's totem. He slices off the bit of skin with the tattoo and rolls it up into his bag to show Bull later.
+
+Everybody agrees to track the giant who escaped and hunt him down. Giants are JJ's favored enemy after all.
+
+Tabitha and Sandy begrudgingly applaud the heroes for their accomplishments while plotting their eventual demise.
