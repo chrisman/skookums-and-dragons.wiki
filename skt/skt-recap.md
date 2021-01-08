@@ -1029,7 +1029,7 @@ Coruthu casts a huge fog cloud, and as the giants enter the town, he collapses t
 
 JJ summons a lightning drake, which is cool as hell, and which helps out a lot in the fight.
 
-Not to be outdone, Fiona does a little summoning of her own: she whips on her hoodie pullover, pulls the hood up and then pulls on the strings so that the hood completely closes around her face. This, for some reason, attracts the attention of her giant mama kangaroo, who hops on over. Fiona climbs into the kangaroo's pouch, where she remains for the rest of the fight.
+Not to be outdone, Fiona does a little summoning of her own: she whips on her hoodie, pulls the hood up and then tugs on the strings so that the hood completely closes around her face. This, for some reason, attracts the attention of her giant mama kangaroo, who hops on over. Fiona climbs into the kangaroo's pouch, where she remains for the rest of the fight.
 
 Fiona rushes forward in the kangaroo pouch with her hammer and her jaws and beats the ever loving heck out of the big one with the belly tattoo. He rises up onto his tippy toes and belly flops onto her, squashing her beneath his considerable bulk. Everybody rushes forward and manages to shove the huge thing out of the way and free Fiona, who goes into a rage and continues to beat the giant to death.
 
