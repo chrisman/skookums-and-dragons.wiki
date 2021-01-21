@@ -1,7 +1,6 @@
 ## meta stuff
 
 - [campaign page on ddb](https://www.dndbeyond.com/campaigns/947597)
-
 - [[session zero document|skt-session-zero]]
 
 ## cast
@@ -10,14 +9,10 @@
 
 ## content
 
-- [[House rules]]
-
-- [[The Journal of Oscar Del Pinto|The-Journal-of-Oscar-Del-Pinto]]
-
 - [[DM Recaps|skt-recap]]
-
+- [[House rules]]
+- [[The Journal of Oscar Del Pinto|The-Journal-of-Oscar-Del-Pinto]]
 - [[Bestiary]]
-
 - [[Storm King's Thunder Records]]
 
 ## maps
