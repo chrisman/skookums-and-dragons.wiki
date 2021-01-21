@@ -33,6 +33,7 @@ Part III: The Savage Frontier
 23. [Emotional Lightning (The Savage Frontier)](#00023-emotional-lightning-the-savage-frontier)
 24. [Amphail (The Savage Frontier)](#00024-amphail-the-savage-frontier)
 25. [Amphail: Giants! (The Savage Frontier)](#00025-amphail-giants-the-savage-frontier)
+26. [Hot Topic (The Savage Frontier)](#00026-hot-topic-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1042,3 +1043,45 @@ Coruthu recognizes the rune tattooed on the first giant's belly as part of the c
 Everybody agrees to track the giant who escaped and hunt him down. Giants are JJ's favored enemy after all.
 
 Tabitha and Sandy begrudgingly applaud the heroes for their accomplishments while plotting their eventual demise.
+
+## 00026 Hot Topic (The Savage Frontier)
+
+- date: 2021-01-14
+- present: Zigs, Jen, Hood, Linda
+- party: 🧠 Klak, 🏹 JJ, 🧜‍♀️ Coruthu, 🐊 Fiona
+
+**tldr**: JJ throws a potato at a giant and then shoots him to death. The gang heads to Hot Topic where JJ steals a necklace. Then they decide to use Moog, whose husband has been stolen by Chief Guh, to lead them to Grudd Haug, lair of the hill giants.
+
+The Little Giants pursue No Nose out of Amphail. The catch up to him in a forest clearing where JJ throws a potato at him and screams at him to stop.
+
+He stoops down to pick it up and says, "Thanks for potato!"
+
+JJ demands that he return all the food he took, and he says no, "I am take food for Guh. She big and hungry." So JJ is basically like, "Then prepare to die!" Because JJ does not fuck around.
+
+No Nose tries to smash and club Klak but he wiggles out of the way. Coruthu grounds him in place with a tentacle and delivers a brutal mind spike. JJ skewers him and he goes down.
+
+They recover the stolen food and all his belongings. And while Klak and Coruthu are working out the logistics of moving everything via floating disc and/or bag of holding, JJ hears a low keening wail carried from afar on the wind, which they decide to investigate later.
+
+So everybody heads back to Amphail to spend the night. In the morning, everybody heads over to the mall because Klak wants to see if there are any magic scrolls he can buy.
+
+Maureen, Tabitha's older sister, is working the counter at Hot Topic, the mall's magic shop, and leads everybody past the keychains, magnets, and t-shirts back to the scrolls section. Coruthu doesn't make it past the keychains though. He stays, flipping through the gewgaws.
+
+Klak flips through the scrolls and decides he doesn't want any. He spots a necklace he likes (which holds a small vial of Potion of Giant Strength) but decides not to get it either.
+
+JJ decides she likes it though! She causes a distraction at the front of the store with a clever prestidigitation and thuamaturgy combo. Maureen runs to the front of the store to investigate and calls for security. Fiona shows up with a cinnabon. And then Blart Smart, a large overweight dragonborn mall cop, also shows up, slightly out of breath.
+
+JJ pockets the necklace. Coruthu is entirely distracted by the novelty licence plate keychains. JJ tries to leave the shop and two magic mouths sprout from the wall and wail, "SOMETHING WAS NOT PAID FOR!"
+
+Fiona threatens to blackmail Blart Smart for eating babies or something if he doesn't let them go, and that shakes him to his core, which I guess means he is a baby eater, and he lets them go but tells them to leave the mall immediately.
+
+So they do.
+
+Then everybody goes back to the scene of the fight from yesterday to investigate the wailing sound. They scout the area and find an old crumbling tower in a small vale between two hills. Then entrance is blocked by a huge boulder, and coming from inside is the saddest song of loss and morning that a hill giantess could possibly muster.
+
+They fight off a couple blood hawks to get closer to the tower. JJ fastens a length of rope to a large hole in the side of the wall and everybody climbs up. (Fiona tries to free climb up and falls, and then tries to climb the rope and falls, but then manages to join everybody at the top.)
+
+Inside the tower is a sad hill giantess named Moog who is sad because Chief Guh stole her husband, Hruk, and kicked her out of the steading.
+
+The gang decides to help Moog and stick it to Guh for being a husband stealer and basically causing, directly or indirectly, all the hill giant trouble they've encountered so far at Nightstone, Goldenfields, and Amphail.
+
+They set out to gather up as many sad giantess exiles as they can and march on Grudd Haug, the hill giant steading.
