@@ -34,6 +34,7 @@ Part III: The Savage Frontier
 24. [Amphail (The Savage Frontier)](#00024-amphail-the-savage-frontier)
 25. [Amphail: Giants! (The Savage Frontier)](#00025-amphail-giants-the-savage-frontier)
 26. [Hot Topic (The Savage Frontier)](#00026-hot-topic-the-savage-frontier)
+27. [Grudd Haug I (The Savage Frontier)](#00027-grudd-haug-i-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1085,3 +1086,20 @@ Inside the tower is a sad hill giantess named Moog who is sad because Chief Guh 
 The gang decides to help Moog and stick it to Guh for being a husband stealer and basically causing, directly or indirectly, all the hill giant trouble they've encountered so far at Nightstone, Goldenfields, and Amphail.
 
 They set out to gather up as many sad giantess exiles as they can and march on Grudd Haug, the hill giant steading.
+
+
+## 00027 Grudd Haug I (The Savage Frontier)
+
+- date: 2021-01-21
+- present: Zigs, Jen, Hood, Linda, Trips
+- party: 🧠 Klak, 🏹 JJ, 🧜‍♀️ Coruthu, 🐊 Fiona, 🧘‍♂️ Bigly
+
+**tldr**: The gang begins their seige on Grudd Haug
+
+The gang arrives at Grudd Haug with Moog, Gobbo, and Sloobi, three hill giantesses they met on the way. They successfully sneak up on the guard tower, silence the gong, and get rid of the guards.
+
+They sneak in the kitchen and rescue a halfling from being cooked up by some goblins, and vanquish The Watermaster. The halfling, Roderick Hilltopple, insists on joining them until he can recover his sheep.
+
+They enter the feast hall, where they meet Chief Guh the Insatiable, and also the cult priestess from the Drip Drop Caves. Coruthu blasts Guh's cart and sends it careening into the priestess, who seems to be able to shout out a spell and also send tendrils of inky, tentacle-like smoke into Guh before collapsing into a heap.
+
+Guh tumbles off the wagon onto the floor, spilling a small pinback goblin from somewhere in her folds. Her eyes turn inky black, and when Coruthu blasts her, her skin splits, revealing a gaping mouth, out of which lashes a tentacle-like tongue. The force of Coruthu's blast pushes her back onto a grate, which collapses beneath her weight and she falls through the hole.
