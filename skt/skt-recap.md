@@ -35,6 +35,7 @@ Part III: The Savage Frontier
 25. [Amphail: Giants! (The Savage Frontier)](#00025-amphail-giants-the-savage-frontier)
 26. [Hot Topic (The Savage Frontier)](#00026-hot-topic-the-savage-frontier)
 27. [Grudd Haug I (The Savage Frontier)](#00027-grudd-haug-i-the-savage-frontier)
+28. [Grudd Haug II (The Savage Frontier)](#00028-grudd-haug-ii-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1103,3 +1104,20 @@ They sneak in the kitchen and rescue a halfling from being cooked up by some gob
 They enter the feast hall, where they meet Chief Guh the Insatiable, and also the cult priestess from the Drip Drop Caves. Coruthu blasts Guh's cart and sends it careening into the priestess, who seems to be able to shout out a spell and also send tendrils of inky, tentacle-like smoke into Guh before collapsing into a heap.
 
 Guh tumbles off the wagon onto the floor, spilling a small pinback goblin from somewhere in her folds. Her eyes turn inky black, and when Coruthu blasts her, her skin splits, revealing a gaping mouth, out of which lashes a tentacle-like tongue. The force of Coruthu's blast pushes her back onto a grate, which collapses beneath her weight and she falls through the hole.
+
+
+## 00028 Grudd Haug II (The Savage Frontier)
+
+### or, Far East Movement
+
+- date: 2021-02-04
+- present: Zigs, Jen, Hood, Trips, Alex
+- party: 🧠 Klak, 🏹 JJ, 🧜‍♀️ Coruthu, 🧘‍♂️ Bigly, 👻 Mise
+
+Everybody whoops ass in Grudd Haug. Mise uses his spooky stick and his peltergeist, and also summons up some spooky darkness to bamboozle some orcs. Coruthu traps an ogre and some worgs in a wall of water. Kind of like when you build a ring of plastic cups around a dog and they think they're trapped? JJ kills a giant, and then she kills 2.5 orcs with a single shot.
+
+Bigly gets out there in the middle of it all, like Bigly does, and gets clubbed to the ground. Luckily, Fiona is able to get to him and revive him before things got too messy. He also at one point taunted a giant so hard that the giant flipped out and tripped over JD, Cutie, and Mise's Hell Hound and fell down the trash hole. Pet team-up!
+
+They find a bunch of neat treasure on Guh's "throne" and Coruthu finds a cryptic note and a coin in the priestess's robes.
+
+Bigly toots on a magic conch (after Klak mends a big crack in it with a magic touch) and then everybody teleports to a barren stony mountainscape that Bigly and JJ think might be the Graypeak Mountains.
