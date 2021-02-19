@@ -36,6 +36,7 @@ Part III: The Savage Frontier
 26. [Hot Topic (The Savage Frontier)](#00026-hot-topic-the-savage-frontier)
 27. [Grudd Haug I (The Savage Frontier)](#00027-grudd-haug-i-the-savage-frontier)
 28. [Grudd Haug II (The Savage Frontier)](#00028-grudd-haug-ii-the-savage-frontier)
+29. [Canyon of the Stone Giants I (The Savage Frontier)](#00029-canyon-of-the-stone-giants-i-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1121,3 +1122,30 @@ Bigly gets out there in the middle of it all, like Bigly does, and gets clubbed 
 They find a bunch of neat treasure on Guh's "throne" and Coruthu finds a cryptic note and a coin in the priestess's robes.
 
 Bigly toots on a magic conch (after Klak mends a big crack in it with a magic touch) and then everybody teleports to a barren stony mountainscape that Bigly and JJ think might be the Graypeak Mountains.
+
+
+## 00029 Canyon of the Stone Giants I (The Savage Frontier)
+
+### or, The Swan of Bjork and a Big Johnson Bird
+
+- date: 2021-02-18
+- present: Zigs, Jen, Hood, Alex
+- party: 🧠 Klak, 🏹 JJ, 🧜‍♀️ Coruthu, 👻 Mise
+
+**tldr**: The gang finds themselves in the Graypeak Mountains, far to the east of the coast, on the border of the Anauroch desert, after a teleportation mishap when Bigly tooted on Guh's magical conch shell. They come across the town of Bjork, which has been systematically dismantled and reassembled into heaps of rubble that contain haunting secret beauty. They head straight north into the Loagrann River Canyon, where JJ suspects they will find the stone giants responsible for the destruction.
+
+The gang finds themselves in the Graypeak Mountains, far to the east of the coast, on the border of the Anauroch desert, after a teleportation mishap when Bigly tooted on Guh's magical conch shell. A tiny pinback goblin has teleported with them. She introduces herself as Dum-Dum. When they ask, she tells them her story, and Coruthu recognizes her as the daughter of Yum-Yum. Her clan is the same pinback goblins who took up shelter in the Drip Drop Caves after being run out of their homes in the Dessarin Valley by the mauradering hill giants.
+
+After they spend a little time scouting the immediate area, JJ leads everybody down off the cliff face to the small mountain pass road, and toward the town of Bjork.
+
+When they get there, they encounter a distinct lack of Bjork. A total absence of town. It was been carefully disassembled, and the resulting rubble swept to the side like a jumbled bunch of lego pieces.
+
+One part of the rubble catches JJ's eye because it is heaped up and stacked in such a way that it resembles the curve of a swan's neck. Having spotted this, the subtle order of the rest of the rubble leaps out at her, and she can see the meticulous, masterful artistry hidden just beneath the apparent chaos: an entire nature scene unfolds before her of a graceful swan swimming on the surface of the lake while large goldfish swim just beneath the surface. It's so detailed she can even see the ripples on the surface of the water.
+
+Combining what she knows of the history and geography of the area with her knowledge of the artistry and the dangerous unpredictable nature of stone giants who are "dreaming" (their term for walking the surface world, which is from their perspective a surreal dreamscape where their actions have no consequences), JJ concludes that this must the work of some stone giants who have for some reason ventured forth from their homes beneath the mountains.
+
+They make camp in the remains of Bjork, and in the morning Dum-Dum makes everybody an incredible meal with some of the potatoes that JJ and Fiona won from the potato sack race, and all kinds of great herbs, berries, and roots from foraging nearby. She grinds up some acorns to make some flour and makes pancakes and introduces Mise to the wonder of pigs in a blanket.
+
+So, everybody literally decides to go raid the stone giants' home and try to steal some stone giant babies? So after eating and breaking camp, they all head straight north from town, following the Loagrann River into a narrow canyon where JJ believes they will find the entrance to the stone giant steading. JJ continues to feel the faintest presence of undead and of elementals from somewhere nearby. More pressingly, she finds evidence of a passing tribe of barbarians, at least one giant roc (immediately named Dwayne "The Roc" Johnson), and of course, some stone giants.
+
+Coruthu dunks his head into the water and meets a polite young crawfish named Sebastian. They have a nice little chat.
