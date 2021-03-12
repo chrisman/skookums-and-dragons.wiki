@@ -37,6 +37,7 @@ Part III: The Savage Frontier
 27. [Grudd Haug I (The Savage Frontier)](#00027-grudd-haug-i-the-savage-frontier)
 28. [Grudd Haug II (The Savage Frontier)](#00028-grudd-haug-ii-the-savage-frontier)
 29. [Canyon of the Stone Giants I (The Savage Frontier)](#00029-canyon-of-the-stone-giants-i-the-savage-frontier)
+30. [Canyon of the Stone Giants II (The Savage Frontier)](#00030-canyon-of-the-stone-giants-ii-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -249,7 +250,7 @@ Bigly discovers some new properties of the stein he took with him when he left t
 
 Bull notices that the "Frosthoof" rune, the emblem of his clan, has started to fade from his totem. One evening while performing a ritualistic axe dance, a bolt of lightning strikes the earth near him and he discovers a javelin crackling with lightning energy.
 
-Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthu's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Ishtisia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
+Coruthu dreams of an encroaching doom in the depths of the sea and is transported to the elemental plane of water where he meets the sentient aspect of the ocean itself. The titan asks Coruthu to pledge himself to its service with the goal of defeating Coruthu's former patron, the Lurker in the Depths. And to also stick it to the Lord of Fire whenever they can. Coruthu accepts, feels his bonds to the Bringer of Storms break and feels the protection of Istishia envelop him. He wakes and finds his battle hook has been altered: a deep crack in the hilt runs through the symbol of the Lurker in the Deep, and embedded in the blade of the hook is a glowing opalescent Pearl of Power.
 
 
 ## 00008: On The Road (The Goldenfields Saga)
@@ -366,7 +367,7 @@ Bull has a talk with the gang about revivification and end of life preparations.
 
 Chef has a reluctant heart-to-heart with Gum Gum, daughter of Yum Yum, who reveals that her siblings--Dum Dum, Bum Bum, and Sara--are all still out there somewhere.
 
-Coruthu dunks his head into his Bag of Holding full of water--which is holding almost 500 gallons of water by the way--to commune with Ishtisia, who tells him that revivification is A-OK!
+Coruthu dunks his head into his Bag of Holding full of water--which is holding almost 500 gallons of water by the way--to commune with Istishia, who tells him that revivification is A-OK!
 
 Bigly snuggles up with Cutie and everybody has settled in for the night, when Oren comes crashing back in to the inn, screaming, "They're here! We're under attack!"
 
@@ -1149,3 +1150,45 @@ They make camp in the remains of Bjork, and in the morning Dum-Dum makes everybo
 So, everybody literally decides to go raid the stone giants' home and try to steal some stone giant babies? So after eating and breaking camp, they all head straight north from town, following the Loagrann River into a narrow canyon where JJ believes they will find the entrance to the stone giant steading. JJ continues to feel the faintest presence of undead and of elementals from somewhere nearby. More pressingly, she finds evidence of a passing tribe of barbarians, at least one giant roc (immediately named Dwayne "The Roc" Johnson), and of course, some stone giants.
 
 Coruthu dunks his head into the water and meets a polite young crawfish named Sebastian. They have a nice little chat.
+
+## 00030 Canyon of the Stone Giants II (The Savage Frontier)
+
+### or, Coruthu Through and Through
+
+- date: 2021-03-11
+- present: Zigs, Jen, Hood, Alex
+- party: 🧠 Klak, 🏹 JJ, 🧜‍♀️ Coruthu, 👻 Mise
+
+**tldr**: The gang storms Deadstone Cleft. JJ takes a joyride on a roc. Coruthu fucking dies.
+
+The gang heads up into Loagrann River Canyon, where the wind rushes over the faces of calcified stone giant corpses set into the sides of the stone canyon walls. The visual is creepy enough on its own, but the wind also makes haunting whistling sounds as it blows across their mouths, like blowing on a glass bottle, and the notes all come together in a creepy discordant melody. JJ moderately desecrates one of the petrified giants by breathing mouth air on it. She is happy to disturb the final resting place of a giant because of how the giants caused her childhood trauma.
+
+They spot a roc's nest up on a pillar shaped earthen hill at the mouth of a crevice in the canyon wall. JJ decides it is her life's dream to ride a roc. So she channels her inner Shia Labeouf and refuses to let her dreams be dreams. She sneakily sneaks up there and climbs up on the roc's back. After it screeches and takes off into the air, she realizes she's stuck on the back of a bird the size of an ancient dragon, and she's not really sure what to do. But you know what? She's riding a roc. How cool is that.
+
+Klak sneaks into the roc nest after JJ and the roc leave and loots some treasure.
+
+Coruthu and Mise are still on the far side of the river from the nest when some critters start emerging from some cave entrances to investigate the roc screech. There are some barbarians and bears, and one stone giant just kind of emerges from canyon wall, walking out of the bare stone.
+
+Coruthu runs and dives into the water. He pops up and waves at the bears and says, "Hi, bears!" The bears stop short and then answer, "Hi, fish!" And then Coruthu dives back under the water and attempts to hide near the bottom of the river.
+
+Mise inks himself, shrouding himself in a cloud of darkness. Then he dimension doors out of there right up into the roc nest over a hundred feet away. Klak, who's still up there looting, sees a door open up in the side of a crate, and Mise walks out and is like, "Uh, yeah." And then he hides under a crate like Solid Snake.
+
+The barbarians waste a bunch of time spearing the empty darkness where they think Mise is.
+
+JJ starts sniping at the bears from the back of the roc, which is pretty dope. But then the giant bird decides to go salmon fishing, and swoops down to where it just saw Coruthu dive into the water, and scoops him up in its giant talons. He gets gored on the talons, and them bamfs 30 feet away into midair, and dives into the water again and desperately tries to swim away downstream.
+
+The roc flies back to its nest and starts trying to root out Klak and Mise who are still hiding there. Klak casts darkness on the thing's head, and it starts flying around in a furious panic while they flee the nest.
+
+Then the stone giant, who so far has just been standing there watching, decides to be interested in the small folk who escaped the roc. He literally *stops time* and leisurely searches the riverbed downstream from where Coruthu dove in until he finds the triton. Time starts back up again, and Coruthu finds himself in the grasp of the stone giant who seems to have appeared out of nowhere.
+
+JJ fires on the giant trying to save her friend, but tragically fumbles and shoots Coruthu in the side.
+
+Coruthu bamfs again and misty steps out of the giant's grasp onto the river bank and scrambles away, but the giant easily closes the distance, walks up to him and clubs him repeatedly with his greatclub.
+
+Mise gets just close enough to fling a Dr. Strange cat's cradle hypnotic pattern at the giant, incapacitating it. It sits down on the ground, releases its greatclub, and looks dreamily into the swirling pattern. Klak starts slinging minor illusions here and there to distract the barbarians, who have crossed the river at this point and are starting to close in on them. JJ starts sniping on the barbarians and takes one out.
+
+But they're all still so far from Coruthu, who is lying on the ground dying at the feet of a mesmerized stone giant.
+
+Coruthu has a vision. He's at home, deep in the ocean. And the water around him coalesces into the familiar form of his patron, Istishia, the elemental lord of water. Istishia comforts him and encourages him to wake up and get back into the fight. "Get back in there, kid. I've still got big plans for you." Coruthu eagerly tries, but can't quite muster the strength. "Aw, kid. It's okay. C'mon, you get to come with me now. You'll like it where we're going." Coruthu actually tries to comfort Istishia! "It's okay! I got to see *land!*"
+
+As Istishia and Coruthu float away into the distance, the water darkens and the vision fades, and Coruthu is dead.
