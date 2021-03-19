@@ -38,6 +38,7 @@ Part III: The Savage Frontier
 28. [Grudd Haug II (The Savage Frontier)](#00028-grudd-haug-ii-the-savage-frontier)
 29. [Canyon of the Stone Giants I (The Savage Frontier)](#00029-canyon-of-the-stone-giants-i-the-savage-frontier)
 30. [Canyon of the Stone Giants II (The Savage Frontier)](#00030-canyon-of-the-stone-giants-ii-the-savage-frontier)
+31. [Canyon of the Stone Giants III (The Savage Frontier)](#00031-canyon-of-the-stone-giants-iii-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1192,3 +1193,33 @@ But they're all still so far from Coruthu, who is lying on the ground dying at t
 Coruthu has a vision. He's at home, deep in the ocean. And the water around him coalesces into the familiar form of his patron, Istishia, the elemental lord of water. Istishia comforts him and encourages him to wake up and get back into the fight. "Get back in there, kid. I've still got big plans for you." Coruthu eagerly tries, but can't quite muster the strength. "Aw, kid. It's okay. C'mon, you get to come with me now. You'll like it where we're going." Coruthu actually tries to comfort Istishia! "It's okay! I got to see *land!*"
 
 As Istishia and Coruthu float away into the distance, the water darkens and the vision fades, and Coruthu is dead.
+
+## 00031 Canyon of the Stone Giants III (The Savage Frontier)
+
+### or, Escape from the Roc
+
+**tldr**: Revi arrives and helps everybody flee Deadstone Cleft
+
+Mise runs over to get coruthu's body, but gets flung super far away by the giant.
+
+Revi shows up and pew pew pews the stone giant, waking it from its hypnotic pattern. It stands up and clubs on Revi, and then bowls him over with Coruthu's body. Rude!
+
+But this does put Coruthu's body back over by Mise, who runs over and starts doing CPR, using shocking grasp to try to get his heart started again.
+
+Bigly goes up to Bear Mama and shows her his Cutie. She grabs two spears from her back and brandishes one in each hand. In the distance, Mise thinks to himself, "Whoa. She must be ambidextrous". She throws them at Bigly, and both miss. Mise concludes, "Huh. Guess not. She's barely even *dextrous!"*. Bigly then gets chomped on by the bears.
+
+Bigly beats himself about the head and shoulders with the Stick Of Tough Love, after which he looks rather refreshed. And then he pulls out his sweet denim vest and vanishes into his pocket dimension. This confuses Mama and the bears. She snatches the denim vest and searches it, and accidentally joins Bigly in the magic wardrobe, where he gives her a one-two punch, stuns her, exits the wardrobe, folds and rolls up the vest trapping her inside, and walks off, pretty as you please.
+
+JJ crits (yay!) and fumbles (boo!) on her next attack, skewering the giant and breaking her bow. Klak runs over and mends it and she gets back to shooting.
+
+After getting skewered by JJ, the giant thrusts his fists into the earth, and his skin suddenly appears hard as stone!
+
+The roc shakes off the darkness that Klak cast on it, and then dives at JJ and Klak. JJ envelopes the two of them in a fog cloud. The roc dive bombs them and flies back up to its nest, dispersing the cloud. Then dives at them and snatches up JJ. Mise does another hypnotic pattern on the bird and it goes limp and falls. JJ flies away.
+
+Mise flings a few chaos bolts and a cloud of darkness at the giant.
+
+The others methodically pick off the remaining barbarians, and the bears, sans Bear Mama, flee back across the river.
+
+Suddenly the darkness drops and the giant is missing!
+
+Everybody runs away and Revi leads them to Loudwater in search of some empenadas and a priest.
