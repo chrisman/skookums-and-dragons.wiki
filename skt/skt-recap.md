@@ -1198,6 +1198,11 @@ As Istishia and Coruthu float away into the distance, the water darkens and the 
 
 ### or, Escape from the Roc
 
+- date: 2021-03-19
+- present: Zigs, Jen, Hood, Alex, Trips
+- party: 🧠 Klak, 🏹 JJ, 🧪 Coruthu, 👻 Mise, 🧘‍♂️ Bigly
+
+
 **tldr**: Revi arrives and helps everybody flee Deadstone Cleft
 
 Mise runs over to get coruthu's body, but gets flung super far away by the giant.
