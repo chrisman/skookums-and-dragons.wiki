@@ -1227,4 +1227,6 @@ The others methodically pick off the remaining barbarians, and the bears, sans B
 
 Suddenly the darkness drops and the giant is missing!
 
+Klak loots Coruthu's body and finds, among other things, a bag of holding and, thinking quickly, just stuffs Coruthu on in there for quick and easy transportation. Now you're thinking with portals 😉
+
 Everybody runs away and Revi leads them to Loudwater in search of some empenadas and a priest.
