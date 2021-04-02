@@ -39,6 +39,7 @@ Part III: The Savage Frontier
 29. [Canyon of the Stone Giants I (The Savage Frontier)](#00029-canyon-of-the-stone-giants-i-the-savage-frontier)
 30. [Canyon of the Stone Giants II (The Savage Frontier)](#00030-canyon-of-the-stone-giants-ii-the-savage-frontier)
 31. [Canyon of the Stone Giants III (The Savage Frontier)](#00031-canyon-of-the-stone-giants-iii-the-savage-frontier)
+32. [Bigly's Birthright (The Savage Frontier)](#00032-biglys-birthright-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1200,7 +1201,7 @@ As Istishia and Coruthu float away into the distance, the water darkens and the 
 
 - date: 2021-03-19
 - present: Zigs, Jen, Hood, Alex, Trips
-- party: 🧠 Klak, 🏹 JJ, 🧪 Coruthu, 👻 Mise, 🧘‍♂️ Bigly
+- party: 🧠 Klak, 🏹 JJ, 🧪 Revi, 👻 Mise, 🧘‍♂️ Bigly
 
 
 **tldr**: Revi arrives and helps everybody flee Deadstone Cleft
@@ -1230,3 +1231,38 @@ Suddenly the darkness drops and the giant is missing!
 Klak loots Coruthu's body and finds, among other things, a bag of holding and, thinking quickly, just stuffs Coruthu on in there for quick and easy transportation. Now you're thinking with portals 😉
 
 Everybody runs away and Revi leads them to Loudwater in search of some empenadas and a priest.
+
+
+## 00032 Bigly's Birthright (The Savage Frontier)
+
+- date: 2021-04-01
+- present: Zigs, Jen, Hood, Alex, Trips, Linda
+- party: 🧠 Klak, 🏹 JJ, 🧪 Revi , 👻 Mise, 🧘‍♂️ Bigly, 🐊 Fiona
+
+**tldr**: The wreckage of Owlbear reveals some answers about the Stone Giants, and leads to the Temple of Har'dees where Bigly defeats his brother and claims his birthright. In Loudwater, the local priest can't help, and Fiona discovers the secret of the Portal Tortle.
+
+On the way to Loudwater, the gang passes through the ruins of Owlbear, disassembled similarly to the town of Bjork.
+
+They find a lone stone giant who is sculpting stone. Klak shows him his own sculpting skills, and they kind of bond over that. The giant tells them that Thane Kayalithica, leader of the stone giants, believes that the works of the small folk are tainting the Dreaming and poisoning the subconsciousness of the stone giants, and so is leading them in erasing all the works of the small folk from the surface world.
+
+They learn that some of the stone giants still find beauty in the dream world, and are secretly resisting Kayalithica's orders.
+
+Bigly finds "Carl's butt stick", a family heirloom in the wreckage of Owlbear, and reveals that Carl is his father's father. Carl being his father. Mise communes with the dead and announces that he thinks Carl wants his stick back. Bigly nods, snaps the stick over his knee, tosses the two halves aside, and marches into the mountains toward the Temple of Har'dees. Klak picks up the halves, quickly mends them, and tosses them into his bag of holding.
+
+In the mountain, they find that the temple has been destroyed. JJ spots a lone goliath seemingly single-handedly trying to rebuild the monastery.
+
+When the goliath turns out to be Carl III, Bigly's younger brother, Bigly charges at him and the two brutally fight each other while the others look on. In the end, Bigly and Cutie overpower Carl III with the power of familial love, but mostly with fists and claws, and leave him unconscious in the ruins of the monastery. "Let nature take care of him," is all Bigly will say. Bigly has earned the birthright of the name Carl, once denied him and now refused: he doesn't bear the name, but nor can anybody else claim it without challenging him.
+
+Bigly doesn't elaborate further, and everybody heads to Loudwater.
+
+A bit of lore: now mostly a human town, Loudwater was once home to elves. One of the only remaining original structures is the Flying Fish Bridge, built by dwarves in a rare act of friendship and honor toward the elves. A piece of expert dwarven craftsmanship, it spans with river with no supports. Ancient wards placed on the bridge have the curious side effect of causing any river trout attempting to swim under the bridge to instead fly over it and land on the other side. Or, occasionally, straight smack into a passerby.
+
+Crossing the bridge, Klak and Fiona are struck in the face by flying trout. A couple youngsters gather and congratulate them: getting hit by the fish is considered good luck! They cheer as they hoist the fish over the side of the bridge back into the water.
+
+They find the city temple, a multi-denominational temple to Lathander and Mielikki with iconography of suns and of unicorns all over. It's straight up Lisa Frank in here. The temple priestess offers to bring Coruthu back from the dead, but then reveals that she can only revivify somebody who has been dead for no longer than 60 seconds. She refers them to High Priest Gerald in Waterdeep who is much more powerful than she is. They make a charitable donation to the temple and leave.
+
+Next, at Enrique's Empenada Emporium, everybody is having Ricky's trademark empanadas and Terrapin Pale Ale. Fiona notices several people walk in and order the "Blackbird Pie" and then disappear with Enrique into the back. Enrique always comes back alone.
+
+So Fiona orders the blackbird pie, and Enrique takes her back into the kitchen where a staff of goblins are tossing dough into the air. He grabs one of the large doughs and leads her further into a back room, a large round space with runes and circles of protection carved into the floor.
+
+Enrique tosses the dough a few times so it's nice and big, and then lays it out on the floor, and then lies down on his back and rolls around on it, pressing the runes etched into his shell into the dough. He stands and arranges the dough on the floor so that the runes on the floor line up with the runes in the dough. The runes activeate and glow, and a column of blue white arcane energy shoots from the floor up to the ceiling. Enrique looks at Fiona with sleepy, hooded turtle eyes and asks, "So, where to?"
