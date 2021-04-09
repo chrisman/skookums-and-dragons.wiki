@@ -40,6 +40,7 @@ Part III: The Savage Frontier
 30. [Canyon of the Stone Giants II (The Savage Frontier)](#00030-canyon-of-the-stone-giants-ii-the-savage-frontier)
 31. [Canyon of the Stone Giants III (The Savage Frontier)](#00031-canyon-of-the-stone-giants-iii-the-savage-frontier)
 32. [Bigly's Birthright (The Savage Frontier)](#00032-biglys-birthright-the-savage-frontier)
+33. [Waterdeep (The Savage Frontier)](#00033-waterdeep)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1266,3 +1267,34 @@ Next, at Enrique's Empenada Emporium, everybody is having Ricky's trademark empa
 So Fiona orders the blackbird pie, and Enrique takes her back into the kitchen where a staff of goblins are tossing dough into the air. He grabs one of the large doughs and leads her further into a back room, a large round space with runes and circles of protection carved into the floor.
 
 Enrique tosses the dough a few times so it's nice and big, and then lays it out on the floor, and then lies down on his back and rolls around on it, pressing the runes etched into his shell into the dough. He stands and arranges the dough on the floor so that the runes on the floor line up with the runes in the dough. The runes activeate and glow, and a column of blue white arcane energy shoots from the floor up to the ceiling. Enrique looks at Fiona with sleepy, hooded turtle eyes and asks, "So, where to?"
+
+
+## 00033 Waterdeep (The Savage Frontier)
+
+- date: 2021-04-08
+- present: Zigs, Jen, Hood, Alex
+- party: 🧠 Klak, 🏹 JJ, 🧪 Revi , 👻 Mise
+
+**tldr**: The gang gets some stuff done in Waterdeep
+
+Everybody steps through the portal and ends up in another Enrique's Empenada Emporium in Waterdeep, standing before another Enrique.
+
+Then everybody heads over to the home of Chazlauth Yarghorn, dragon expert, in the north ward. Mize knocks on the front door with such confidence and bravado that the scholar leaps up in his study and rushes to answer the door himself in order to personally greet and welcome whatever inspiring figure of impressive stature is capable of producing such a knock.
+
+They chat for a while in the library, and Chazlauth Yarghorn tells them that if they wish to enlist the aid of the dragons in their fight against the giants, their best bet is to seek audience with Old Gnawbone in the Kryptgarden Forests. She's a crafty old dragon and uses her magical crystal balls to spy on most of the sword coast. Very little happens without her knowing it, and she could probably be easily convinced to assist in plotting against the giants. "Probably won't poison or eat a single one of you! Probably!"
+
+Chazlauth arms our heroes with potions of poison resistance and copies of relevant pages from his life's work, *Chazlauth Yarghorn's Big Book Of Dragons*.
+
+They briefly meet Aerosol, a young silver dragon wyrmling who lives with Chazlauth. He makes only a short appearance before flying off to terrorize the house cats. Mize communes with the dead and finds two disgruntled cat spirits hanging about.
+
+Our heroes take their leave and stop by a wood shop so Revi can buy some raw materials to make carving hopefully impressive enough to be worthy of Gnawbone's hoard, thinking she would be more inclined to help if they make an offering.
+
+Then they head over to Zi's house, where everybody gets some potions, and Klak makes a trade for a small bronze figurine in the shape of a Griffon.
+
+Finally they head over to the Temple of Lathander to see if they can resurrect their fallen companion. Father Gerald is in the greenhouses and tells them that he can perform the ritual for 2,000 gold pieces.
+
+Mize makes a very valiant effort to try to negotiate the price down by offering to accept half-souls, or half-reanimation, or even animating the corpses of dozens of squirrels which would all share Coruthu's soul as a swarm.
+
+Father Gerald is horrified by this idea, and leaves the group to decide what to do. It is a big decision and lots of money after all.
+
+They decide to put off the decision for now, and decide to stay in Waterdeep for a couple days to prepare for leaving to go find the ancient green dragon, Old Gnawbone.
