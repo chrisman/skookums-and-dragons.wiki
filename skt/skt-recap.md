@@ -40,7 +40,7 @@ Part III: The Savage Frontier
 30. [Canyon of the Stone Giants II (The Savage Frontier)](#00030-canyon-of-the-stone-giants-ii-the-savage-frontier)
 31. [Canyon of the Stone Giants III (The Savage Frontier)](#00031-canyon-of-the-stone-giants-iii-the-savage-frontier)
 32. [Bigly's Birthright (The Savage Frontier)](#00032-biglys-birthright-the-savage-frontier)
-33. [Waterdeep (The Savage Frontier)](#00033-waterdeep)
+33. [Waterdeep (The Savage Frontier)](#00033-waterdeep-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
