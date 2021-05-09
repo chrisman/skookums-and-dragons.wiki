@@ -40,7 +40,8 @@ Part III: The Savage Frontier
 30. [Canyon of the Stone Giants II (The Savage Frontier)](#00030-canyon-of-the-stone-giants-ii-the-savage-frontier)
 31. [Canyon of the Stone Giants III (The Savage Frontier)](#00031-canyon-of-the-stone-giants-iii-the-savage-frontier)
 32. [Bigly's Birthright (The Savage Frontier)](#00032-biglys-birthright-the-savage-frontier)
-33. [Waterdeep (The Savage Frontier)](#00033-waterdeep-the-savage-frontier)
+33. [Waterdeep I (The Savage Frontier)](#00033-waterdeep-i-the-savage-frontier)
+34. [Waterdeep II (The Savage Frontier)](#00034-waterdeep-ii-the-savage-frontier)
 
 ## 00001: Welcome to Nightstone (The Nightstone Saga)
 
@@ -1269,7 +1270,7 @@ So Fiona orders the blackbird pie, and Enrique takes her back into the kitchen w
 Enrique tosses the dough a few times so it's nice and big, and then lays it out on the floor, and then lies down on his back and rolls around on it, pressing the runes etched into his shell into the dough. He stands and arranges the dough on the floor so that the runes on the floor line up with the runes in the dough. The runes activeate and glow, and a column of blue white arcane energy shoots from the floor up to the ceiling. Enrique looks at Fiona with sleepy, hooded turtle eyes and asks, "So, where to?"
 
 
-## 00033 Waterdeep (The Savage Frontier)
+## 00033 Waterdeep I (The Savage Frontier)
 
 - date: 2021-04-08
 - present: Zigs, Jen, Hood, Alex
@@ -1298,3 +1299,37 @@ Mize makes a very valiant effort to try to negotiate the price down by offering 
 Father Gerald is horrified by this idea, and leaves the group to decide what to do. It is a big decision and lots of money after all.
 
 They decide to put off the decision for now, and decide to stay in Waterdeep for a couple days to prepare for leaving to go find the ancient green dragon, Old Gnawbone.
+
+## 00034 Waterdeep II (The Savage Frontier)
+
+- date: 2021-05-06
+- present: Zigs, Jen, Hood
+- party: 🧠 Klak, 🏹 JJ, 🧪 Revi
+
+**tldr**: The gang visits a fortune teller, sends message to Harshnag, and tortle portals to Yartar
+
+The gang continues to enjoy their downtime activities in Waterdeep. JJ gains some notoriety around town as an exceptional curler out on the ice.
+
+Their stay happens to coincide with Moonfeast, the festival of the dead. People all over town are erecting shrines and altars for their lost loved ones, and are making little offerings and celebrating their lives. Enrique has been churning out Dead Bread, a special pastry he makes special for the occasion. People purchase the small loaves and leave them on tombstones and altars.
+
+Kevi works with Klak and JJ to build a little memorial and effigy for Coruthu.
+
+Speaking of Coruthu, Klak is still carrying his body around in his bag of holding, and any time he ceases to cast Prestidigitation to mask the smell, it reeks of rot and decay.
+
+So they head on down to the Plague Doctors Boutique and buy a whole bunch of dried flowers and oils and spices and herbs. The plague doctor also sells them a few masks, and a small hatchet that releases a small mist of strong fragrance whenever you hit something with it.
+
+He calls it "Axe Body Spray."
+
+Then they all go visit a fortune teller who is in town special for Moonfeast. She performs a séance for them, and they all get to ask Coruthu one question. Revi asks him how he's doing and he says good. JJ asks what he wants them to do with his body, and he answers, "I'm at home in the sea." Klak asks him how they might gain an advantage over the giants, and Coruthu gives a cryptic answer that points them toward Harshnag, the legendary "good" frost giant and member of the Gray Hand, Waterdeep's last line of defense when things go bad.
+
+The fortune teller reads JJ's fortune, and then invites JJ to join her in her quest to conquer death. JJ accepts, they form a pact, the fortune teller "erases her death debt" and burns a symbol into her hand. Now she will allegedly be able to avoid death.
+
+Then they head over to Blackstaff Tower to meet with Khelben Arunsun, one of the lords of Waterdeep, and the sole person who can assemble the Gray Hand. He allows them to accompany him as he hurries from one appointment to the other, and agrees to think about summoning Harshnag for them.
+
+Much later, he notifies Revi via a *sending* spell that he will send a *non-urgent* message to Harshnag on their behalf. It make take weeks to a month for him to arrive because he's not going to use a teleportation spell for them.
+
+So they get ready to go find the ancient green dragon. They head to Enrque's and tortle portal to Yartar. En route, Klak is contacted again by the Great Old One who chastises him for not doing better at collecting friends.
+
+Revi steals a napkin and adds it to his collection memorabilia that he has stolen from Enrique's Empenada Emporiums across the lands.
+
+At Enrique's a naked man with see through skin barges in, demanding water, and then dumps the pitcher over his head.
