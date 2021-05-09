@@ -1312,7 +1312,7 @@ The gang continues to enjoy their downtime activities in Waterdeep. JJ gains som
 
 Their stay happens to coincide with Moonfeast, the festival of the dead. People all over town are erecting shrines and altars for their lost loved ones, and are making little offerings and celebrating their lives. Enrique has been churning out Dead Bread, a special pastry he makes special for the occasion. People purchase the small loaves and leave them on tombstones and altars.
 
-Kevi works with Klak and JJ to build a little memorial and effigy for Coruthu.
+Revi works with Klak and JJ to build a little memorial and effigy for Coruthu.
 
 Speaking of Coruthu, Klak is still carrying his body around in his bag of holding, and any time he ceases to cast Prestidigitation to mask the smell, it reeks of rot and decay.
 
@@ -1322,7 +1322,7 @@ He calls it "Axe Body Spray."
 
 Then they all go visit a fortune teller who is in town special for Moonfeast. She performs a séance for them, and they all get to ask Coruthu one question. Revi asks him how he's doing and he says good. JJ asks what he wants them to do with his body, and he answers, "I'm at home in the sea." Klak asks him how they might gain an advantage over the giants, and Coruthu gives a cryptic answer that points them toward Harshnag, the legendary "good" frost giant and member of the Gray Hand, Waterdeep's last line of defense when things go bad.
 
-The fortune teller reads JJ's fortune, and then invites JJ to join her in her quest to conquer death. JJ accepts, they form a pact, the fortune teller "erases her death debt" and burns a symbol into her hand. Now she will allegedly be able to avoid death.
+The fortune teller reads JJ's fortune, and then invites JJ to join her in her quest to conquer death. JJ accepts, they form a pact, the fortune teller "erases her death debt" and burns a symbol into her hand. Now she will allegedly be able to avoid death a single time.
 
 Then they head over to Blackstaff Tower to meet with Khelben Arunsun, one of the lords of Waterdeep, and the sole person who can assemble the Gray Hand. He allows them to accompany him as he hurries from one appointment to the other, and agrees to think about summoning Harshnag for them.
 
@@ -1330,6 +1330,6 @@ Much later, he notifies Revi via a *sending* spell that he will send a *non-urge
 
 So they get ready to go find the ancient green dragon. They head to Enrque's and tortle portal to Yartar. En route, Klak is contacted again by the Great Old One who chastises him for not doing better at collecting friends.
 
-Revi steals a napkin and adds it to his collection memorabilia that he has stolen from Enrique's Empenada Emporiums across the lands.
+Revi steals a napkin and adds it to his collection of memorabilia that he has stolen from Empenada Emporiums across the lands.
 
-At Enrique's a naked man with see through skin barges in, demanding water, and then dumps the pitcher over his head.
+At Enrique's, a naked man with see-through skin barges in, demands some water, and then dumps the pitcher over his head.
