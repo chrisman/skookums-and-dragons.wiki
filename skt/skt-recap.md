@@ -1326,7 +1326,7 @@ The fortune teller reads JJ's fortune, and then invites JJ to join her in her qu
 
 Then they head over to Blackstaff Tower to meet with Khelben Arunsun, one of the lords of Waterdeep, and the sole person who can assemble the Gray Hand. He allows them to accompany him as he hurries from one appointment to the other, and agrees to think about summoning Harshnag for them.
 
-Much later, he notifies Revi via a *sending* spell that he will send a *non-urgent* message to Harshnag on their behalf. It make take weeks to a month for him to arrive because he's not going to use a teleportation spell for them.
+Much later, he notifies Revi via a *sending* spell that he will send a *non-urgent* message to Harshnag on their behalf. He will not be following up, and Harshnag is free to respond or ignore the summons as he sees fit.
 
 So they get ready to go find the ancient green dragon. They head to Enrque's and tortle portal to Yartar. En route, Klak is contacted again by the Great Old One who chastises him for not doing better at collecting friends.
 
