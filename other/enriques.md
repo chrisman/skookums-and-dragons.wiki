@@ -15,3 +15,4 @@ It is unknown whether there is one singular Enrique who exists simultaneously ac
 - The emporium first appeared in [[Shadowrun|shadowrun-s01e02]]
 - There was an emporium in [[Wayside|war most cold]] which was [[destroyed in an act of terrorism|https://github.com/chrisman/skookums-and-dragons/wiki/Fire-In-The-Sky#impromptu-terrorism]]
 - There is an emporium in [[Blue Harbor]].
+- 4E made its first appearance outside the Skookums and Dragons universe in a [[Strixhaven|https://www.dndbeyond.com/sources/sacoc]] campaign. Enrique has been befriended by one of the students, and is currently participating in a campus-wide pirates vs navy LARP.
