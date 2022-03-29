@@ -12,11 +12,15 @@ see: [[schedule]]
 
 ## Current Games
 
-- [[Storm King's Thunder]] - the giants are going crazy! what's going on!
+- zigs and dragons
+
+## Oneshots
+
+- [[Oneshots and minicampaigns|Other]]
 
 ## Archived Games: complete, retired, or abandoned
 
-- [[Other]] - oneshots
+- [[Storm King's Thunder]] - the giants are going crazy! what's going on! On permanent hiatus
 - [[A War Most Cold|war-most-cold]] - Five years after a tenuous cease fire agreement in the decade long Civil War, tensions are high across all of Erandria
 - [[Waterdeep: Dragon Heist|dragon-heist]] - Half a million gold coins are hidden somewhere in Waterdeep.
 - [[Whispers in the Dark|eberron]] - A dnd setting full of pulp adventure and neo-noir intrigue.
